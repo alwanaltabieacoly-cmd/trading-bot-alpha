@@ -1,6 +1,6 @@
 {
-  "asof": "2026-11-28T11:00:00+00:00",
-  "generated_at": "2026-11-28T11:51:23.112040+00:00",
+  "asof": "2026-11-29T07:00:00+00:00",
+  "generated_at": "2026-11-29T07:36:34.896959+00:00",
   "source": "llm",
   "pairs": {
     "BTC/USDT": {
@@ -43,7 +43,7 @@
       "action": "block",
       "size": 0.0,
       "confidence": 0.5,
-      "rationale": "synthesizer: blocked (analyst=block, critic=block)"
+      "rationale": "synthesizer: blocked (critic=block)"
     },
     "MSFT": {
       "action": "block",
@@ -85,14 +85,14 @@
       "action": "block",
       "size": 0.0,
       "confidence": 0.5,
-      "rationale": "synthesizer: blocked (analyst=block, critic=block)"
+      "rationale": "synthesizer: blocked (critic=block)"
     }
   },
   "vibe_factors": {
     "source": "vibe-trading alpha_bench",
     "artifact": "/home/runner/work/trading-bot-alpha/trading-bot-alpha/research/reports/vibe/2026-11-13_0207_academic_sp500.txt",
     "age_hours": 0.06,
-    "generated_at": "2026-11-28T11:47:48.291597+00:00",
+    "generated_at": "2026-11-29T07:32:43.652375+00:00",
     "asof": "2026-11-13",
     "zoo": "academic",
     "universe": "sp500",
@@ -213,10 +213,22 @@
         "micro_score": 0.0651
       },
       {
+        "pair": "GBPUSD",
+        "profit_score": 2.5798,
+        "momentum": -0.1954,
+        "micro_score": 0.9902
+      },
+      {
         "pair": "AUDUSD",
         "profit_score": 2.164,
         "momentum": -0.3889,
         "micro_score": 0.9806
+      },
+      {
+        "pair": "DOGE/USD",
+        "profit_score": 2.1019,
+        "momentum": -0.1851,
+        "micro_score": 0.4907
       },
       {
         "pair": "NFLX",
@@ -225,52 +237,40 @@
         "micro_score": 0.043
       },
       {
-        "pair": "LTC/USD",
-        "profit_score": 0.3882,
-        "momentum": 0.1806,
-        "micro_score": 0.009
+        "pair": "NEAR/USD",
+        "profit_score": 1.8116,
+        "momentum": -0.3202,
+        "micro_score": 0.484
       },
       {
-        "pair": "BCH/USD",
-        "profit_score": 0.2848,
-        "momentum": 0.1325,
-        "micro_score": 0.0066
+        "pair": "AVAX/USD",
+        "profit_score": 1.3189,
+        "momentum": -0.5493,
+        "micro_score": 0.4725
       },
       {
-        "pair": "USDJPY",
-        "profit_score": 0.2367,
-        "momentum": 0.1101,
-        "micro_score": 0.0055
+        "pair": "APT/USD",
+        "profit_score": 1.2028,
+        "momentum": -0.6033,
+        "micro_score": 0.4698
       },
       {
-        "pair": "USDCAD",
-        "profit_score": -0.0117,
-        "momentum": -0.0054,
-        "micro_score": -0.0003
-      },
-      {
-        "pair": "USDCHF",
-        "profit_score": -0.0493,
-        "momentum": -0.023,
-        "micro_score": -0.0011
-      },
-      {
-        "pair": "EURUSD",
-        "profit_score": -0.1257,
-        "momentum": -0.0585,
-        "micro_score": -0.0029
+        "pair": "XLM/USD",
+        "profit_score": 1.0501,
+        "momentum": -0.6744,
+        "micro_score": 0.4663
       }
     ],
     "scan_ic": {
       "crypto": "no-evidence",
       "equity": "no-evidence",
-      "forex": "no-evidence"
+      "forex": "weak"
     },
     "scan_ic_note": "scan_ic is the measured information coefficient of the scan score. Use the score only as descriptive context; never treat a positive score as evidence of an edge unless the verdict is 'predictive'.",
     "historical_lessons": "HISTORICAL LESSONS (from 28 labelled outcomes, deduped; accuracy 43%):accuracy 43%): (1) SOL/USDT verdict accuracy is 33% over 9 labels - exclude it from new entries until accuracy recovers. Do not contradict these without new labelled evidence."
   },
   "lessons": {
-    "generated_at": "2026-11-28T11:51:23.111738+00:00",
+    "generated_at": "2026-11-29T07:36:34.896739+00:00",
     "overall": {
       "n": 28,
       "hits": 12,
