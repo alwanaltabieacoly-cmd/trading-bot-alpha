@@ -1,6 +1,6 @@
 {
-  "asof": "2026-11-30T11:00:00+00:00",
-  "generated_at": "2026-11-30T11:57:01.163792+00:00",
+  "asof": "2026-11-30T12:00:00+00:00",
+  "generated_at": "2026-11-30T12:52:48.994483+00:00",
   "source": "llm",
   "pairs": {
     "BTC/USDT": {
@@ -90,10 +90,10 @@
   },
   "vibe_factors": {
     "source": "vibe-trading alpha_bench",
-    "artifact": "/home/runner/work/trading-bot-alpha/trading-bot-alpha/research/reports/vibe/2026-11-20_0235_academic_sp500.txt",
-    "age_hours": 0.15,
-    "generated_at": "2026-11-30T11:47:55.264626+00:00",
-    "asof": "2026-11-20",
+    "artifact": "/home/runner/work/trading-bot-alpha/trading-bot-alpha/research/reports/vibe/2026-11-13_0207_academic_sp500.txt",
+    "age_hours": 0.09,
+    "generated_at": "2026-11-30T12:47:39.059754+00:00",
+    "asof": "2026-11-13",
     "zoo": "academic",
     "universe": "sp500",
     "period": "2024-2025",
@@ -103,7 +103,7 @@
       {
         "alpha": "academic_carhart_mom",
         "theme": "momentum",
-        "ic_mean": 0.028339,
+        "ic_mean": 0.02834,
         "ir": 0.1216,
         "ic_positive_ratio": 0.5944,
         "ic_count": 249
@@ -111,23 +111,23 @@
       {
         "alpha": "academic_strev",
         "theme": "reversal",
-        "ic_mean": 0.011395,
-        "ir": 0.0596,
+        "ic_mean": 0.011409,
+        "ir": 0.0597,
         "ic_positive_ratio": 0.5083,
         "ic_count": 480
       },
       {
         "alpha": "academic_cma",
         "theme": "quality",
-        "ic_mean": 0.002384,
-        "ir": 0.0287,
+        "ic_mean": 0.002379,
+        "ir": 0.0286,
         "ic_positive_ratio": 0.5393,
         "ic_count": 382
       },
       {
         "alpha": "academic_high52w",
         "theme": "momentum",
-        "ic_mean": 0.000248,
+        "ic_mean": 0.000247,
         "ir": 0.0011,
         "ic_positive_ratio": 0.54,
         "ic_count": 250
@@ -135,8 +135,8 @@
       {
         "alpha": "academic_corr_rewire",
         "theme": "volatility",
-        "ic_mean": -0.0005,
-        "ir": -0.0036,
+        "ic_mean": -0.000444,
+        "ir": -0.0032,
         "ic_positive_ratio": 0.5138,
         "ic_count": 362
       }
@@ -151,12 +151,12 @@
       "zoo": "academic",
       "universe": "sp500",
       "period": "2024-2025",
-      "age_hours": 0.04,
+      "age_hours": 0.03,
       "top": [
         {
           "alpha": "academic_carhart_mom",
           "theme": "momentum",
-          "ic_mean": 0.028339,
+          "ic_mean": 0.02834,
           "ir": 0.1216,
           "ic_positive_ratio": 0.5944,
           "ic_count": 249
@@ -164,23 +164,23 @@
         {
           "alpha": "academic_strev",
           "theme": "reversal",
-          "ic_mean": 0.011395,
-          "ir": 0.0596,
+          "ic_mean": 0.011409,
+          "ir": 0.0597,
           "ic_positive_ratio": 0.5083,
           "ic_count": 480
         },
         {
           "alpha": "academic_cma",
           "theme": "quality",
-          "ic_mean": 0.002384,
-          "ir": 0.0287,
+          "ic_mean": 0.002379,
+          "ir": 0.0286,
           "ic_positive_ratio": 0.5393,
           "ic_count": 382
         },
         {
           "alpha": "academic_high52w",
           "theme": "momentum",
-          "ic_mean": 0.000248,
+          "ic_mean": 0.000247,
           "ir": 0.0011,
           "ic_positive_ratio": 0.54,
           "ic_count": 250
@@ -188,8 +188,8 @@
         {
           "alpha": "academic_corr_rewire",
           "theme": "volatility",
-          "ic_mean": -0.0005,
-          "ir": -0.0036,
+          "ic_mean": -0.000444,
+          "ir": -0.0032,
           "ic_positive_ratio": 0.5138,
           "ic_count": 362
         }
@@ -201,10 +201,10 @@
     },
     "asset_scan": [
       {
-        "pair": "EURUSD",
-        "profit_score": 4.762,
-        "momentum": -0.3432,
-        "micro_score": 1.4828
+        "pair": "DOGE/USD",
+        "profit_score": 3.6405,
+        "momentum": 0.2979,
+        "micro_score": 1.0149
       },
       {
         "pair": "META",
@@ -213,34 +213,28 @@
         "micro_score": 0.0793
       },
       {
-        "pair": "ETH/USD",
-        "profit_score": 3.1749,
-        "momentum": 0.0813,
-        "micro_score": 1.0041
-      },
-      {
-        "pair": "UNI/USD",
-        "profit_score": 3.0395,
-        "momentum": 0.0184,
-        "micro_score": 1.0009
-      },
-      {
-        "pair": "SOL/USD",
-        "profit_score": 3.0387,
-        "momentum": 0.018,
-        "micro_score": 1.0009
-      },
-      {
         "pair": "TSLA",
         "profit_score": 2.8001,
         "momentum": 1.3024,
         "micro_score": 0.0651
       },
       {
-        "pair": "BTC/USD",
-        "profit_score": 2.5874,
-        "momentum": -0.1919,
-        "micro_score": 0.9904
+        "pair": "XLM/USD",
+        "profit_score": 2.3394,
+        "momentum": -0.3072,
+        "micro_score": 0.9846
+      },
+      {
+        "pair": "SOL/USD",
+        "profit_score": 2.2158,
+        "momentum": -0.3648,
+        "micro_score": 0.9818
+      },
+      {
+        "pair": "ETH/USD",
+        "profit_score": 2.1167,
+        "momentum": -0.4109,
+        "micro_score": 0.9795
       },
       {
         "pair": "NFLX",
@@ -249,16 +243,22 @@
         "micro_score": 0.043
       },
       {
-        "pair": "AUDUSD",
-        "profit_score": 1.6811,
-        "momentum": -0.6134,
-        "micro_score": 0.9693
+        "pair": "UNI/USD",
+        "profit_score": 1.7641,
+        "momentum": -0.5749,
+        "micro_score": 0.9713
       },
       {
-        "pair": "NZDUSD",
-        "profit_score": 1.4729,
-        "momentum": -0.4777,
-        "micro_score": 0.4761
+        "pair": "EURUSD",
+        "profit_score": 1.744,
+        "momentum": -0.3516,
+        "micro_score": 0.4824
+      },
+      {
+        "pair": "BTC/USD",
+        "profit_score": 1.6852,
+        "momentum": -0.6115,
+        "micro_score": 0.9694
       }
     ],
     "scan_ic": {
@@ -270,7 +270,7 @@
     "historical_lessons": "HISTORICAL LESSONS (from 28 labelled outcomes, deduped; accuracy 43%):accuracy 43%): (1) SOL/USDT verdict accuracy is 33% over 9 labels - exclude it from new entries until accuracy recovers. Do not contradict these without new labelled evidence."
   },
   "lessons": {
-    "generated_at": "2026-11-30T11:57:01.163496+00:00",
+    "generated_at": "2026-11-30T12:52:48.994228+00:00",
     "overall": {
       "n": 28,
       "hits": 12,
