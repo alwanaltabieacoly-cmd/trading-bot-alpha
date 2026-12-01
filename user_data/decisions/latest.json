@@ -1,6 +1,6 @@
 {
-  "asof": "2026-11-30T12:00:00+00:00",
-  "generated_at": "2026-11-30T12:52:48.994483+00:00",
+  "asof": "2026-12-01T09:00:00+00:00",
+  "generated_at": "2026-12-01T10:00:22.084717+00:00",
   "source": "llm",
   "pairs": {
     "BTC/USDT": {
@@ -43,7 +43,7 @@
       "action": "block",
       "size": 0.0,
       "confidence": 0.5,
-      "rationale": "synthesizer: blocked (analyst=block, critic=block)"
+      "rationale": "synthesizer: blocked (critic=block)"
     },
     "MSFT": {
       "action": "block",
@@ -91,8 +91,8 @@
   "vibe_factors": {
     "source": "vibe-trading alpha_bench",
     "artifact": "/home/runner/work/trading-bot-alpha/trading-bot-alpha/research/reports/vibe/2026-11-13_0207_academic_sp500.txt",
-    "age_hours": 0.09,
-    "generated_at": "2026-11-30T12:47:39.059754+00:00",
+    "age_hours": 0.16,
+    "generated_at": "2026-12-01T09:50:56.649994+00:00",
     "asof": "2026-11-13",
     "zoo": "academic",
     "universe": "sp500",
@@ -151,7 +151,7 @@
       "zoo": "academic",
       "universe": "sp500",
       "period": "2024-2025",
-      "age_hours": 0.03,
+      "age_hours": 0.04,
       "top": [
         {
           "alpha": "academic_carhart_mom",
@@ -201,64 +201,64 @@
     },
     "asset_scan": [
       {
-        "pair": "DOGE/USD",
-        "profit_score": 3.6405,
-        "momentum": 0.2979,
-        "micro_score": 1.0149
+        "pair": "UNI/USD",
+        "profit_score": 7.6238,
+        "momentum": 1.2204,
+        "micro_score": 1.061
       },
       {
-        "pair": "META",
-        "profit_score": 3.4097,
-        "momentum": 1.5859,
-        "micro_score": 0.0793
+        "pair": "NEAR/USD",
+        "profit_score": 6.2924,
+        "momentum": 1.7639,
+        "micro_score": 0.5882
       },
       {
         "pair": "TSLA",
-        "profit_score": 2.8001,
-        "momentum": 1.3024,
-        "micro_score": 0.0651
+        "profit_score": 5.8911,
+        "momentum": 3.9029,
+        "micro_score": -0.3049
       },
       {
-        "pair": "XLM/USD",
-        "profit_score": 2.3394,
-        "momentum": -0.3072,
-        "micro_score": 0.9846
+        "pair": "META",
+        "profit_score": 5.3598,
+        "momentum": 2.493,
+        "micro_score": 0.1246
       },
       {
-        "pair": "SOL/USD",
-        "profit_score": 2.2158,
-        "momentum": -0.3648,
-        "micro_score": 0.9818
+        "pair": "GOOGL",
+        "profit_score": 4.9317,
+        "momentum": 2.2938,
+        "micro_score": 0.1147
       },
       {
-        "pair": "ETH/USD",
-        "profit_score": 2.1167,
-        "momentum": -0.4109,
-        "micro_score": 0.9795
-      },
-      {
-        "pair": "NFLX",
-        "profit_score": 1.8494,
-        "momentum": 0.8602,
-        "micro_score": 0.043
-      },
-      {
-        "pair": "UNI/USD",
-        "profit_score": 1.7641,
-        "momentum": -0.5749,
-        "micro_score": 0.9713
+        "pair": "GBPUSD",
+        "profit_score": 4.7297,
+        "momentum": -0.3583,
+        "micro_score": 1.4821
       },
       {
         "pair": "EURUSD",
-        "profit_score": 1.744,
-        "momentum": -0.3516,
-        "micro_score": 0.4824
+        "profit_score": 4.5902,
+        "momentum": -0.4231,
+        "micro_score": 1.4788
       },
       {
-        "pair": "BTC/USD",
-        "profit_score": 1.6852,
-        "momentum": -0.6115,
-        "micro_score": 0.9694
+        "pair": "NFLX",
+        "profit_score": 3.2387,
+        "momentum": 1.5064,
+        "micro_score": 0.0753
+      },
+      {
+        "pair": "DOGE/USD",
+        "profit_score": 3.1672,
+        "momentum": 1.2406,
+        "micro_score": 0.562
+      },
+      {
+        "pair": "OP/USD",
+        "profit_score": 2.5788,
+        "momentum": 1.1994,
+        "micro_score": 0.06
       }
     ],
     "scan_ic": {
@@ -270,7 +270,7 @@
     "historical_lessons": "HISTORICAL LESSONS (from 28 labelled outcomes, deduped; accuracy 43%):accuracy 43%): (1) SOL/USDT verdict accuracy is 33% over 9 labels - exclude it from new entries until accuracy recovers. Do not contradict these without new labelled evidence."
   },
   "lessons": {
-    "generated_at": "2026-11-30T12:52:48.994228+00:00",
+    "generated_at": "2026-12-01T10:00:22.084329+00:00",
     "overall": {
       "n": 28,
       "hits": 12,
