@@ -9,3 +9,9 @@
 
 ## 2026-12-02
 - no lessons (insufficient data or no failure pattern)
+
+## 2026-12-03
+- [verdict-anti-no-go] NO-GO verdicts are anti-predictive: 39% accuracy over 31 labels. Do not treat a NO-GO as a directional signal; require extra confirmation. (evidence: NO-GO: 12/31 correct)
+- [pair-unreliable-btc-usdt] BTC/USDT verdict accuracy is 36% over 11 labels - exclude it from new entries until accuracy recovers. (evidence: BTC/USDT: 4/11 correct)
+- [pair-unreliable-eth-usdt] ETH/USDT verdict accuracy is 36% over 11 labels - exclude it from new entries until accuracy recovers. (evidence: ETH/USDT: 4/11 correct)
+- [pair-unreliable-sol-usdt] SOL/USDT verdict accuracy is 36% over 11 labels - exclude it from new entries until accuracy recovers. (evidence: SOL/USDT: 4/11 correct)

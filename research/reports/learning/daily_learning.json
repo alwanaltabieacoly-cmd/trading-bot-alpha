@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-02T16:47:00.009116+00:00",
+  "generated_at": "2026-12-03T21:00:07.897401+00:00",
   "overall": {
-    "n": 31,
+    "n": 34,
     "hits": 13,
-    "misses": 18,
-    "accuracy": 0.419
+    "misses": 21,
+    "accuracy": 0.382
   },
   "by_verdict": {
     "GO": {
@@ -14,10 +14,10 @@
       "accuracy": 0.333
     },
     "NO-GO": {
-      "n": 28,
+      "n": 31,
       "hits": 12,
-      "misses": 16,
-      "accuracy": 0.429
+      "misses": 19,
+      "accuracy": 0.387
     }
   },
   "by_pair": {
@@ -28,22 +28,22 @@
       "accuracy": 1.0
     },
     "BTC/USDT": {
-      "n": 10,
+      "n": 11,
       "hits": 4,
-      "misses": 6,
-      "accuracy": 0.4
+      "misses": 7,
+      "accuracy": 0.364
     },
     "ETH/USDT": {
-      "n": 10,
+      "n": 11,
       "hits": 4,
-      "misses": 6,
-      "accuracy": 0.4
+      "misses": 7,
+      "accuracy": 0.364
     },
     "SOL/USDT": {
-      "n": 10,
+      "n": 11,
       "hits": 4,
-      "misses": 6,
-      "accuracy": 0.4
+      "misses": 7,
+      "accuracy": 0.364
     }
   },
   "by_score_bucket": {
@@ -54,10 +54,10 @@
       "accuracy": 0.25
     },
     "-5..-2": {
-      "n": 23,
+      "n": 26,
       "hits": 10,
-      "misses": 13,
-      "accuracy": 0.435
+      "misses": 16,
+      "accuracy": 0.385
     },
     "0..2": {
       "n": 1,
@@ -88,5 +88,26 @@
     "delta": null
   },
   "sample_ok": true,
-  "lessons": []
+  "lessons": [
+    {
+      "id": "verdict-anti-no-go",
+      "text": "NO-GO verdicts are anti-predictive: 39% accuracy over 31 labels. Do not treat a NO-GO as a directional signal; require extra confirmation.",
+      "evidence": "NO-GO: 12/31 correct"
+    },
+    {
+      "id": "pair-unreliable-btc-usdt",
+      "text": "BTC/USDT verdict accuracy is 36% over 11 labels - exclude it from new entries until accuracy recovers.",
+      "evidence": "BTC/USDT: 4/11 correct"
+    },
+    {
+      "id": "pair-unreliable-eth-usdt",
+      "text": "ETH/USDT verdict accuracy is 36% over 11 labels - exclude it from new entries until accuracy recovers.",
+      "evidence": "ETH/USDT: 4/11 correct"
+    },
+    {
+      "id": "pair-unreliable-sol-usdt",
+      "text": "SOL/USDT verdict accuracy is 36% over 11 labels - exclude it from new entries until accuracy recovers.",
+      "evidence": "SOL/USDT: 4/11 correct"
+    }
+  ]
 }
