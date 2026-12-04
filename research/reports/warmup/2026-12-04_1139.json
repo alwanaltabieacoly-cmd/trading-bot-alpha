@@ -1,0 +1,492 @@
+{
+  "BTC/USDT": {
+    "asof": "2026-12-04T11:39:52.297404+00:00",
+    "pair": "BTC/USDT",
+    "equity": false,
+    "verdict": "NO-GO",
+    "score": -3.5,
+    "regime": "bear",
+    "regime_tf": "1h",
+    "fng": {
+      "value": 6,
+      "classification": "Extreme Fear",
+      "date": "2026-12-04",
+      "source": "sqlite"
+    },
+    "fng_7d_change": -6,
+    "gdelt": {
+      "bitcoin": {
+        "tone_24h": null,
+        "tone_7d": -0.450946,
+        "n_24h": 0,
+        "n_7d": 61
+      },
+      "ethereum": {
+        "tone_24h": null,
+        "tone_7d": null,
+        "n_24h": 0,
+        "n_7d": 0
+      }
+    },
+    "reddit": null,
+    "market": {
+      "asof": "2026-12-04T11:39:52.297404+00:00",
+      "live_orderbook": true,
+      "pairs": {
+        "BTC/USDT": {
+          "timeframes": {
+            "1m": {
+              "available": false
+            },
+            "5m": {
+              "available": false
+            },
+            "15m": {
+              "available": false
+            },
+            "1h": {
+              "available": true,
+              "close": 51081.5,
+              "ema50": 54430.041677,
+              "ema200": 57939.9159,
+              "ema50_slope": -1.425186,
+              "dist_to_high20_pct": -7.124545,
+              "dist_to_low20_pct": 2.123784,
+              "atr_pct_14": 1.96448,
+              "volume_z_48": -0.8531,
+              "regime": "bear"
+            },
+            "4h": {
+              "available": true,
+              "close": 51093.2,
+              "ema50": 58054.741423,
+              "ema200": 65153.126612,
+              "ema50_slope": -2.437192,
+              "dist_to_high20_pct": -16.864039,
+              "dist_to_low20_pct": 2.147175,
+              "atr_pct_14": 4.272528,
+              "volume_z_48": 0.656036,
+              "regime": "bear"
+            },
+            "1d": {
+              "available": true,
+              "close": 51070.1,
+              "ema50": 67626.125037,
+              "ema200": 73238.774345,
+              "ema50_slope": -3.611805,
+              "dist_to_high20_pct": -22.722575,
+              "dist_to_low20_pct": 2.100993,
+              "atr_pct_14": 6.592381,
+              "volume_z_48": 0.258523,
+              "regime": "bear"
+            }
+          },
+          "orderbook": null
+        }
+      }
+    },
+    "deliberation": {
+      "asof": "2026-12-04T01:00:00+00:00",
+      "action": null,
+      "size": null,
+      "confidence": null,
+      "rationale": null
+    },
+    "blockers": [
+      "regime=bear (1h)",
+      "gdelt[bitcoin] tone_7d=-0.450946 (negative)",
+      "momentum down (1h)"
+    ],
+    "features": {
+      "1h": {
+        "tf": "1h",
+        "body_absorption": 0.0,
+        "body_exhaustion": 0.0,
+        "momentum_3_5_10_21": -0.4484,
+        "vol_regime": 0.0,
+        "volume_spike": 0.0,
+        "candle_position": 0.0,
+        "micro_score": -0.0224,
+        "n_bars": 48,
+        "last_close": 51081.5
+      }
+    },
+    "weights": {
+      "regime_bull": 2.0,
+      "regime_bear": -2.0,
+      "fng_fear": 1.0,
+      "fng_greed": -1.0,
+      "gdelt_neg": -1.0,
+      "deliberation_block": -3.0,
+      "momentum_up": 1.5,
+      "momentum_down": -1.5,
+      "vol_squeeze": 1.0,
+      "vol_expand": -0.5,
+      "absorption": 1.0,
+      "exhaustion": -1.0,
+      "volume_spike": 1.0
+    }
+  },
+  "ETH/USDT": {
+    "asof": "2026-12-04T11:39:52.746953+00:00",
+    "pair": "ETH/USDT",
+    "equity": false,
+    "verdict": "NO-GO",
+    "score": -2.0,
+    "regime": "bear",
+    "regime_tf": "1h",
+    "fng": {
+      "value": 6,
+      "classification": "Extreme Fear",
+      "date": "2026-12-04",
+      "source": "sqlite"
+    },
+    "fng_7d_change": -6,
+    "gdelt": {
+      "bitcoin": {
+        "tone_24h": null,
+        "tone_7d": -0.450946,
+        "n_24h": 0,
+        "n_7d": 61
+      },
+      "ethereum": {
+        "tone_24h": null,
+        "tone_7d": null,
+        "n_24h": 0,
+        "n_7d": 0
+      }
+    },
+    "reddit": null,
+    "market": {
+      "asof": "2026-12-04T11:39:52.746953+00:00",
+      "live_orderbook": true,
+      "pairs": {
+        "ETH/USDT": {
+          "timeframes": {
+            "1m": {
+              "available": false
+            },
+            "5m": {
+              "available": false
+            },
+            "15m": {
+              "available": false
+            },
+            "1h": {
+              "available": true,
+              "close": 1564.8,
+              "ema50": 1601.829332,
+              "ema200": 1650.701838,
+              "ema50_slope": -0.655339,
+              "dist_to_high20_pct": -5.820042,
+              "dist_to_low20_pct": 2.167001,
+              "atr_pct_14": 1.582767,
+              "volume_z_48": -0.896849,
+              "regime": "bear"
+            },
+            "4h": {
+              "available": true,
+              "close": 1565.65,
+              "ema50": 1650.628695,
+              "ema200": 1862.034961,
+              "ema50_slope": -1.011387,
+              "dist_to_high20_pct": -9.229262,
+              "dist_to_low20_pct": 6.111232,
+              "atr_pct_14": 3.678938,
+              "volume_z_48": 0.86672,
+              "regime": "bear"
+            },
+            "1d": {
+              "available": true,
+              "close": 1565.65,
+              "ema50": 1957.148343,
+              "ema200": 2184.566916,
+              "ema50_slope": -3.596476,
+              "dist_to_high20_pct": -16.018066,
+              "dist_to_low20_pct": 6.111232,
+              "atr_pct_14": 6.190674,
+              "volume_z_48": 0.026242,
+              "regime": "bear"
+            }
+          },
+          "orderbook": null
+        }
+      }
+    },
+    "deliberation": {
+      "asof": "2026-12-04T01:00:00+00:00",
+      "action": null,
+      "size": null,
+      "confidence": null,
+      "rationale": null
+    },
+    "blockers": [
+      "regime=bear (1h)",
+      "gdelt[bitcoin] tone_7d=-0.450946 (negative)"
+    ],
+    "features": {
+      "1h": {
+        "tf": "1h",
+        "body_absorption": 0.0,
+        "body_exhaustion": 0.0,
+        "momentum_3_5_10_21": 0.075,
+        "vol_regime": 0.0,
+        "volume_spike": 0.0,
+        "candle_position": 0.0,
+        "micro_score": 0.0037,
+        "n_bars": 48,
+        "last_close": 1564.8
+      }
+    },
+    "weights": {
+      "regime_bull": 2.0,
+      "regime_bear": -2.0,
+      "fng_fear": 1.0,
+      "fng_greed": -1.0,
+      "gdelt_neg": -1.0,
+      "deliberation_block": -3.0,
+      "momentum_up": 1.5,
+      "momentum_down": -1.5,
+      "vol_squeeze": 1.0,
+      "vol_expand": -0.5,
+      "absorption": 1.0,
+      "exhaustion": -1.0,
+      "volume_spike": 1.0
+    }
+  },
+  "SOL/USDT": {
+    "asof": "2026-12-04T11:39:52.847244+00:00",
+    "pair": "SOL/USDT",
+    "equity": false,
+    "verdict": "NO-GO",
+    "score": -3.5,
+    "regime": "bear",
+    "regime_tf": "1h",
+    "fng": {
+      "value": 6,
+      "classification": "Extreme Fear",
+      "date": "2026-12-04",
+      "source": "sqlite"
+    },
+    "fng_7d_change": -6,
+    "gdelt": {
+      "bitcoin": {
+        "tone_24h": null,
+        "tone_7d": -0.450946,
+        "n_24h": 0,
+        "n_7d": 61
+      },
+      "ethereum": {
+        "tone_24h": null,
+        "tone_7d": null,
+        "n_24h": 0,
+        "n_7d": 0
+      }
+    },
+    "reddit": null,
+    "market": {
+      "asof": "2026-12-04T11:39:52.847244+00:00",
+      "live_orderbook": true,
+      "pairs": {
+        "SOL/USDT": {
+          "timeframes": {
+            "1m": {
+              "available": false
+            },
+            "5m": {
+              "available": false
+            },
+            "15m": {
+              "available": false
+            },
+            "1h": {
+              "available": true,
+              "close": 67.07,
+              "ema50": 68.613019,
+              "ema200": 70.874066,
+              "ema50_slope": -0.561904,
+              "dist_to_high20_pct": -5.228204,
+              "dist_to_low20_pct": 1.652016,
+              "atr_pct_14": 1.727406,
+              "volume_z_48": -0.65116,
+              "regime": "bear"
+            },
+            "4h": {
+              "available": true,
+              "close": 67.09,
+              "ema50": 70.522712,
+              "ema200": 78.223143,
+              "ema50_slope": -0.974528,
+              "dist_to_high20_pct": -9.545638,
+              "dist_to_low20_pct": 7.602245,
+              "atr_pct_14": 3.849839,
+              "volume_z_48": 0.306183,
+              "regime": "bear"
+            },
+            "1d": {
+              "available": true,
+              "close": 67.09,
+              "ema50": 82.371187,
+              "ema200": 92.05763,
+              "ema50_slope": -3.193124,
+              "dist_to_high20_pct": -14.513252,
+              "dist_to_low20_pct": 7.602245,
+              "atr_pct_14": 6.390137,
+              "volume_z_48": -0.414337,
+              "regime": "bear"
+            }
+          },
+          "orderbook": null
+        }
+      }
+    },
+    "deliberation": {
+      "asof": "2026-12-04T01:00:00+00:00",
+      "action": null,
+      "size": null,
+      "confidence": null,
+      "rationale": null
+    },
+    "blockers": [
+      "regime=bear (1h)",
+      "gdelt[bitcoin] tone_7d=-0.450946 (negative)",
+      "momentum down (1h)"
+    ],
+    "features": {
+      "1h": {
+        "tf": "1h",
+        "body_absorption": 0.0,
+        "body_exhaustion": 0.0,
+        "momentum_3_5_10_21": -0.1367,
+        "vol_regime": 0.0,
+        "volume_spike": 0.0,
+        "candle_position": 0.0,
+        "micro_score": -0.0068,
+        "n_bars": 48,
+        "last_close": 67.07
+      }
+    },
+    "weights": {
+      "regime_bull": 2.0,
+      "regime_bear": -2.0,
+      "fng_fear": 1.0,
+      "fng_greed": -1.0,
+      "gdelt_neg": -1.0,
+      "deliberation_block": -3.0,
+      "momentum_up": 1.5,
+      "momentum_down": -1.5,
+      "vol_squeeze": 1.0,
+      "vol_expand": -0.5,
+      "absorption": 1.0,
+      "exhaustion": -1.0,
+      "volume_spike": 1.0
+    }
+  },
+  "AAPL": {
+    "asof": "2026-12-04T11:39:52.993978+00:00",
+    "pair": "AAPL",
+    "equity": true,
+    "verdict": "GO",
+    "score": 3.5,
+    "regime": "bull",
+    "regime_tf": "1d",
+    "fng": {
+      "value": 6,
+      "classification": "Extreme Fear",
+      "date": "2026-12-04",
+      "source": "sqlite"
+    },
+    "fng_7d_change": -6,
+    "gdelt": {
+      "bitcoin": {
+        "tone_24h": null,
+        "tone_7d": -0.450946,
+        "n_24h": 0,
+        "n_7d": 61
+      },
+      "ethereum": {
+        "tone_24h": null,
+        "tone_7d": null,
+        "n_24h": 0,
+        "n_7d": 0
+      }
+    },
+    "reddit": null,
+    "market": {
+      "asof": "2026-12-04T11:39:52.993978+00:00",
+      "live_orderbook": false,
+      "pairs": {
+        "AAPL": {
+          "timeframes": {
+            "1m": {
+              "available": false
+            },
+            "5m": {
+              "available": false
+            },
+            "15m": {
+              "available": false
+            },
+            "1h": {
+              "available": false
+            },
+            "4h": {
+              "available": false
+            },
+            "1d": {
+              "available": true,
+              "close": 348.220001,
+              "ema50": 331.007387,
+              "ema200": 300.540002,
+              "ema50_slope": 0.857007,
+              "dist_to_high20_pct": -0.040184,
+              "dist_to_low20_pct": 6.878243,
+              "atr_pct_14": 1.747049,
+              "volume_z_48": 0.544014,
+              "regime": "bull"
+            }
+          }
+        }
+      }
+    },
+    "deliberation": {
+      "asof": "2026-12-04T01:00:00+00:00",
+      "action": null,
+      "size": null,
+      "confidence": null,
+      "rationale": null
+    },
+    "blockers": [
+      "gdelt[bitcoin] tone_7d=-0.450946 (negative)"
+    ],
+    "features": {
+      "1d": {
+        "tf": "1d",
+        "body_absorption": 0.0,
+        "body_exhaustion": 0.0,
+        "momentum_3_5_10_21": 0.788,
+        "vol_regime": 0.0,
+        "volume_spike": 0.0,
+        "candle_position": -0.5,
+        "micro_score": -0.4606,
+        "n_bars": 1100,
+        "last_close": 348.22
+      }
+    },
+    "weights": {
+      "regime_bull": 2.0,
+      "regime_bear": -2.0,
+      "fng_fear": 1.0,
+      "fng_greed": -1.0,
+      "gdelt_neg": -1.0,
+      "deliberation_block": -3.0,
+      "momentum_up": 1.5,
+      "momentum_down": -1.5,
+      "vol_squeeze": 1.0,
+      "vol_expand": -0.5,
+      "absorption": 1.0,
+      "exhaustion": -1.0,
+      "volume_spike": 1.0
+    }
+  }
+}
