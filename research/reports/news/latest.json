@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T07:06:39Z",
+ "generated_at": "2026-12-04T09:41:09Z",
  "keep_hours": 48,
  "feeds": [
   {
@@ -20,7 +20,7 @@
   {
    "feed": "bbc-business",
    "ok": true,
-   "items": 58
+   "items": 51
   },
   {
    "feed": "bbc-world",
@@ -59,8 +59,8 @@
   },
   {
    "feed": "gnews-bitcoin",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "gnews-fx",
@@ -68,8 +68,391 @@
    "items": 100
   }
  ],
- "ok_feeds": 12,
+ "ok_feeds": 11,
  "items": [
+  {
+   "ts": "2026-12-04T09:37:17Z",
+   "title": "Bitcoin hits two-year low over AI encryption fears",
+   "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+   "source": "bbc-business",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-04T09:35:40Z",
+   "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
+   "link": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
+   "source": "bbc-world",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-04T09:34:51Z",
+   "title": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption",
+   "link": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html",
+   "source": "nyt-business",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-04T09:33:03Z",
+   "title": "Biogen stock rating upgraded by BMO Capital on Leqembi uptake, pipeline outlook",
+   "link": "https://www.investing.com/news/analyst-ratings/biogen-stock-rating-upgraded-by-bmo-capital-on-leqembi-uptake-pipeline-outlook-93CH-5066632",
+   "source": "investing",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-04T09:33:03Z",
+   "title": "Why is UiPath stock tumbling today?",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-uipath-stock-tumbling-today-93CH-5066633",
+   "source": "investing",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-04T09:32:47Z",
+   "title": "Citi names Carlsberg, Diageo and BAT as top beverage stocks for 2027",
+   "link": "https://www.investing.com/news/stock-market-news/citi-names-carlsberg-diageo-and-bat-as-top-beverage-stocks-for-2027-5066631",
+   "source": "investing",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-04T09:32:06Z",
+   "title": "Neocloud stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+   "link": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+   "source": "cnbc",
+   "tags": [],
+   "tone": -1.0
+  },
+  {
+   "ts": "2026-12-04T09:31:10Z",
+   "title": "Kyntra Bio CEO buys nearly $2,000 in common stock",
+   "link": "https://www.investing.com/news/insider-trading-news/kyntra-bio-ceo-buys-nearly-2000-in-common-stock-93CH-5066630",
+   "source": "investing",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-04T09:31:04Z",
+   "title": "Erasca chief legal officer sells $2.47 million in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/erasca-chief-legal-officer-sells-247-million-in-stock-93CH-5066629",
+   "source": "investing",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-04T09:30:57Z",
+   "title": "Erasca director Julie Hambleton sells $1.58M in common stock",
+   "link": "https://www.investing.com/news/insider-trading-news/erasca-director-julie-hambleton-sells-158m-in-common-stock-93CH-5066628",
+   "source": "investing",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-04T09:30:29Z",
+   "title": "Why is Samsara stock sliding today?",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-samsara-stock-sliding-today-93CH-5066626",
+   "source": "investing",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-04T09:30:21Z",
+   "title": "World food prices extend monthly fall in November",
+   "link": "https://www.investing.com/news/economy-news/world-food-prices-extend-monthly-fall-in-november-5066624",
+   "source": "investing",
+   "tags": [],
+   "tone": -1.0
+  },
+  {
+   "ts": "2026-12-04T09:30:04Z",
+   "title": "Indonesia stocks lower at close of trade; IDX Composite Index down 0.29%",
+   "link": "https://www.investing.com/news/stock-market-news/indonesia-stocks-lower-at-close-of-trade-idx-composite-index-down-029-5066618",
+   "source": "investing",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-04T09:29:28Z",
+   "title": "Why is Guidewire Software stock tumbling today?",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-guidewire-software-stock-tumbling-today-93CH-5066617",
+   "source": "investing",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-04T09:27:02Z",
+   "title": "The Federal Reserve Looks Certain to Hike Interest Rates Next Week, and Here's What It Means for the Stock Market (Hint: It's Not Good News) - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLWlpTGNTbjAtMjNrdFI1Q1JaY1FYdTc3QmRZVzdGekh0ckZQY0lFdFJ2cU13N0tydWh3M2xSTEUwNWlvMjROYTJCc0I4RWNYXzhqdURuZ1ZwOV80RHN5eHFLdmRlMTNxaFhCZTBJTzRPWWp3N3Q4YWl3QkpIRXhtcnpGcFNoSnhvLWRTcTE2QzBDczcwNE9zWFBMMWJsX08zM1Vob01Fc3duaHNYZlFaWkdFLVJ0V19WaWpPbWV4bGp4U1k?oc=5",
+   "source": "gnews-fx",
+   "tags": [
+    "USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-04T09:21:24Z",
+   "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+   "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+   "source": "bbc-world",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-04T09:13:50Z",
+   "title": "ECB and EPC Partner to Standardize Digital Euro Payments via Existing SEPA Infrastructure - FF News",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa2JTYlJiSXplTVREdEZKLWNrZkZXeExaaHVPTHRXMUVMSTh5dWtkcTc4QzI2cHQ1WW1zaEloX2VzR3NINzdwMk5YY2VTZlVnNE13a3JXZ0Z4QTdGWmh3dm45bU1EdldKdTd1NHlPcXJ4SUdlQ1F0RTJkNjN3YWtOUVdMRFZEV2UwZTN5V1Q0MlNoSVV3dVhTVEtmTEgzOEhBLWsyZHFpREtTQ3E5VjlMWmE5RQ?oc=5",
+   "source": "gnews-fx",
+   "tags": [
+    "EURUSD=X"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-04T09:07:43Z",
+   "title": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
+   "link": "https://www.cnbc.com/2026/12/04/ftse-100-ai-volatility-uk-stocks.html",
+   "source": "cnbc",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-04T08:58:55Z",
+   "title": "Iran's IRGC claims 3 tankers hit mines since last night - Tasnim - Forex Factory",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTkVmNHItbC1IU3hlaVFxd216TTlTV3BXV2plNHVQVWF3Z0gySFZsbzQ4aUhoblB0QjRNOUVoZ0RKa0t1d1dLbnZTVWFRNUtRTnR4eTZjSFh3WWd2V05MS0NxSktURXRUQ0cwdGFHeWJyUk02RGhRcVVxZFBCRXQzOGtxMnpRR251ZFBKX0JB0gGTAUFVX3lxTFBHWVdfQVJFYmNuUTE5NW0xNEFtNFpmMUtEZTBrem1taC1fRGtoS1d6d2lRVUJDeVJkdzFXOW5oYXRQVDhqVFJFV012U1pTWkN5Mzh5cDN1ZDZISnQ1TnB3TGM3VjI5Z1lfeUF4VXUtd1B2TGd3NHBQVTRwaWRIWl8xZ0M5UmUyYjFKWVQtdDBjN015NA?oc=5",
+   "source": "gnews-fx",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-04T08:43:45Z",
+   "title": "ECB President Lagarde holds a press conference, in Berlin - The Daily News | Texas' Oldest Newspaper",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcTNWbXBia25ldERYZE5iSk9zWU9LenlDdGZqMVBtNnZiYndndVJKc1ota1dHSjhkTzN0VFNQVlUxU3didmY3c2NsbDlORzViOVJ3ZC1ibGRRVWdTM2Q4QnBzbGE3T0xDUFJEcjhmbzhTTUw3eDJFRllsVjllSGpwNXVsWHduRkFsc01QX29UZmhUcnI2SGx2QVp4NWxPQXdqUUVrYWY0VEhlbktncmNRaVZfTkNMZHd5cXdobTdTeXJJZlh0TFdWRTEybG1saEFLdXB0RFBsYWd4bHhZTmF2RUdvU2hUUQ?oc=5",
+   "source": "gnews-fx",
+   "tags": [
+    "EURUSD=X"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-04T08:36:19Z",
+   "title": "IREDA secures $100 million ECB facility from SBI - BusinessLine",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZVRHUmVITWhFN2tOZ2hvQ0ppRWRxQlpPallvbGM0a3kzSFB2WnFMbDdCbXVtQWw1WWMxSWZibElnYmc2X1BpcWxwU0JmREZDQ1M5Sk1VOENoOHYtdXRvek51SGExQk5oMFBTWHlhY0JtZTB2Y0M1c1pGU200dUF5RjVDWGdteDZEdHBUMllqZW5BNWFBbUVnU0Vyc0xuU1VKc01lTGlZT3dyRVlIRlRDODNtd1jSAbsBQVVfeXFMTWoydUlWSk9PTDYwMjcxNFJiM3hmQ0ZPWEYxaEFrU0lhbEp5NkRubXZwWWNsYUR5OW9FNHdoalRBRnpSRXA4VGJlaXhya1Fsd19zOUtwNkFWRFZEMk8xRmtDVkZ0OWpXeVZfMlJtbFJGOHZ4UzB0bElUTzk1X3hhVGRPLUdvQ3dOSWFPZkRFbmtYRkdJaVZaZUJQTS1KWXNMSEtkQ05rZWR1a3NpNXFsTC0xamJOci0wYWZESQ?oc=5",
+   "source": "gnews-fx",
+   "tags": [
+    "EURUSD=X"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-04T08:29:30Z",
+   "title": "Strong U.S. Jobs and Economy Make Federal Reserve Rate Hike Likely - 매일경제",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5kZWdZRXpQQ3ZRSHNhOVRjWlZ4bFA2S2ZYbkY4dHpjeDVLbHVLTXJUR1M4NnFUSEpmNVVpUzNuTnF6RUtJRjJoWUk5bzE0Sk0?oc=5",
+   "source": "gnews-fx",
+   "tags": [
+    "USD",
+    "rates"
+   ],
+   "tone": 1.0
+  },
+  {
+   "ts": "2026-12-04T08:25:00Z",
+   "title": "Tokyo Forex: Dollar Stays Soft in Upper 160s as Nikkei Plunge Exhausts Selling - finance.biggo.com",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iVmxEQk5Wd2F5cDNYTWxINUdPdG9LX2NNWG1xdTBYd2FDLXFwVHJ1MXpUeGZLSmRXTlJ6eTgtS3JQbXcyTmd3c2hDV2NQSi1QWWF6SjZDM09FblBYck5BaHMzS05rd2JMRWQySXVHdDZBeGs1bVE?oc=5",
+   "source": "gnews-fx",
+   "tags": [
+    "USD"
+   ],
+   "tone": -1.0
+  },
+  {
+   "ts": "2026-12-04T08:20:35Z",
+   "title": "AI adoption could boost euro zone productivity sharply, ECB's Vujcic says - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa0ZVRUQwMHl4Y0xKZjZoS2txTmdIaXhITnRaX1ZvWk9uTXhYQ3phOU0xN2FxMEE1Yk9nSjJoMGFNN0VPUFRROEpTeGNwMnp3MTFJLUJ3SC1PS21lZksxRVZkNXJYRk9yekpSZklNQ3pEc0xZcy04bVRxX3NlQmZsN04xR3h4MEgxeTlrRjVFaUsxMmIxdmZCRDFvenhHV0s1UlJDdXRMZGFrWkZVTUdGY29IWVROYUNfdWc?oc=5",
+   "source": "gnews-fx",
+   "tags": [
+    "EURUSD=X"
+   ],
+   "tone": 1.0
+  },
+  {
+   "ts": "2026-12-04T08:20:20Z",
+   "title": "AI adoption could boost euro zone productivity sharply, ECB's Vujcic says - The Lufkin Daily News",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQNk43OGljUjJWU09uSDVhQm1wczBvU2NhVGhZYVFHRWRNVUJKTXBaZXNMRGZyWUR2V0JtNmx0WDR6eFpWRWZtWVhVU3ExMmg0UnBoRlpkSVBaS3BHUHhvUVR2clBselJHR3RBSDZza0FHT2VHWXdlaW4zb3pYbmxhNXczcWtWMnhMdV9SZWtRbVRLZmZBYy1sdklLTjMyNUY4bEpaNV93NkVlLXV5NEFuMU9OejctMlFlQktEMC01ZFI4QVZTa2dWbG5IQ1llOEJNY0JiRVd4S2NfMnZsZkpnOXoybGp3MG9jQkhUVlJEWkhnTFF0dy00bWdIbERKb2o3?oc=5",
+   "source": "gnews-fx",
+   "tags": [
+    "EURUSD=X"
+   ],
+   "tone": 1.0
+  },
+  {
+   "ts": "2026-12-04T08:20:20Z",
+   "title": "AI adoption could boost euro zone productivity sharply, ECB's Vujcic says - CNA",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOHBxTGJUN01FRFRZeDhoS091TFJ6a25PczRScHRhWm81enlZNlo3d2F2cUo2Z3dfU09BejFXSEFucjJjMnA2UmUtM0JGb3VKb2tCRW1iUy0yY3ZpaVpQMmZLd3BOa0JlM3lMVmtvVngtUnpycjZtVF9BZlk3Q04yNlhpRzZ4VS1fTExCZ1BPVUkwX0FMdE01ZmtVUUtDOG1HTnMyYmMtaVhzalV3U3A4a3JMaWJnQnpmQVVsQw?oc=5",
+   "source": "gnews-fx",
+   "tags": [
+    "EURUSD=X"
+   ],
+   "tone": 1.0
+  },
+  {
+   "ts": "2026-12-04T08:19:26Z",
+   "title": "The AI opportunity for the euro area and the ECB - European Central Bank",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNnZiQjEtdHF2eHk4bm9Wa2FZeHhDVWtkZm42RXFWVTJ0UkRlQTdlczdlNHN5aU5vU3JzRkNwOFc5NHpTa1RlUmxvZS1qcFpvNGpJSmJSVXdoeTVzUXBmMWgwT2V3SVN4cXVYeUxpMDVfSmZXdHRick12b2lVaU02QmhxMU51aXdMSUE?oc=5",
+   "source": "gnews-fx",
+   "tags": [
+    "EURUSD=X"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-04T08:18:25Z",
+   "title": "AI adoption could boost euro zone productivity sharply, ECB's Vujcic says - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOX1M0Q1VPOGZ2c1hYV3FFbkJDQUYzREJXbUtITFBKbzBVeTJvZ3oyQ0ZwZV9XMHVuaGZZUGRIelQxWVhxUUd0VGtpWUI2dWIyY2YyYXRydFVDZ2todTNsXzl1WXFkaHF0T1FzWnFZZFA0YWpJY1dSNjVlbFAtVmtrMkk4WmRLZ2tFTlVwNmhZYi16c2o0T3dXa3FnNkJIckVWbE5xMldDdTIyRGtiSHBqbUtPcWJlbEVXTEU0ZGpia3UwOEUwTDdPbjhTazA0R1NXTjFyUmFnb291UQ?oc=5",
+   "source": "gnews-fx",
+   "tags": [
+    "EURUSD=X"
+   ],
+   "tone": 1.0
+  },
+  {
+   "ts": "2026-12-04T08:15:00Z",
+   "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+   "source": "ecb",
+   "tags": [
+    "EURUSD=X"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-04T07:54:01Z",
+   "title": "Forex Today: Key Employment Data Loom as US Dollar Consolidates Gains - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaWxOZ0lTWnpoRUpaODl0YlNoR3puc09wcWpMYTFrd0NkZktxMG1xNkplaWJxdDJpX2ZZdjljR01meXpJYmJ3ckF2aVIwVGtINFpOeWlXX1hNSUhaaEd3VjgyNFRyak01d3BhUXYxa1REbWdhNHlBQklORlhFVmFuYUI1Q1BOWmx6bkl1OXVqenlIOFU1aHk3ZW94d1JRS3pYX2tlZzNVMmZPYkJjbHBLNVVEVTM4bm5XLUFtbDVqcEtrSU1WMnNvRExoVmZjQUFJQUdNOGhFc3o?oc=5",
+   "source": "gnews-fx",
+   "tags": [
+    "USD"
+   ],
+   "tone": 1.0
+  },
+  {
+   "ts": "2026-12-04T07:52:32Z",
+   "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
+   "link": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": -1.0
+  },
+  {
+   "ts": "2026-12-04T07:47:00Z",
+   "title": "In October 2026, French manufacturing output increased sharply (+2.2%) - Forex Factory",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcWduZkVqX0tiU05VcnVYTnRncG5OZWpfWjFuOWNYVUo1Zi1qODZWZXJaZUJERmotTUlheFNVTnFwNTVKY252UXZkLXdWR19fOUdLQ3ZUc3AtajlxNHZzLTlOejRlemxmWnV0ZTJWb3NYVU04ZjBoRGl2STlDeUc2WDhlSGNKZXU4NmZWZFZVSmc1dm5UekdZY3hac2M1aHh0WEUzRDBR0gGrAUFVX3lxTFB2T0NVR0tnRWk3dXVOZXg0eGFheTI5TkpkVUZxWFRsWVhxWjZyS2p6cTFvME5nUTZsQWU0MVVwUWVQY2RkbUt1WTVnNzRMNnVaMFJzOFg4WGoyWmN3bkJiSjRGNlNrYVprM1FQaFJjWWFHM0NKYTN1ZHNoUVlqMU1xTzhMNW4waW1ZQ3J3X2R2VTBZSGM1WHdlb214QWw2ZFJEclRMajkzeEl4UQ?oc=5",
+   "source": "gnews-fx",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-04T07:41:47Z",
+   "title": "Forex Today: US Dollar consoliadtes gains ahead of critical employment data - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPR01nb0hVTmw4SEdaSTVvd2RBQnNfRHVRVXgyMkRneEpCYUg3aDQ4Y0p6Q1ZCdHZ5MWFWbzUxbUhTTlhuc0Zpb3A1cHBhX0dFODFXQnJjdjFlNjV3WXhOa2J6aE54MUh1TzBhOF9LYmttb2VUSnlIckw5MWpLOWgwVGdTM2lIN3Z0WXRJX3JvN1NTVHNmS3RaZ0FubFBsc0QyVVlnM1FySnRBQS0wMUgyWHdhd2tXcTVLTFNPckdKT3czVVF0aURWaUlDdk45bktiZUhodEdRTQ?oc=5",
+   "source": "gnews-fx",
+   "tags": [
+    "USD"
+   ],
+   "tone": 1.0
+  },
+  {
+   "ts": "2026-12-04T07:26:12Z",
+   "title": "Forex Today: US Dollar consoliadtes gains ahead of critical employment data | FXStreet - شبكة تواصل الإخبارية",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LX1VMUDJGOVNhSkI1ZF91UU9YQ3RvUDFsSEpCM0xyN2VDUE1QMW9rZkhoVkJpTENCTVFiRE1DQzVkRXY5SWV1WDlIQVgzUXdmYmZR?oc=5",
+   "source": "gnews-fx",
+   "tags": [
+    "USD"
+   ],
+   "tone": 1.0
+  },
+  {
+   "ts": "2026-12-04T07:18:21Z",
+   "title": "What are the main events for today? - investingLive",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1lbUZfckg4WXlzRHRMLVVxY0lvYzRmY0ttd2FOVnVUN3NaLTd0U1NpOVlpcWl1N0NiTjRROUx2anlXbVRrSUlOY2RGNndMODJscmxGeHFnc0Q4OEl4Z2UtbXVCUDVobW1xa2lJTi1lcHgtYzhmTVU0R0lB?oc=5",
+   "source": "gnews-fx",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-04T07:18:00Z",
+   "title": "Forex dealer testifies he converted P18B from Romualdez aide into checks - ABS-CBN",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY0VRMU1BNlNsU0Z4U1EyUUp2RU9QWlJURy05OFVGTUFxTzF0MzZ6SURZU1laM0ozTjd5SjI0TE45OTNkYkdfaEZsQTNOVlJEalB5T1F1WnVZYk5yd0VvSGQxTndqZTF3UTE0aXUyOGtMRWlIdEVVd1ZCQ0plTVJFMDVZU3cwdmJTRDJJVmJPV0hVdlhkLWI3bkZkck9BVUVNZjNqTE9VWUdBNl9VSVBkUE5YcUtqNEZQVEV6dWtrZWU?oc=5",
+   "source": "gnews-fx",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-04T07:17:55Z",
+   "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
+   "link": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph",
+   "tags": [
+    "ETH-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-04T07:16:32Z",
+   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+   "source": "bbc-world",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-04T07:12:22Z",
+   "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+   "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+   "source": "bbc-world",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-04T06:57:20Z",
+   "title": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
+   "link": "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html",
+   "source": "cnbc",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-04T06:55:42Z",
+   "title": "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1",
+   "link": "https://www.cnbc.com/2026/12/04/max-verstappen-f1-data-driven-ai.html",
+   "source": "cnbc",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-04T06:53:10Z",
+   "title": "Gold, Silver Outlook: Old Relationships Break Down as Crypto Melts Down - FOREX.com",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaFpiRW56VGRfQ2gybks2eG92QlZjc2lWM0JFOVNPTlZrSC15WVBaZFJpWmVqUlBobXg2a0JnSlUyWFlPR1l1ZHp3UHBCRS1uOEM2blZPRUhFNDJUTFdYMGtGZFRGRThxRjBVb2tMakxGWlVvb0xTZWxtNzVSWUxqeHFlWnR4SzREYlcyQTR0NDU2V3hxd2FPZDVoanllczRvN2pFWlYwT2dnaGY0SUZzU01sbDF1VmM?oc=5",
+   "source": "gnews-fx",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-04T06:53:09Z",
+   "title": "ASX 200’s Seven-Day Surge Faces Its First Major Test - FOREX.com",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSXZfVkEySFlMNWNDa0ZkOHRFc1lyelU3NHRMUmkyTUZLRHVUclNjcXU5eHpzUDBOYTNwUGZRQlBUeE9tNzc0YUNSNEc3TWJkSGVlZWJIa3ZUajBIUGdCZThFSVVyV3lLU0hnTEJ6YnMzM2NQV0dNVXNpSHBUNEZ4V1ZtZmhCUzhBVXI2eTYtUk5ETEphUFpBV2FQVURJVWY2?oc=5",
+   "source": "gnews-fx",
+   "tags": [],
+   "tone": 1.0
+  },
   {
    "ts": "2026-12-04T06:50:38Z",
    "title": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
@@ -205,6 +588,14 @@
    "tone": 0.0
   },
   {
+   "ts": "2026-12-04T06:23:26Z",
+   "title": "ASX 200’s Seven-Day Surge Faces Its First Major Test - FOREX.com",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOFo3bk5VTUlISjRpTWhva0FsUzQ1M1Z2aW1na0ZGRlpaNlpBNVNtbGptdlVRUmhvTlhkcGRadENfX0VqdFlVZURVUkttWXh2Y0Jxb0dDbERMR0Mzbmp5ZzlndDJMNk5Tb3RHU18tOTQxUUdMTkRjQmVwY05wSThKalZHRG9nN1o2MlNxQm5DcWh2WTA2dldCczZ3cXY1NU1Zc1diQmFVUVNuWmhq0gGsAUFVX3lxTE04WjduTlVNSUhKNGlNaG9rQWxTNDUzVnZpbWdrRkZGWlo2WkE1U21sam12VVFSaG9OWGRwZFp0Q19fRWp0WVVlRFVSS21ZeHZjQnFvR0NsRExHQzNuanlnOWd0Mkw2TlNvdEdTXy05NDFRR0xORGNCZXBjTnBJOEpqVkdEb2c3WjYyU3FCbkNxaHZZMDZ2V0JzNndxdjU1TVlzV2JCYVVRU25aaGo?oc=5",
+   "source": "gnews-fx",
+   "tags": [],
+   "tone": 1.0
+  },
+  {
    "ts": "2026-12-04T06:23:09Z",
    "title": "Sending money abroad? Know what banks must now disclose on forex services - Business Standard",
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdEhzR3pFU2FfQUswNXJ6R1ZmdnpxaV91N3hBWjNrblNyTDRMSk92QVVtcVhndE5CbzBTUURmOEtZVVdic2UtNGlSbm5wUmxZUTFXSV9XTnotejh6SEFzSFhwQTJEbWJmajlZS01YczFXdmxKWnR3MkFxMjhna0VNT0dPZUhOek5CWFMyVUNLVmxxQUZrWnhIeHIzRkcxemtiTXAyTld1MWdTbktzLUl2bDU5NHU4TGRyd1RrbFJWVGdyWkJ1ZjVYMWowTVdzSURHaGt5WF82ZWxuelo5ZmNyYXBhLTRMUdIB6wFBVV95cUxOd05YSlpESnJTem1WVGdBRklESDB2eFRFbkx2cXpxRWdZdDJtdjZlTllQQnhGdlB5Y1pKNDYtQmNQYlVNX0tZSE9SR2N2bnlsNHhpWjFEanM0U3lKNHBHVERSczR3anZ0UzhfVUljT1BIV0JMMEV3WUwxS1hCY21UUmszU1FmVVB4T0plV3J6RzlQeEludEp6MU5XeVZ6dVFmbTJLSHA5blU0MU5lZHB6VUVHUjBHQ3AwM1l5eUUxUGRJVHlrQ1Z2NlhwRnBYX1hmOEJzdURJRmdvY3pucFRobzhpc0xhWmR1ZGpF?oc=5",
@@ -219,6 +610,14 @@
    "source": "gnews-fx",
    "tags": [],
    "tone": 0.0
+  },
+  {
+   "ts": "2026-12-04T06:21:13Z",
+   "title": "ASX 200’s Seven-Day Surge Faces Its First Major Test - FOREX.com",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNmFZLWdVb3NMQm5IZ3FKeElZc3pESmtmbEwtdjBkc2E4UTZKLTc5UlUzNUM5a2UzQzRFc1dqTzJ3N0NOQlgyQkhZM0F3aGpxc3ZlZDIzbV9OOGRod1ZITU9WWnVMdk1rQm1mTHhCX0p2Y1M0WWQ5bTUxSWY1RHR2dVBBVlB0dHN2eHVLTTlFb3F0Uzlic2trTlljc0Z2alA3?oc=5",
+   "source": "gnews-fx",
+   "tags": [],
+   "tone": 1.0
   },
   {
    "ts": "2026-12-04T06:19:31Z",
@@ -250,6 +649,16 @@
    "ts": "2026-12-04T06:15:00Z",
    "title": "Federal Reserve, Hip from Head to Toe [★Photo] - 스타뉴스",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBZeDJKR0VVNXBnZUdWSmRyYWtfczNGRWE5amJtRjU3dVRtRWpGRVhuMVpCRmNGa0RNbzhTLTJfY3dFWU9rUHlydnVISjZQb1M4cU1WQl9vWlBtX3g0cmxZc0phQU9IbmYwaHVLSWZWaS1vcFBLSFowWA?oc=5",
+   "source": "gnews-fx",
+   "tags": [
+    "USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-04T06:10:42Z",
+   "title": "Federal Reserve: Elegance in Motion [★Photo] - 스타뉴스",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ueU1CanpFcHhXalE2c1B2UWJXbk0zSGFsaE9ldXROZ1k0eEdMRHg4b05hczZXRk5mVHBfTTNCUWlzVVhPc1JULWxqSll5V2tJMHVCbWE4SUNZT1czOUpqQUwtUERxVUJnSzZHSEtjLWVCTTZFTGYzQg?oc=5",
    "source": "gnews-fx",
    "tags": [
     "USD"
@@ -313,16 +722,6 @@
    "tone": 0.0
   },
   {
-   "ts": "2026-12-04T05:45:05Z",
-   "title": "Bitcoin hits two-year low over AI encryption fears",
-   "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-   "source": "bbc-business",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
    "ts": "2026-12-04T05:36:00Z",
    "title": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX0x2S2tlM1BEX1VkRWJvS1lFcVRpQ0I1d1JCd2RyaHBVNERtaFZvY0J6UlNEZ1ZQYUoyV0J1VVV4NkhQeE9JMHN3czlBdWYxeWxZdnRVOGs3N0hxNDNsb0taZXRYZXNwWFkyNURXWnZwbko5SHoyY01xZ0k1RnoxamszOFNidmlxTjl4ZmRR?oc=5",
@@ -341,6 +740,14 @@
     "BTC-USD"
    ],
    "tone": -1.0
+  },
+  {
+   "ts": "2026-12-04T05:34:00Z",
+   "title": "AUD/JPY Outlook: Rising wedge meets rising risks - Forex Factory",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZXVaVlZDYjhCRi1ZX0YycV9QZTdOMnRFeW42VEctbW1RM2RRbTNrMXYwanJXQTcxdDItZ2RSVnlZZVM1Ulk3R1VmUzFQSS1hVXJBWDhiQ0NfeTR0OWtsbmVKMENxZmFxTVZNMVh4TVdjVWxJU2dIZlhFdHJXMkY2WGt5R1huNzZMM21EMzV4Wjk5d9IBlwFBVV95cUxQNHRoWHVKTmRJWmVtdThjS3c3Yk9sU0lqWnVVeXgxT0ZsWHpiLUxybDRZSlRTZnlka0Z5MjVsZkw3WU1xOXpWMjRhUTBBd3M5NUVEUGl6TXNMX01wbDhoZHQ3Z0xEUmVWdEh1U3hQNlJUN1RmaXhYSER5NHUzQTc2LVVYdFJSNWdJa3hYVTFhUW1hMFRWcC1V?oc=5",
+   "source": "gnews-fx",
+   "tags": [],
+   "tone": 0.0
   },
   {
    "ts": "2026-12-04T05:20:00Z",
@@ -597,14 +1004,6 @@
    "tags": [
     "USD"
    ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-04T03:39:36Z",
-   "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
-   "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-   "source": "bbc-world",
-   "tags": [],
    "tone": 0.0
   },
   {
@@ -939,7 +1338,7 @@
   },
   {
    "ts": "2026-12-04T00:09:49Z",
-   "title": "Three pairs of scissors? How to win at Secret Santa gifting",
+   "title": "From spending limits to wacky gifts: What makes a good Secret Santa present?",
    "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
    "source": "bbc-business",
    "tags": [],
@@ -1092,6 +1491,16 @@
    "tone": 0.0
   },
   {
+   "ts": "2026-12-03T23:15:32Z",
+   "title": "Trump says Federal Reserve chair Warsh reached out to praise economic growth - Loveland Reporter-Herald",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5sLW1MSVVXeDQyUDhzZ2pYdENVVS12UGZobmt0dG0teEt1Rm5kQ2R1VllFbmZCTGdQaWwyNTJ4MFdEOFEtY0Z5TzNRd2J4V2RHa3A4a1BNTE1mUHdxdXE5NkI0SG1sZ25FeEQ0YWcycHBXQm9nXzhKejln?oc=5",
+   "source": "gnews-fx",
+   "tags": [
+    "USD"
+   ],
+   "tone": 1.0
+  },
+  {
    "ts": "2026-12-03T23:14:00Z",
    "title": "Stocks Recover from Bitcoin Selloff as Cybersecurity Stocks and Chipmakers Rally - Nasdaq",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMmpqZ1B3a2tyQ0txRnpuVGIzZ3Jub2l4Sk54Y1N2ODF3Q2pTUGhMb3UzdkNBNWtOdDdHRDdDRVBoZkwzWGZkcXBDTG4tTFhDb1pqNkZEOFdHUlVobDIxOTFwYjVCSHhzRVpTSXgxVGI0N1BoTjE2S1NoamR5cWdGSnNzb2tJbThsVlJxZGpEZmlkcGF1Z0dUb2FBc0FBeEhRWHBjMWNzaw?oc=5",
@@ -1149,14 +1558,6 @@
     "rates"
    ],
    "tone": 1.0
-  },
-  {
-   "ts": "2026-12-03T23:02:31Z",
-   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-   "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-   "source": "bbc-world",
-   "tags": [],
-   "tone": 0.0
   },
   {
    "ts": "2026-12-03T22:59:13Z",
@@ -1245,6 +1646,16 @@
    "tone": -1.0
   },
   {
+   "ts": "2026-12-03T22:42:01Z",
+   "title": "Trump says Federal Reserve chair Warsh reached out to praise economic growth - Toronto Star",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOQWtPelJGd3VyejFCWmtOTVpCOUJsRmFXX0YwZDJtaVVfZVhzQURSejlNbWNuMzBmbThEVGF1cmhGa2lzT3RmdlF5MnBmaUh1S3p4a3hqZ3ExVUc3SWRBNkd5NmpBY3V6Nk1zLTJRSXdid09mN0YyeGhKaUpDLXlJWXQ0SEtfOE82dzZEcFg3bTQ2MWJjMGxUSUVZcXhjRklkLWtJdEx0UXFiT0NpTkZMT3NibFF2Z1dEdFVxRzhkakdiREJsRUwybDY5NXQ3bUZxLXFxSlhQQUtnQkxESWhubzBjMGE0T2JvZ1poSHB6SEFSamF2cG1VdGp6NA?oc=5",
+   "source": "gnews-fx",
+   "tags": [
+    "USD"
+   ],
+   "tone": 1.0
+  },
+  {
    "ts": "2026-12-03T22:41:37Z",
    "title": "Trump says Federal Reserve chair Warsh reached out to praise economic growth | Associated Press | syndication news - Enidnews.com",
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYS1Lbk9CYzdIdm9pTER1Q3JCR2ljdWFyT2cxNlJSV05Cc2FUTEx5M2RIWmJ0NFpjZ2RPMmJpM3JBLXFsbVlXam1UOWg4ajIweXB3NVFIZ2tjYmRMVE5yd2plcEJwVy1Ed2dKaG4tdUpzWkY1SjkwZm9KeDhrNl9SQlZLVWxQaHdidDV4N3Uyd1djX1lsd2hqWjRmUjljY1R2Z3REcDQxSUl1bElZbXRlTnZScXVwaW4zanZzdktsbWlpWVZXWEhyNE44aUt2b0ttS0xEbE15cFVwYmd5eU5hMzJwYUI4RWdHVnkwZmZpVQ?oc=5",
@@ -1258,6 +1669,16 @@
    "ts": "2026-12-03T22:41:37Z",
    "title": "Trump says Federal Reserve chair Warsh reached out to praise economic growth - Eagle-Tribune",
    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPaDQyUnB3ZGw4bXA3VzNZeFNkNXFOcTNINFRpOHNILUpqV2pTa1ZianpyNnFsdXNNUFl3VzdVdEJPTVdiX2tEbDN5MHZGLVJiWlowY0tFTE5VcU9HT2Q4Ry1YZzFfbnc3OEt1RmM5NnZXZGxzMWxFMGQ4MFpxM0xncFFOaTdrZy1HbUxGd0Z4YkU5cmk4X1M1OEJGREZpdFhvYkFtaDBrLV8tVXo5dnBPUzR4OGoya0tMMm9xc045ZFQ3TXVsREJPWU54WUx5NG1xYjZaTC1zZjFYS3N3dW05aVM3MnkyanNNeGJGMDZFdkZUcU53?oc=5",
+   "source": "gnews-fx",
+   "tags": [
+    "USD"
+   ],
+   "tone": 1.0
+  },
+  {
+   "ts": "2026-12-03T22:41:00Z",
+   "title": "Trump says Federal Reserve chair Warsh reached out to praise economic growth - ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOFBKY0FvMldDTE42enlPS1RKZkhFajhnbXc3ekxYMGpIdWVYNzA1dW5MeVZ0LThGeDV6SndIZ191cWJnVGdlYjZrb2w3Z0ZaRWs5Ukc0SF9XQVIwWC15N1ZDcERuaUEwVGhMRi13RWFvS041NlpLZnMwY1JVd1ZqYl95SHl6V19IcXRDTHNHYjEzT3BhRUhOR0FETXZmcVRmR2l5eXlYTUtWaHoySzM00gGvAUFVX3lxTFA4UEpjQW8yV0NMTjZ6eU9LVEpmSEVqOGdtdzd6TFgwakh1ZVg3MDV1bkx5VnQtOEZ4NXpKd0hnX3VxYmdUZ2ViNmtvbDdnRlpFazlSRzRIX1dBUjBYLXk3VkNwRG5pQTBUaExGLXdFYW9LTjU2WktmczBjUlV3VmpiX3lIeXpXX0hxdENMc0diMTNPcGFFSE5HQURNdmZxVGZHaXl5eVhNS1ZoejJLMzQ?oc=5",
    "source": "gnews-fx",
    "tags": [
     "USD"
@@ -1509,6 +1930,16 @@
    "tone": 0.0
   },
   {
+   "ts": "2026-12-03T21:13:16Z",
+   "title": "Trump Said Fed Chairman Called Him to Laud Strong Economy - The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcUhKODJJdW5QcFMwYkVyWkpNN01YZERtLTNsT0NrTzJOTXJlOWNQU1FIQmlQUjJFbUFJRzFBX3JvRjlEX2kwc1JGeFZUXzBuU1BENk9JUDJvX0lZZXY1TEJ4UG42UWloa0FMbWhtT1B6dmF6d1lFTDd4WnpCMGJrcWNFcEc4a3lNUzZNdlVZYVNEZw?oc=5",
+   "source": "gnews-fx",
+   "tags": [
+    "USD"
+   ],
+   "tone": 1.0
+  },
+  {
    "ts": "2026-12-03T21:09:19Z",
    "title": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
    "link": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1713,6 +2144,16 @@
    "tone": -1.0
   },
   {
+   "ts": "2026-12-03T19:56:44Z",
+   "title": "Federal Reserve finalized amendments to FedNow Service rule - InsuranceNewsNet",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxON2xTUzV0X2Jqa3VWYzBDWjdtd3JVeUNJN2dpc0VEOXRGcjNvdXRBbW13cWVyRDFXTWQyS1R0aG1IT3ZyY1lpaURUSmE3dlFpaFlRdWF0Yktkc1FsaTRRVG5DMTdlVzJLbnpscnluMXhWdFpWbVVqd0p1RWM4RW9GMEpFMzZETDBXclFpQ0pMZ3loV3JmNjZzT2dpS1o5QQ?oc=5",
+   "source": "gnews-fx",
+   "tags": [
+    "USD"
+   ],
+   "tone": 0.0
+  },
+  {
    "ts": "2026-12-03T19:55:57Z",
    "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
    "link": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
@@ -1801,16 +2242,6 @@
    "source": "gnews-fx",
    "tags": [
     "USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T19:23:05Z",
-   "title": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption",
-   "link": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html",
-   "source": "nyt-business",
-   "tags": [
-    "BTC-USD"
    ],
    "tone": 0.0
   },
@@ -2002,10 +2433,26 @@
    "tone": 0.0
   },
   {
+   "ts": "2026-12-03T18:01:31Z",
+   "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+   "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+   "source": "cnbc",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
    "ts": "2026-12-03T18:00:36Z",
    "title": "'There's nothing tangible in this Budget - it's performative empathy'",
    "link": "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o?at_medium=RSS&at_campaign=rss",
    "source": "bbc-business",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-03T17:56:56Z",
+   "title": "CBN opens official forex market to fintechs, sets ₦10bn entry requirement - Technext24.com",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LRksxTjlrY2I3aGNOMl9ORE9HVnYydzFmdzRHY19pdWJWZjZXdTdwaVFYRlBhdWJqUjlpazZwQkNIa2JQRDdnd1VqdGZiRjRMT3cxSE1kaEZPVEsxSlFMdlZHTGRtVEJNdTVsY0RFMXlVVWdQU3lsZDE2R0s?oc=5",
+   "source": "gnews-fx",
    "tags": [],
    "tone": 0.0
   },
@@ -3280,466 +3727,6 @@
    "ts": "2026-12-03T14:11:00Z",
    "title": "Bitcoin Just Hit Its Lowest Level Since 2024. Should You Buy the Dip? - Nasdaq",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQalZNMU0zU1NNZU9Ib1VuZVczcnhrRENUM2IzSVBBRHotcmx2RVlDVUdhWXpIQTMwR1RoeDY1eHZ5WWFrdno0aXlwTkNkYkhCcTBLbS1BZ0lxRXM1ZnpuSUR4LU5Dc0R4Ym4xNkNyVjlwV01IX0poOUEzd0lUd0k4Skc0MUZjT0x5NDRwM1BGZU9qUDA?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T14:10:22Z",
-   "title": "Major crypto political donors lend Trump Media $450 million to help repay debt - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUDFwTmlJNHJqOFlQV29EZkJfRE9CZHRfVm53RFNERjdva2J4cTFyeW5MdWMtQUVUeVNjUGExMFpiWXUxeDF4LXFVRUpaN1dyOU1NSjFNZkhhcnl4OXdSNFJKTnBUS0RtckJpX1h0UjFIaE03NDR4TGY5c3Ria2FjbEdYT0pqaVBf0gGOAUFVX3lxTE5uMm9vRmlwRThTdkpHWW1TblBfbUM2OFFGYlpvQmtmR2drNHZrSktjYmpzQVNKQ2xscDhBYWFjbWxDeXhlRllORld0ODd0S3lmMnBEUVh6U0t1SGZjX2hQdkF2ZVpCbTE5LXJScHFKUXNWTjVXcUJjUEhKWGFRODR2NWhJc1RfYXZ2dk1jRGc?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T14:05:55Z",
-   "title": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSE54SDUwMkN1VXVIX0hMRS0wNmpuYS0wb09pRGlqQmdPYnF0UkYzbXNHSElmbmdXdjlwMW1rYXk2RlF2YVl0d0l3ZDhPOXgxc25xUlEyZklJMWtXWjNSUjd4ZUVqSkZZX1N6bFRfX21Mb1QzS0pzN1hUcllhYVU3Z0xlSmI2RVVsamVJamx1ZGV1bFZidDRrT2I3cGE3MXFHVWJ5MDZQaHlHLV9IYjZzUQ?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T14:04:14Z",
-   "title": "Daily Financial Breakfast 3 December 2026: ECB’s Stournaras Says December Hike Highly Likely While Yen Nears 161 - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5kMGVmajdfZWFTU1FNb1J0MTlzandHdUlHdGoyLU1Dc0pBaXNlbW5PcWZONHFIRFVKY3kxQnZOTjMzaHhHejdQMUVNdExwa21BWi1EV3pIY1NRSWVsYzZaNFZJLTN3SW9PY1A5X0NDekVZeE5sSHk2S3ZQbVc?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "EURUSD=X"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T14:03:18Z",
-   "title": "Lockheed Martin unveils cheaper missile as wars strain weapons stockpiles",
-   "link": "https://www.cnbc.com/2026/12/03/lockheed-martin-missile-patriots-defense.html",
-   "source": "cnbc",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T14:03:03Z",
-   "title": "Bitcoin crashes to a two-year low as Washington and Big Tech sounds an encryption alarm - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeTJwM1BqVDhpcEdnbG1lY3RkOEo5NDJPcTI4eXU2ZTJqaW15SHllUTVTMTZPTFY5VUpFTmZHa0V0cVRtdUVZR0ppZGRPeEhzQkRXVGRUQVJOQ0VGUVVYQmhaTEV1Uk9UOG02RTh0dnBudlREUS0xOEZvVTNTRXNyUVVPcnpyY3pUblRqa1VTSi16MV9tcUN6YlVsVUxGaEo4elhLeGdPMlVyRkxmVkRHQmR2d3hOWkxLTl9Tb3U4U3gtYm9xSmZUUnpCekU2MTlJWGd6Ym15aUR2Nklo?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T14:00:00Z",
-   "title": "Sequoia backs new crypto trading tech platform Twilight",
-   "link": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
-   "source": "coindesk",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T13:58:20Z",
-   "title": "Senegal families mourn after more than 100 dead in migrant boat tragedy",
-   "link": "https://www.bbc.co.uk/news/videos/cqx2wgrjzeejo?at_medium=RSS&at_campaign=rss",
-   "source": "bbc-world",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T13:56:25Z",
-   "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
-   "link": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
-   "source": "bbc-world",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T13:54:10Z",
-   "title": "Bitcoin (BTC) Risks Falling to $40K as Anthropic’s Quantum Statement Fuels Fears - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZUVjcnludFZSUHRJWndHZi1WOWV6WG5wSXdIdGZkZjVPYUhHaWxvaEU3b1FiZFNkZ2FEbUlyZFdKR1Z0cE9HajVGU3FlVWtQV3NsbGtSc3UtUVlyRjEzZVZBd2ZIMkJEQUFRS0pxaGxtelo0d1ZITy1JOVVxV1NZWG5aZm0ybEVIZ3JaN1BxaTkxNEFhNmZqTDVNcE9EVGsyak83VUVfVG1IUTNJaU9PX1BYTHJ1V29XRVhkcU9nTWh2bTJaS2c?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T13:53:31Z",
-   "title": "Bitcoin’s Quantum Nightmare Hammers Holders - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOR2Y1SHJHNWkxZUwxcHI3R1ZHWVkyZW4waHA3ZHVKLW9rcFNPWmVxVzJPZmxNOGxPcklHcEg4WlBhSldsSUNYQmdENk5Iam1ZZ3ZIMERXOHNTOE5LZHJRVUo2SGRXY1hYNHVxX09hV1ZzQ3R4cENRZE90WVRsOGtsdUdkblJPNTkxX1R4RlFneWRsLTVHc1UtN1FGcFdqb3hKRC1sY21kN2I5WjFkamZxY0ZETEN6N2tIRWJfeGxnSGJ5clU?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T13:51:18Z",
-   "title": "Race to form new Israeli governing coalition hit by ultimatum",
-   "link": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
-   "source": "bbc-world",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T13:51:02Z",
-   "title": "Bitcoin Just Hit Its Lowest Level Since 2024. Should You Buy the Dip? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbndDdkIzWVV3R3JVZlJ5c25ZZXdxTUJEQUNHWm50VTRKeGZXaWJmQi1OamhtY29UNVlLUE5yOWpsV0cwZHFwQnFoX1dRMDhKYUlmT1Fma2lEUmRRQ2w0RXpwQTdZWmFQdE9MTzdEQVcweXh0WE5jbmREMFdER3AyQ2Z4UHB2SnRzdHhMWGlyTllhMFNkX19TSDhEWUU3c1VvUEFsMnFRQzlvMzhWRWpJ?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T13:46:23Z",
-   "title": "Buffett's best advice for most individual investors",
-   "link": "https://www.cnbc.com/2026/12/03/buffetts-best-advice-for-most-individual-investors.html",
-   "source": "cnbc",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T13:46:08Z",
-   "title": "Euro holds modest gains against British Pound despite stronger UK PMI data - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQc0g2bXdqbWJsZHZ1aWFxb2toVVBZTFpDOU1YbE85ZXM3Y3dhbENvWXl3NWdrRnd3dnN2UnVnVzVlWjJEXzJfU2ZXUnY0RFdwR3hIdFJGMmt1ZlpNUFhkZkZWVzBlRXgzQ3dKTmNiYWF1RnBtR200SlF6aWhxLTVhb1Zxb1poNHpyR2VKX0pyYU1TU0dPdy1sQV9ycjBYUlFzaDN1QUhxbU90c3ZrZTFtTjQ0Z3VGRzl4MENpWE91aG5PVV8zVklUb0N4alFMZnp2RVdTOVdEXzNjakE?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "EURUSD=X"
-   ],
-   "tone": 1.0
-  },
-  {
-   "ts": "2026-12-03T13:46:01Z",
-   "title": "Crypto teams set timelines for quantum defenses after NSA warning",
-   "link": "https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T13:45:02Z",
-   "title": "Polygon brings payments to rival Base, even though its POL token gets no fees",
-   "link": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
-   "source": "coindesk",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T13:40:39Z",
-   "title": "RBI asks banks to disclose forex transaction charges, processing timelines upfront - bfsi.economictimes.indiatimes.com",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaVJ4dkl2QzMwRmlZUy1qSnlWVmRnT1JrNmFVaWFvRmkzWXRPeWdDMkZ2VWJTSXY2YXhTRlpZZVBCQXk1cGZVYzhSQWgyeWphbEtJZlV2NlBqSTR5RC1JOUxGVE5TaWR3RV9zdGhHaVhjQTBySG9SZVhGQVRaS1ZFdEVzZDgyNEdxMDQ2bjFQRXplRERzTWdMU3NheGVzdV8tQUlwNW5BV1FXWjc4eWZQVmNFUWE4akpqNHJYbThsb0VHeGhtbGc1MDZVTVFubERwcUNJa2JtbnFPZ9IB3wFBVV95cUxQWE1xYXlHT3ViUmk5UVBxZmJ0RjFsdWkxZENJSVFDT08xN1FuVzZPR1FFUlFnNDBYLWEwUW5RY1l0NmNKX29lLXI0VDExMHByekJIeHBwV2RZaDJaT2R6NlBtT0doeXBsVmZwQzR1QmZjOUp3dmtyVnpZbm9EYjA2bEJMU0VoOFZMbGhzaS1BR2lsUmpTS2JoYmFXRU92enUwZzRSWjJRSHctUG5pWTlodGxDd1pLSlZkcVQ5eHp1NzdvRXdzak1WaGp5TXY2azRSLTRhY21KTE41UzNVRDVn?oc=5",
-   "source": "gnews-fx",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T13:40:08Z",
-   "title": "Apple was one of Warren Buffett's best investments. Here's what made it special",
-   "link": "https://www.cnbc.com/2026/12/03/warren-buffett-apple-investment.html",
-   "source": "cnbc",
-   "tags": [
-    "AAPL"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T13:34:00Z",
-   "title": "December 3: Cedi trades at GH¢12.55 on forex market, GH¢11.84 on BoG interbank market - Modern Ghana",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU09iUm9raVV4ZElVdzAxQzFBblQ5b2h1MDZ1c0IxNGJfaTMzdU5HdERPRGJKZlppeWNxQUJWNmxrLUxOS05NbDIwVGcxUjRzSV9reTl1Mi10QUwzdWZhZG5pQ0lUUWszRW13ZGZQQWpVWEVDTUUySDdhcVZVZnR5QUJlX1BHdWxZR0pBVkx6SmN3MndFclhNa9IBlwFBVV95cUxQOV9DLWZETklkN1FtdUhXMDRnYkJfU2RKeHhVQW81M1RWdGZScTEzUVB5SVQwbnpRWGtuV1hxZTdEZ2FHX2tybUlpZFpRTi1hRXZ6MDV0QW9tZFRPeVJRZE9VM1U1Z2pDVjZBZngtbzl0Tng0TUlURFlXb2hJVjRnclgtZi1ORWZaZXhfVUNPM2drRkJ5dWdr?oc=5",
-   "source": "gnews-fx",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T13:31:49Z",
-   "title": "Bitcoin Fear Gauge Hits Post-FTX High as Traders Eye $40,000 - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWHRwZ0szM244XzlzUVpYa1hwR0hTaEluMFpsdmlWSGxUZEhBTTNZYXM5QUtEVGlFUVBSckhBTW1tcEUyV1g5cm42MTNwUUpidEhMcEk5dDZUb3RWSS00YkJHcmJnczZGV05kVlR5QzNwcVJfelY3MlVQcUt0Qkk0ZVliN3lZWmx3N1h4THVGU0NzeC1UbGdIZnc0RVNPdlF3T21rM1lJVUxtbU5TOFow?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": -1.0
-  },
-  {
-   "ts": "2026-12-03T13:30:13Z",
-   "title": "Bitcoin price tumbles to 2-year lows. Is it an investing opportunity? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYjZaSG40eDhONUFIUVpQWUNEU3pFc0RzZjlNLWxPNjliekJvZnBXZ3VGdG4ycHpHdXFCYmNXNUc3b2hoYlhMN0lsM09CUHlHVVpEbGFPZ3VzWkRBd3FTUlg3andhaDN2aUNpWlJwRUJlTHFjSDUwbG1YNGJCNGF5NEc2cl93SWZIaEktVi10blRBRHZ2eGZ2WHZhU2Y5ZkNNaFkwenhCZHhISTZFYmJ0Y3dlX0l5OXlOLUdaYzZIbGM2eVFiZS1VVmdGLVdIRm4xX2lpODlYd21aZk0?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T13:25:18Z",
-   "title": "India cenbank removes $2 million threshold on forex risk reserve, exempts small firms - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNG9QcFBiTXpJZlozNmd5U1JwVTFHdGV5ZkRLbXFJYkxaZ2twV0UxR0tWSnlNT3NZVUluVTdXVWxnNk0wYldEbTFKTkJxVU1tNzhWMUNLbGFNVjZlTUhoellqM1NnMnUyVkYtaGZZSTVDNTB6VEJxNXVUQW0tdTBoNElTZXNCWGVMZ0x3bGlPR1lvNGc5TlE3MkJmRE9UaWw0MnVGX3Yxb0R1TklCSEx0UHFiNzh2UzZjYTdOelZDRGRhOFdRQXcyVEVHQi1yb1AxYU9lOUNQUklMZlRrYml1SHd5d0pNYTJZ?oc=5",
-   "source": "gnews-fx",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T13:25:09Z",
-   "title": "Key quotes from ECB nominees ahead of confirmation hearings - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUnBKaE1UVjIyenVCZzlkZEpqVk5qTjJhMDFWNG8zam9DTDBpTUtHdl96VTBCRmhvSk1hQkt2bmltby1DaUxiUkxpUkNSNDNOZ0FoUkp0dF9nVU5pWWZ3Snc2anh5UUhDSUpsTGhGODExcmlkbFpLenBxTTRDRkJNTmRNb3lxU3V3TmF2WUVtNjAzV2ZlQXg5LUNheEM4dmZ5SHFYN0loTQ?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "EURUSD=X"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T13:24:50Z",
-   "title": "Factbox-Key quotes from ECB nominees ahead of confirmation hearings - The Lufkin Daily News",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPMXI0WFhuMmFqYjN3aW1nLWNiNEtVbDFQV0tDcERGTjE3ME1KRVlSbXVQcHI1QUVnYkdzYWRhS3pKQkw5WG5VcnJTYWFNbF9Jam1ZcU9vUEhiOXBvVGZNQjhpSHk2WG1FV191OFpaaVctRXAta09MUXBhX01VdVA4SUVaY3pQaEFMSUNlbTQ5a0puVGVrU0hXWVQzamVGTnNaSWFIM2NQSmRLbmQxeGVvXzFPZUtNZU5fMG1wMWhFV1gzSTN6V0ZhSjdLYVpxa25wVlliQ19Oc1ktdmtOT1FuMzZ0WGdBbFJsU09yUGtNRE5LNUg0dGhkaEU3QQ?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "EURUSD=X"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T13:24:26Z",
-   "title": "Bitcoin bloodbath: Crypto is crashing after urgent warning stirs fears of an encryption nightmare scenario - Fast Company",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN0dkTllkOHhka1QteFpya0V5MkJDVmtlcGJMSmxPbkFPUW9vNlZGU0xrTUJIenFYU01wNXhfcVpQRERZUGdFN0p5aGFhMVpxaHktaThiSzF3NW1BenE0TUpzQTM2Z0tpd2w1MjhVOFhsazdWSl9jTXFyckpLbENfaXNTeFcyaXJDUW5TTGQ3S1RXQmVoNVJCRFJvMGlXbHRGaC0xTw?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T13:22:21Z",
-   "title": "Round 2 in Washington for Jensen Huang",
-   "link": "https://www.nytimes.com/2026/12/03/business/dealbook/round-2-in-washington-for-jensen-huang.html",
-   "source": "nyt-business",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T13:22:17Z",
-   "title": "Bessent says Europe is doing ‘nothing’ on AI. This French minister spells out why he’s wrong",
-   "link": "https://www.cnbc.com/2026/12/03/roland-lescure-bessent-europe-ai.html",
-   "source": "cnbc",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T13:15:02Z",
-   "title": "ACA subsidy cliff could cost you thousands at tax time. Here's how to avoid it",
-   "link": "https://www.cnbc.com/2026/12/03/aca-obamacare-subsidy-cliff-2026-premium-tax-credits.html",
-   "source": "cnbc",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T13:13:10Z",
-   "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000 - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQVJCSHVWWnQ5M3k2TWszeUUzNjJDWFNUcWswSkpnR19ERnNkNU9HdlMxRHBEcWN6RE04TW9pRWFGWU1uY01iclVkOUJwQ1VjaURsU3FROGo1c3dpSW5CdnlOWjZUWFYyX3IwR3VBUGhEZ1pnX2pQSE9yTkhKQ0JMQ1o5SmRBeDlUY3dvQTkzLW9iUDV3d1hQRnY5eVA5bUdWcjktNDZoWEtZdkxVM0hEVEZDUm1ndmlqYlhnRkd0YXJabGtJMURmcm12ei04ZW92ck9z?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T13:12:43Z",
-   "title": "Trump Media Reveals Terms Of $450 Million In Bitcoin-Backed Loans From Coinbase And Blockchain.com - Forbes",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbml4NTFvZzY5aF9TODJISWp0RkswdnBpSFFpbkFzR1IxWVdoRnhuVDREYTAtR2VmUXNHSnZsSFlYV0hMcGF6c29kdUJWNXJQeHozQVdWb3ZKM0w2SFFhdEw0VjY1RWNBbThXSVVCTkRndExHcGRJRHh2UHFVWTlQY3ZXYUZqRXpwVDVkUVNqRWFZMmRWTkRoTjFmSUVHY1ZZMFNlOHlNbDlNbkc3Tk9EY1hrcGtDcDNxVnc?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T13:11:41Z",
-   "title": "Bitcoin Falls Below $54,000 After Standard Chartered’s Bottom Call - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNEZkeG5mZF82YURwSWljTHJxSjFmMUd0S0xGbHVFUnRSUzRMdWF0SDhMbTkyU21QZ01KdXVuaXR2bGNkVTRYWjVVZW4yOXk4d3BEa2pGczkyNzJIYzkxNHktMUgzNThONGw2cU5UQ2NEQmxOWkFFa0RWN2RmUTd6NXowLUxUNGpuVFpRc3BQNnd0SklfT2c?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": -1.0
-  },
-  {
-   "ts": "2026-12-03T13:08:07Z",
-   "title": "Digital Euro: ECB Report Drops 2029 Goal, Ties Issuance to Adopted EU Law - Tech Times",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSld6MmZaYVdYdlhBNWF6U29qUXRGYklUWk9SNnNXMHZxc3lOTGtpaTFFZ2NDaVJibUxscU1lbVo4Q0xUUkJUVXQxSEQwczN5NUhETW5TVE5EQmRsckxLaENQZXQxWnJVSnBsdk5hemVmdThWb3V3UUdOLVdYOVo1cGdFMmF2dWxHb19SbVpneDBsT2w0OVVWbmdiblBJY1UxeGk2SWdUaE93VEE3Q2E2NGltTXRTQTlmRWdJZF8wX3Y?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "EURUSD=X"
-   ],
-   "tone": -1.0
-  },
-  {
-   "ts": "2026-12-03T13:08:01Z",
-   "title": "In prepared remarks, Jensen Huang says he and Nvidia broke no laws.",
-   "link": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/in-prepared-remarks-jensen-huang-says-he-and-nvidia-broke-no-laws",
-   "source": "nyt-business",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T13:05:27Z",
-   "title": "Local group continues preserving North Florida’s “living libraries” - ECB Publishing, Inc.",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbkRYdzBlNkpsVzR0UXFGa0tJRm9PRmdTODhiWFdDUzd0UWV3M3pQNFB6dHN3MktGUjdWZVJ1RjluYVZKREx5bWtjRklRdTNlRWsweEwzNlZubHhCQ3czdndUU3U1MEstYXVtUmo2MFFWVFR0QXdHUU5oVEd5cGNKX2JOZFVraGViblc2OWlUZGlyTFN3N2c?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "EURUSD=X"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T13:05:21Z",
-   "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German Embassy, UK envoy residence",
-   "link": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html",
-   "source": "cnbc",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T13:01:15Z",
-   "title": "Bitcoin plunges more than 10% on AI cryptography fears - Mashable",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1INHU1OWdhcXJSWW9hR21qNGVVM0tacmxkRkxGbnplMXF6T3FvczVyV2djV0NMWHlyMXkxdzFuaGJPM01hbXQydzJzOU1leEdqMUxLWFlPZ0NsSHhDenN3RDBnZjdvZHc?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T13:00:06Z",
-   "title": "Global Bonds Rally as Bitcoin Plunge Spurs Demand for Havens - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdHN4SkV0bklNUzRsQTR3V3UwOU9zbnROQzlXLU1IejhvTENHbDhlSS1sNnFYVmZCdGl3ZUs4YXdXVXJXRmk2M2VYaUtKMVRLa3hPUVFrZTBtVVZKWENPVk5qN2ViWWpJN2V0UjNVc0ZZSG9XQ0tpbmdVWkJLV05zNTY5UXRQbUV1TFF1ZVVZZGROdnJpUGE2cWdqMUgxWXBabUdxZUMwR2xVR25BalF0bA?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T13:00:00Z",
-   "title": "Bitcoin plunges after encryption warnings - Semafor",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRXFGdWRuMERvRUliUkt3T2NpR0M5XzlaQW9jTFpiZmc4cVRqOWJUUkVSMm1Xb09Ga2cxV0JLTWJvdlNzeHg0Z3NJdzU1cUtHRGY0ZkxtSHh2VmYwVmtfaVlCbmRiemxGRzFSUGdkaGdCSzN3QVp3TnFMUnprbWc3elNJVzQtMFdxTGFpUA?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T12:59:57Z",
-   "title": "What will happen to Warren Buffett’s $158 billion fortune?",
-   "link": "https://www.cnbc.com/2026/12/03/what-will-happen-to-warren-buffetts-158-billion-fortune.html",
-   "source": "cnbc",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T12:55:28Z",
-   "title": "Strategy Stock Plunges 18% to Lowest Since Early 2024 as Bitcoin Crashes - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBoV3pEUUYzM1lwQWJKRkdHWV90ZFFJQVVQd29TSnlBTGw0bXRrcER3Z2dFcV9DWkxWN0lkVUdkdGJQM0htbkgxbDMwNDBMZmRRWlkwMHExLWtvWlJGQ3BhenkxYlVUNEZFMjNlNVlrNk9HVGxYMUtRYmF6LWs?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T12:53:03Z",
-   "title": "Federal Reserve Opens FedNow to Intermediaries and Cross-Border Payments | The Daily Letter - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBKN3RCc2JQX1BTb0tRNGVHck01U09DV0IyT053bTRoWEM2UjExOWYxVThpZkRxVEJqSlN3?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T12:52:04Z",
-   "title": "The ECB is likely to raise borrowing costs later this month, Governing Council member Yannis Stournaras says, according to Bloomberg - marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNjVmeFU0Y2kzaXhFWDBaYjF6Y091bEE4QnVRSGs4RklRdllXeHFWcGhhbGFVQnR3V3JrX1pUWTlaem5FcnBadmQ1eV9aczJoUHZYOV8tNDA3UUlkbFNKR2ZhbDNNcFZsVFdvZ2k3aE9GLUpLRDJKOXFZM2FRZjlJVmpuNTJwb1lySGoweHFJUE4zSEtQY2dRZFdDQmhmZ3N1R1pmRzBDbzd1S0NaUG1WR0h3MHVsN1pvanRjOXd5Rk95dmk5ZEp3cWhaeXQ4M2FCSG5QVExTVDB2N3pvaWxnbDhsZ3ZPMzg?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "EURUSD=X"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T12:52:03Z",
-   "title": "Bitcoin Plunges to $51,000: How Much Lower Can It Go? - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbWxZYjVEUzRzbGlTZHl2ZG11Ql9CdEVPQV9jVDROYUQtVWkycHF1R1V4Z3BlMVVKREx0a1VLblpxUHRDbVpfR2o4S05aZ1VlSnJwTlVqTlhQd1lLZDUtZlY0TW1JQUhPLXVlOUg5a2w4ZlB4ZnVqcjNMSndJN3dWajVESl96QzdZX2RBbzg5QlBUUEwyaTAtcENKOHpOdWVpeThpUFRQNW41MHhfS3NPTg?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T12:45:39Z",
-   "title": "S&P 500 and Bitcoin outlook: AI worries and crypto sell-off test risk appetite - FOREX.com",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPU0pzcFUycFBuUVBzdDRsWE1Pay1ERWk0Mkoya3ZqeG1NSFAzTlJoVVY0cnlqNkVKelRONmlCalFkcHFydUpxaWgtTk5IR0I2cG1LX2tuRk9WZGY1UFI3bFVPcFhMT0ZnUUNYeFRmV3Z2WEZUODVubGZ5SXBDbDRNWldSTjV6bkkxUGVJMlFvYm1CdklzekNJODJ5X3BKSVU2MFRoc1RVd0VPZk9aLXdWd1JaWTVBSTlPa19pWFRQajU?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T12:44:57Z",
-   "title": "Bolivian ex-army chief found guilty of armed uprising in 2024",
-   "link": "https://www.bbc.co.uk/news/articles/cmzxv1dq970ro?at_medium=RSS&at_campaign=rss",
-   "source": "bbc-world",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T12:42:14Z",
-   "title": "Overview - Live Forex Rates - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQaWgwYXRIcG1OcGcwakFMVjg1OWduWmFrdWZiU0RaMVBWRng3c1lUY0wtbmpsM0g4VVRqWGxWYVdkR28tTF9TUldUOWh1N2lBdkpDWU9na2NEeWhiZGdpYjhZaDYwSVNfOHdnNHJhSXVNVTZmMG5SbkRKUldKc3hFZlRGSGFKb1dXdG1uV1BSdy1fZE5Id1k0NklCcFR1WW9veHF2bWFzODFWSWdoYW9LX3I3bkdBU2ZoSVdmUFlQNXpjZmpqbVU4X05lY1NrbkVRbUxKYzJmWW1LVlJpV2VMa3ZXZjRTNDFlRDZOdW5BVWswQWZOdUZhUE9yRlZaams1ZE9ad29ZXzc3eG41ampONVpTRk5jUDNxamdwX1kwcFI3OG80ZXVxcUVESGpQcV9nYVk0Nkl5M1N5S1V4aFVBS2cyMGZHTUNPNmVlSFVhQVlZTldzQk9MMmIzZ0M3NU5BQWxkZE9NTkFTOU5mbEVod3VSTQ?oc=5",
-   "source": "gnews-fx",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T12:41:09Z",
-   "title": "Bitcoin Price Crashes 15% Below $51,000 On Quantum Fears - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBNUmNienJRMnJDWm85aXFCNGxMbVprOWxLc0lIS3FOQXpleUZreEJwSDlTWFBYZGkzWDgzOFk1Y0Y0ejhBX3BoTnFHeTJ3NlhKaklRQm9JX2R2cy1TNlhRR3FQUFhoYzlYdTlRVFFnMXp6X2liUGVNUkFTaw?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T12:39:00Z",
-   "title": "What the NSA’s New Encryption Warning Means for Bitcoin Holders - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRGgtOGRwbk5zQXRqZGZrTW82aWNaLTY4bEtLQmxkajZ4c0oxZUlHZW9HNUpRS1VQQUFtSi1URDNXNGNxZ0ExZ25icFhDWW8wY0xzWDZHRjQxNEl6c0d3NkxNY0x3ZE1EOFRabDJYSDNOblJGSmw2N2FIR08weUVVNDliM3ZZYlV6TDI2VXowdHdvWk11V2JKdXNxVEwzUGdqZWhLVVJ6elZUMkdUX1dnb0pZSklQMlpEZjN3LXlB?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T12:38:49Z",
-   "title": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
-   "link": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead",
-   "source": "coindesk",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-03T12:38:49Z",
-   "title": "As the bitcoin (BTC) price wilts, quantum-resistant tokens are forging ahead: Crypto Daily - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLWZuLXdrMUpQYzl0Tm1qMlUyREdpNWtILVFvRlJOVFJIa0FRLUZqbTU4cUg5TGVmbXZFN0R2ZXg3ZXo1UFo5NldFcUJvZTV0bTVoSUFTbFowTTFvdjhSWmNidUhfcjg5NG4wSWhfSlJRemtiWnoxc3BhcG9TalBxdGI3Z28zZTNvWEpiT0dTMEJTQkVkU3c0bl9wT01Uck9lSk5oUnhtZFNURWVab21VMUN0MlBpbkRZ?oc=5",
    "source": "gnews-bitcoin",
    "tags": [
     "BTC-USD"
