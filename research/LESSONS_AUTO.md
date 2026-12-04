@@ -15,3 +15,9 @@
 - [pair-unreliable-btc-usdt] BTC/USDT verdict accuracy is 36% over 11 labels - exclude it from new entries until accuracy recovers. (evidence: BTC/USDT: 4/11 correct)
 - [pair-unreliable-eth-usdt] ETH/USDT verdict accuracy is 36% over 11 labels - exclude it from new entries until accuracy recovers. (evidence: ETH/USDT: 4/11 correct)
 - [pair-unreliable-sol-usdt] SOL/USDT verdict accuracy is 36% over 11 labels - exclude it from new entries until accuracy recovers. (evidence: SOL/USDT: 4/11 correct)
+
+## 2026-12-04
+- [verdict-anti-no-go] NO-GO verdicts are anti-predictive: 35% accuracy over 34 labels. Do not treat a NO-GO as a directional signal; require extra confirmation. (evidence: NO-GO: 12/34 correct)
+- [pair-unreliable-btc-usdt] BTC/USDT verdict accuracy is 33% over 12 labels - exclude it from new entries until accuracy recovers. (evidence: BTC/USDT: 4/12 correct)
+- [pair-unreliable-eth-usdt] ETH/USDT verdict accuracy is 33% over 12 labels - exclude it from new entries until accuracy recovers. (evidence: ETH/USDT: 4/12 correct)
+- [pair-unreliable-sol-usdt] SOL/USDT verdict accuracy is 33% over 12 labels - exclude it from new entries until accuracy recovers. (evidence: SOL/USDT: 4/12 correct)
