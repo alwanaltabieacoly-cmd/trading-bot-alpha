@@ -1,6 +1,6 @@
 {
-  "asof": "2026-12-06T13:00:00+00:00",
-  "generated_at": "2026-12-06T13:07:25.601561+00:00",
+  "asof": "2026-12-06T16:00:00+00:00",
+  "generated_at": "2026-12-06T16:16:25.855293+00:00",
   "source": "llm",
   "pairs": {
     "BTC/USDT": {
@@ -91,8 +91,8 @@
   "vibe_factors": {
     "source": "vibe-trading alpha_bench",
     "artifact": "/home/runner/work/trading-bot-alpha/trading-bot-alpha/research/reports/vibe/2026-12-02_1701_academic_sp500.txt",
-    "age_hours": 0.11,
-    "generated_at": "2026-12-06T13:00:55.769451+00:00",
+    "age_hours": 0.09,
+    "generated_at": "2026-12-06T16:10:58.051151+00:00",
     "asof": "2026-12-02",
     "zoo": "academic",
     "universe": "sp500",
@@ -151,7 +151,7 @@
       "zoo": "academic",
       "universe": "sp500",
       "period": "2024-2025",
-      "age_hours": 0.04,
+      "age_hours": 0.03,
       "top": [
         {
           "alpha": "academic_carhart_mom",
@@ -202,9 +202,21 @@
     "asset_scan": [
       {
         "pair": "ALGO/USD",
-        "profit_score": 10.3932,
-        "momentum": 5.8806,
-        "micro_score": -0.206
+        "profit_score": 13.0553,
+        "momentum": 8.2815,
+        "micro_score": -0.5859
+      },
+      {
+        "pair": "APT/USD",
+        "profit_score": 8.8602,
+        "momentum": 5.1675,
+        "micro_score": -0.2416
+      },
+      {
+        "pair": "ARB/USD",
+        "profit_score": 6.9979,
+        "momentum": 4.3013,
+        "micro_score": -0.2849
       },
       {
         "pair": "AUDUSD",
@@ -225,40 +237,28 @@
         "micro_score": 1.4698
       },
       {
-        "pair": "GBPUSD",
-        "profit_score": 2.1875,
-        "momentum": -0.3779,
-        "micro_score": 0.9811
+        "pair": "UNI/USD",
+        "profit_score": 3.8338,
+        "momentum": 1.7831,
+        "micro_score": 0.0892
       },
       {
-        "pair": "TSLA",
-        "profit_score": 2.0509,
-        "momentum": 0.9539,
-        "micro_score": 0.0477
+        "pair": "MANA/USD",
+        "profit_score": 3.8226,
+        "momentum": 2.8245,
+        "micro_score": -0.3588
       },
       {
-        "pair": "XAUUSD",
-        "profit_score": 1.8969,
-        "momentum": 0.8823,
-        "micro_score": 0.0441
+        "pair": "NEAR/USD",
+        "profit_score": 3.6439,
+        "momentum": 1.6949,
+        "micro_score": 0.0847
       },
       {
-        "pair": "USDJPY",
-        "profit_score": 0.8287,
-        "momentum": 0.3854,
-        "micro_score": 0.0193
-      },
-      {
-        "pair": "XLM/USD",
-        "profit_score": 0.469,
-        "momentum": 1.2647,
-        "micro_score": -0.4368
-      },
-      {
-        "pair": "GOOGL",
-        "profit_score": 0.0524,
-        "momentum": 0.0244,
-        "micro_score": 0.0012
+        "pair": "BCH/USD",
+        "profit_score": 3.0851,
+        "momentum": 2.4814,
+        "micro_score": -0.3759
       }
     ],
     "scan_ic": {
@@ -270,7 +270,7 @@
     "historical_lessons": "HISTORICAL LESSONS (from 37 labelled outcomes, deduped; accuracy 35%):accuracy 35%): (1) NO-GO verdicts are anti-predictive: 35% accuracy over 34 labels. Do not treat a NO-GO as a directional signal; require extra confirmation. (2) BTC/USDT verdict accuracy is 33% over 12 labels - exclude it from new entries until accuracy recovers. (3) ETH/USDT verdict accuracy is 33% over 12 labels - exclude it from new entries until accuracy recovers. (4) SOL/USDT verdict accuracy is 33% over 12 labels - exclude it from new entries until accuracy recovers. Do not contradict these without new labelled evidence."
   },
   "lessons": {
-    "generated_at": "2026-12-06T13:07:25.601183+00:00",
+    "generated_at": "2026-12-06T16:16:25.854915+00:00",
     "overall": {
       "n": 37,
       "hits": 13,
