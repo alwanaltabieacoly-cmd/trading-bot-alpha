@@ -1,6 +1,6 @@
 {
-  "asof": "2026-12-07T11:00:00+00:00",
-  "generated_at": "2026-12-07T11:55:38.146736+00:00",
+  "asof": "2026-12-07T12:00:00+00:00",
+  "generated_at": "2026-12-07T12:54:10.340479+00:00",
   "source": "llm",
   "pairs": {
     "BTC/USDT": {
@@ -43,7 +43,7 @@
       "action": "block",
       "size": 0.0,
       "confidence": 0.5,
-      "rationale": "synthesizer: blocked (analyst=block, critic=block)"
+      "rationale": "synthesizer: blocked (critic=block)"
     },
     "MSFT": {
       "action": "block",
@@ -85,14 +85,14 @@
       "action": "block",
       "size": 0.0,
       "confidence": 0.5,
-      "rationale": "synthesizer: blocked (analyst=block, critic=block)"
+      "rationale": "synthesizer: blocked (critic=block)"
     }
   },
   "vibe_factors": {
     "source": "vibe-trading alpha_bench",
     "artifact": "/home/runner/work/trading-bot-alpha/trading-bot-alpha/research/reports/vibe/2026-12-02_1701_academic_sp500.txt",
     "age_hours": 0.1,
-    "generated_at": "2026-12-07T11:49:39.145100+00:00",
+    "generated_at": "2026-12-07T12:47:56.375722+00:00",
     "asof": "2026-12-02",
     "zoo": "academic",
     "universe": "sp500",
@@ -202,63 +202,63 @@
     "asset_scan": [
       {
         "pair": "BCH/USD",
-        "profit_score": 4.9307,
-        "momentum": 2.2933,
-        "micro_score": 0.1147
-      },
-      {
-        "pair": "ETH/USD",
-        "profit_score": 3.2547,
-        "momentum": 1.5138,
-        "micro_score": 0.0757
-      },
-      {
-        "pair": "ATOM/USD",
-        "profit_score": 3.251,
-        "momentum": 1.5121,
-        "micro_score": 0.0756
+        "profit_score": 2.9123,
+        "momentum": 1.3546,
+        "micro_score": 0.0677
       },
       {
         "pair": "EURUSD",
-        "profit_score": 2.4404,
-        "momentum": -0.2603,
-        "micro_score": 0.987
-      },
-      {
-        "pair": "BTC/USD",
-        "profit_score": 2.3505,
-        "momentum": 1.0932,
-        "micro_score": 0.0547
-      },
-      {
-        "pair": "DOGE/USD",
-        "profit_score": 2.3462,
-        "momentum": 1.0912,
-        "micro_score": 0.0546
-      },
-      {
-        "pair": "XAUUSD",
-        "profit_score": 2.3103,
-        "momentum": 1.0746,
-        "micro_score": 0.0537
+        "profit_score": 2.3681,
+        "momentum": -0.2939,
+        "micro_score": 0.9853
       },
       {
         "pair": "GBPUSD",
-        "profit_score": 2.3093,
-        "momentum": -0.3212,
-        "micro_score": 0.9839
+        "profit_score": 2.2057,
+        "momentum": -0.3694,
+        "micro_score": 0.9815
+      },
+      {
+        "pair": "XAUUSD",
+        "profit_score": 2.1584,
+        "momentum": 1.0039,
+        "micro_score": 0.0502
+      },
+      {
+        "pair": "TSLA",
+        "profit_score": 2.0509,
+        "momentum": 0.9539,
+        "micro_score": 0.0477
       },
       {
         "pair": "AUDUSD",
-        "profit_score": 2.1566,
-        "momentum": -0.3923,
-        "micro_score": 0.9804
+        "profit_score": 2.047,
+        "momentum": -0.4432,
+        "micro_score": 0.9778
       },
       {
         "pair": "NZDUSD",
-        "profit_score": 2.1306,
-        "momentum": -0.4044,
-        "micro_score": 0.9798
+        "profit_score": 2.0411,
+        "momentum": -0.446,
+        "micro_score": 0.9777
+      },
+      {
+        "pair": "ATOM/USD",
+        "profit_score": 1.5492,
+        "momentum": 0.7206,
+        "micro_score": 0.036
+      },
+      {
+        "pair": "ETH/USD",
+        "profit_score": 0.8932,
+        "momentum": 0.4154,
+        "micro_score": 0.0208
+      },
+      {
+        "pair": "ADA/USD",
+        "profit_score": 0.6696,
+        "momentum": 0.3114,
+        "micro_score": 0.0156
       }
     ],
     "scan_ic": {
@@ -270,7 +270,7 @@
     "historical_lessons": "HISTORICAL LESSONS (from 37 labelled outcomes, deduped; accuracy 35%):accuracy 35%): (1) NO-GO verdicts are anti-predictive: 35% accuracy over 34 labels. Do not treat a NO-GO as a directional signal; require extra confirmation. (2) BTC/USDT verdict accuracy is 33% over 12 labels - exclude it from new entries until accuracy recovers. (3) ETH/USDT verdict accuracy is 33% over 12 labels - exclude it from new entries until accuracy recovers. (4) SOL/USDT verdict accuracy is 33% over 12 labels - exclude it from new entries until accuracy recovers. Do not contradict these without new labelled evidence."
   },
   "lessons": {
-    "generated_at": "2026-12-07T11:55:38.146355+00:00",
+    "generated_at": "2026-12-07T12:54:10.340129+00:00",
     "overall": {
       "n": 37,
       "hits": 13,
