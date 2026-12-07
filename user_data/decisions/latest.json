@@ -1,6 +1,6 @@
 {
   "asof": "2026-12-07T11:00:00+00:00",
-  "generated_at": "2026-12-07T11:49:26.134299+00:00",
+  "generated_at": "2026-12-07T11:55:38.146736+00:00",
   "source": "llm",
   "pairs": {
     "BTC/USDT": {
@@ -25,7 +25,7 @@
       "action": "block",
       "size": 0.0,
       "confidence": 0.5,
-      "rationale": "synthesizer: blocked (critic=block)"
+      "rationale": "synthesizer: blocked (analyst=block, critic=block)"
     },
     "XRP/USDT": {
       "action": "block",
@@ -91,8 +91,8 @@
   "vibe_factors": {
     "source": "vibe-trading alpha_bench",
     "artifact": "/home/runner/work/trading-bot-alpha/trading-bot-alpha/research/reports/vibe/2026-12-02_1701_academic_sp500.txt",
-    "age_hours": 0.13,
-    "generated_at": "2026-12-07T11:41:55.440519+00:00",
+    "age_hours": 0.1,
+    "generated_at": "2026-12-07T11:49:39.145100+00:00",
     "asof": "2026-12-02",
     "zoo": "academic",
     "universe": "sp500",
@@ -202,63 +202,63 @@
     "asset_scan": [
       {
         "pair": "BCH/USD",
-        "profit_score": 5.0584,
-        "momentum": 2.3528,
-        "micro_score": 0.1176
-      },
-      {
-        "pair": "ATOM/USD",
-        "profit_score": 3.5111,
-        "momentum": 1.633,
-        "micro_score": 0.0817
+        "profit_score": 4.9307,
+        "momentum": 2.2933,
+        "micro_score": 0.1147
       },
       {
         "pair": "ETH/USD",
-        "profit_score": 3.3047,
-        "momentum": 1.537,
-        "micro_score": 0.0769
+        "profit_score": 3.2547,
+        "momentum": 1.5138,
+        "micro_score": 0.0757
       },
       {
-        "pair": "DOGE/USD",
-        "profit_score": 2.444,
-        "momentum": 1.1368,
-        "micro_score": 0.0568
+        "pair": "ATOM/USD",
+        "profit_score": 3.251,
+        "momentum": 1.5121,
+        "micro_score": 0.0756
       },
       {
         "pair": "EURUSD",
-        "profit_score": 2.4041,
-        "momentum": -0.2771,
-        "micro_score": 0.9861
+        "profit_score": 2.4404,
+        "momentum": -0.2603,
+        "micro_score": 0.987
       },
       {
         "pair": "BTC/USD",
-        "profit_score": 2.3589,
-        "momentum": 1.0971,
-        "micro_score": 0.0549
+        "profit_score": 2.3505,
+        "momentum": 1.0932,
+        "micro_score": 0.0547
       },
       {
-        "pair": "GBPUSD",
-        "profit_score": 2.302,
-        "momentum": -0.3247,
-        "micro_score": 0.9838
+        "pair": "DOGE/USD",
+        "profit_score": 2.3462,
+        "momentum": 1.0912,
+        "micro_score": 0.0546
       },
       {
         "pair": "XAUUSD",
-        "profit_score": 2.2878,
-        "momentum": 1.0641,
-        "micro_score": 0.0532
+        "profit_score": 2.3103,
+        "momentum": 1.0746,
+        "micro_score": 0.0537
       },
       {
-        "pair": "MANA/USD",
-        "profit_score": 2.2557,
-        "momentum": 1.0491,
-        "micro_score": 0.0525
+        "pair": "GBPUSD",
+        "profit_score": 2.3093,
+        "momentum": -0.3212,
+        "micro_score": 0.9839
       },
       {
         "pair": "AUDUSD",
-        "profit_score": 2.1455,
-        "momentum": -0.3974,
-        "micro_score": 0.9801
+        "profit_score": 2.1566,
+        "momentum": -0.3923,
+        "micro_score": 0.9804
+      },
+      {
+        "pair": "NZDUSD",
+        "profit_score": 2.1306,
+        "momentum": -0.4044,
+        "micro_score": 0.9798
       }
     ],
     "scan_ic": {
@@ -270,7 +270,7 @@
     "historical_lessons": "HISTORICAL LESSONS (from 37 labelled outcomes, deduped; accuracy 35%):accuracy 35%): (1) NO-GO verdicts are anti-predictive: 35% accuracy over 34 labels. Do not treat a NO-GO as a directional signal; require extra confirmation. (2) BTC/USDT verdict accuracy is 33% over 12 labels - exclude it from new entries until accuracy recovers. (3) ETH/USDT verdict accuracy is 33% over 12 labels - exclude it from new entries until accuracy recovers. (4) SOL/USDT verdict accuracy is 33% over 12 labels - exclude it from new entries until accuracy recovers. Do not contradict these without new labelled evidence."
   },
   "lessons": {
-    "generated_at": "2026-12-07T11:49:26.133945+00:00",
+    "generated_at": "2026-12-07T11:55:38.146355+00:00",
     "overall": {
       "n": 37,
       "hits": 13,
