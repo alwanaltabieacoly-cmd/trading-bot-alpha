@@ -1,0 +1,301 @@
+{
+  "run_at": "2026-12-08T05:12:19+00:00",
+  "duration_sec": 156.5,
+  "config": {
+    "assets": [
+      "BTC",
+      "ETH",
+      "SOL",
+      "BNB",
+      "XRP"
+    ],
+    "timeframes": [
+      "1d",
+      "4h"
+    ],
+    "equity_assets": [
+      "AAPL"
+    ],
+    "equity_timeframes": [
+      "1m",
+      "5m",
+      "15m",
+      "1h",
+      "1d"
+    ],
+    "fee_per_side": 0.001,
+    "slippage_per_side": 0.0002,
+    "train_end": "2026-06-10",
+    "holdout_start": "2026-06-11",
+    "holdout_days": 180,
+    "min_train_cagr": 5.0,
+    "min_holdout_cagr": 0.0,
+    "min_asset_consistency": 3,
+    "min_deflated_sharpe": 0.95,
+    "n_trials": 142
+  },
+  "champion": {
+    "id": "sma_trend_period200",
+    "params": {
+      "period": 200
+    },
+    "train_cagr": 12.051,
+    "holdout_cagr": 31.517,
+    "train_dd": -52.175,
+    "holdout_dd": -15.962,
+    "dsr": 0.1755,
+    "assets_positive": 9,
+    "promoted_at": "2026-10-19T23:46:19+00:00",
+    "status": "initial_backtest_only",
+    "note": "Chosen as the starting champion from the first run. Must confirm itself in live paper trading.",
+    "last_evaluated": "2026-12-08T05:12:19+00:00"
+  },
+  "n_candidates": 142,
+  "evolution": {
+    "retired_families": [
+      "aapl_scalp_trend",
+      "sma_trend_rsi_filter"
+    ],
+    "reasons": [
+      "RETIRE `aapl_scalp_trend`: median holdout CAGR -2.7% across 3 runs and 6 variants",
+      "RETIRE `sma_trend_rsi_filter`: median holdout CAGR -5.7% across 3 runs and 12 variants"
+    ],
+    "explore_next": [
+      {
+        "family": "sma_trend",
+        "median_holdout_cagr": 20.25,
+        "max_dsr": 0.2261,
+        "mean_assets_positive": 8.12,
+        "times_gate": 0,
+        "why": "median holdout 20.3%, best DSR 0.226, positive on 8.1/10 series"
+      },
+      {
+        "family": "sma_trend_vol_filter",
+        "median_holdout_cagr": 16.58,
+        "max_dsr": 0.6072,
+        "mean_assets_positive": 6.4,
+        "times_gate": 0,
+        "why": "median holdout 16.6%, best DSR 0.607, positive on 6.4/10 series"
+      },
+      {
+        "family": "sma_trend_efficiency",
+        "median_holdout_cagr": 13.7,
+        "max_dsr": 0.5039,
+        "mean_assets_positive": 6.99,
+        "times_gate": 0,
+        "why": "median holdout 13.7%, best DSR 0.504, positive on 7.0/10 series"
+      },
+      {
+        "family": "ema_trend",
+        "median_holdout_cagr": 10.78,
+        "max_dsr": 0.1548,
+        "mean_assets_positive": 5.97,
+        "times_gate": 0,
+        "why": "median holdout 10.8%, best DSR 0.155, positive on 6.0/10 series"
+      },
+      {
+        "family": "ema_trend_regime",
+        "median_holdout_cagr": 10.47,
+        "max_dsr": 0.2427,
+        "mean_assets_positive": 4.83,
+        "times_gate": 0,
+        "why": "median holdout 10.5%, best DSR 0.243, positive on 4.8/10 series"
+      }
+    ],
+    "n_runs_of_evidence": 163
+  },
+  "n_basic": 108,
+  "n_survivors": 0,
+  "challenger_proposed": false,
+  "champion_bootstrapped": false,
+  "top_basic": [
+    {
+      "id": "sma_trend_vol_filter_period200_vol_lookback30_vol_max_pct4.0",
+      "params": {
+        "period": 200,
+        "vol_lookback": 30,
+        "vol_max_pct": 4.0
+      },
+      "train_cagr": 7.398,
+      "holdout_cagr": 37.067,
+      "train_dd": -38.405,
+      "holdout_dd": -12.373,
+      "dsr": 0.4953,
+      "dsr_min_series": 0.0001,
+      "assets_positive": 9,
+      "gate_failures": [
+        "deflated Sharpe prob 0.495 < 0.95"
+      ]
+    },
+    {
+      "id": "sma_trend_vol_filter_period200_vol_lookback30_vol_max_pct3.0",
+      "params": {
+        "period": 200,
+        "vol_lookback": 30,
+        "vol_max_pct": 3.0
+      },
+      "train_cagr": 3.015,
+      "holdout_cagr": 36.08,
+      "train_dd": -32.785,
+      "holdout_dd": -9.91,
+      "dsr": 0.2352,
+      "dsr_min_series": 0.0001,
+      "assets_positive": 10,
+      "gate_failures": [
+        "deflated Sharpe prob 0.235 < 0.95",
+        "train CAGR 3.0% < 5.0%"
+      ]
+    },
+    {
+      "id": "sma_trend_vol_filter_period175_vol_lookback30_vol_max_pct4.0",
+      "params": {
+        "period": 175,
+        "vol_lookback": 30,
+        "vol_max_pct": 4.0
+      },
+      "train_cagr": 7.557,
+      "holdout_cagr": 33.855,
+      "train_dd": -38.9,
+      "holdout_dd": -13.244,
+      "dsr": 0.4961,
+      "dsr_min_series": 0.0001,
+      "assets_positive": 10,
+      "gate_failures": [
+        "deflated Sharpe prob 0.496 < 0.95"
+      ]
+    },
+    {
+      "id": "sma_trend_vol_filter_period300_vol_lookback30_vol_max_pct3.0",
+      "params": {
+        "period": 300,
+        "vol_lookback": 30,
+        "vol_max_pct": 3.0
+      },
+      "train_cagr": 3.234,
+      "holdout_cagr": 33.812,
+      "train_dd": -33.733,
+      "holdout_dd": -10.166,
+      "dsr": 0.041,
+      "dsr_min_series": 0.0,
+      "assets_positive": 6,
+      "gate_failures": [
+        "deflated Sharpe prob 0.041 < 0.95",
+        "train CAGR 3.2% < 5.0%"
+      ]
+    },
+    {
+      "id": "sma_trend_vol_filter_period225_vol_lookback30_vol_max_pct4.0",
+      "params": {
+        "period": 225,
+        "vol_lookback": 30,
+        "vol_max_pct": 4.0
+      },
+      "train_cagr": 7.772,
+      "holdout_cagr": 32.913,
+      "train_dd": -38.598,
+      "holdout_dd": -12.873,
+      "dsr": 0.5062,
+      "dsr_min_series": 0.0001,
+      "assets_positive": 8,
+      "gate_failures": [
+        "deflated Sharpe prob 0.506 < 0.95"
+      ]
+    },
+    {
+      "id": "sma_trend_vol_filter_period100_vol_lookback30_vol_max_pct4.0",
+      "params": {
+        "period": 100,
+        "vol_lookback": 30,
+        "vol_max_pct": 4.0
+      },
+      "train_cagr": 5.632,
+      "holdout_cagr": 32.07,
+      "train_dd": -40.271,
+      "holdout_dd": -13.853,
+      "dsr": 0.3588,
+      "dsr_min_series": 0.0002,
+      "assets_positive": 10,
+      "gate_failures": [
+        "deflated Sharpe prob 0.359 < 0.95"
+      ]
+    },
+    {
+      "id": "sma_trend_vol_filter_period225_vol_lookback30_vol_max_pct3.0",
+      "params": {
+        "period": 225,
+        "vol_lookback": 30,
+        "vol_max_pct": 3.0
+      },
+      "train_cagr": 2.934,
+      "holdout_cagr": 31.887,
+      "train_dd": -33.305,
+      "holdout_dd": -10.431,
+      "dsr": 0.1424,
+      "dsr_min_series": 0.0001,
+      "assets_positive": 8,
+      "gate_failures": [
+        "deflated Sharpe prob 0.142 < 0.95",
+        "train CAGR 2.9% < 5.0%"
+      ]
+    },
+    {
+      "id": "sma_trend_period200",
+      "params": {
+        "period": 200
+      },
+      "train_cagr": 12.051,
+      "holdout_cagr": 31.517,
+      "train_dd": -48.93,
+      "holdout_dd": -15.962,
+      "dsr": 0.1755,
+      "dsr_min_series": 0.0035,
+      "assets_positive": 9,
+      "gate_failures": [
+        "deflated Sharpe prob 0.175 < 0.95"
+      ]
+    },
+    {
+      "id": "sma_trend_vol_filter_period300_vol_lookback30_vol_max_pct4.0",
+      "params": {
+        "period": 300,
+        "vol_lookback": 30,
+        "vol_max_pct": 4.0
+      },
+      "train_cagr": 7.064,
+      "holdout_cagr": 31.038,
+      "train_dd": -39.063,
+      "holdout_dd": -12.102,
+      "dsr": 0.2814,
+      "dsr_min_series": 0.0,
+      "assets_positive": 6,
+      "gate_failures": [
+        "deflated Sharpe prob 0.281 < 0.95"
+      ]
+    },
+    {
+      "id": "sma_trend_period50",
+      "params": {
+        "period": 50
+      },
+      "train_cagr": 9.046,
+      "holdout_cagr": 30.885,
+      "train_dd": -52.436,
+      "holdout_dd": -17.91,
+      "dsr": 0.1912,
+      "dsr_min_series": 0.0011,
+      "assets_positive": 8,
+      "gate_failures": [
+        "deflated Sharpe prob 0.191 < 0.95"
+      ]
+    }
+  ],
+  "top_survivors": [],
+  "best_overall_by_holdout": {
+    "id": "sma_trend_vol_filter_period200_vol_lookback30_vol_max_pct4.0",
+    "train_cagr": 7.398,
+    "holdout_cagr": 37.067,
+    "dsr": 0.4953,
+    "passed_gate": false
+  },
+  "cumulative_candidates_tested": 23092
+}
