@@ -1,6 +1,6 @@
 {
   "asof": "2026-12-08T16:00:00+00:00",
-  "generated_at": "2026-12-08T16:06:27.157733+00:00",
+  "generated_at": "2026-12-08T16:13:17.111784+00:00",
   "source": "llm",
   "pairs": {
     "BTC/USDT": {
@@ -25,7 +25,7 @@
       "action": "block",
       "size": 0.0,
       "confidence": 0.5,
-      "rationale": "synthesizer: blocked (critic=block)"
+      "rationale": "synthesizer: blocked (analyst=block, critic=block)"
     },
     "XRP/USDT": {
       "action": "block",
@@ -91,8 +91,8 @@
   "vibe_factors": {
     "source": "vibe-trading alpha_bench",
     "artifact": "/home/runner/work/trading-bot-alpha/trading-bot-alpha/research/reports/vibe/2026-12-02_1701_academic_sp500.txt",
-    "age_hours": 0.13,
-    "generated_at": "2026-12-08T15:58:21.832308+00:00",
+    "age_hours": 0.11,
+    "generated_at": "2026-12-08T16:06:40.545656+00:00",
     "asof": "2026-12-02",
     "zoo": "academic",
     "universe": "sp500",
@@ -270,7 +270,7 @@
     "historical_lessons": "HISTORICAL LESSONS (from 40 labelled outcomes, deduped; accuracy 38%):accuracy 38%): (1) NO-GO verdicts are anti-predictive: 34% accuracy over 35 labels. Do not treat a NO-GO as a directional signal; require extra confirmation. (2) BTC/USDT verdict accuracy is 38% over 13 labels - exclude it from new entries until accuracy recovers. (3) ETH/USDT verdict accuracy is 38% over 13 labels - exclude it from new entries until accuracy recovers. (4) SOL/USDT verdict accuracy is 31% over 13 labels - exclude it from new entries until accuracy recovers. Do not contradict these without new labelled evidence."
   },
   "lessons": {
-    "generated_at": "2026-12-08T16:06:27.157374+00:00",
+    "generated_at": "2026-12-08T16:13:17.111384+00:00",
     "overall": {
       "n": 40,
       "hits": 15,
