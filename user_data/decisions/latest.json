@@ -1,6 +1,6 @@
 {
-  "asof": "2026-12-11T12:00:00+00:00",
-  "generated_at": "2026-12-11T12:54:39.320600+00:00",
+  "asof": "2026-12-12T00:00:00+00:00",
+  "generated_at": "2026-12-12T00:29:53.411776+00:00",
   "source": "llm",
   "pairs": {
     "BTC/USDT": {
@@ -90,10 +90,10 @@
   },
   "vibe_factors": {
     "source": "vibe-trading alpha_bench",
-    "artifact": "/home/runner/work/trading-bot-alpha/trading-bot-alpha/research/reports/vibe/2026-12-08_0717_academic_sp500.txt",
-    "age_hours": 0.11,
-    "generated_at": "2026-12-11T12:47:59.196525+00:00",
-    "asof": "2026-12-08",
+    "artifact": "/home/runner/work/trading-bot-alpha/trading-bot-alpha/research/reports/vibe/2026-12-09_0607_academic_sp500.txt",
+    "age_hours": 0.1,
+    "generated_at": "2026-12-12T00:23:58.893763+00:00",
+    "asof": "2026-12-09",
     "zoo": "academic",
     "universe": "sp500",
     "period": "2024-2025",
@@ -103,7 +103,7 @@
       {
         "alpha": "academic_carhart_mom",
         "theme": "momentum",
-        "ic_mean": 0.028165,
+        "ic_mean": 0.028166,
         "ir": 0.1212,
         "ic_positive_ratio": 0.5863,
         "ic_count": 249
@@ -119,7 +119,7 @@
       {
         "alpha": "academic_cma",
         "theme": "quality",
-        "ic_mean": 0.002082,
+        "ic_mean": 0.002083,
         "ir": 0.0251,
         "ic_positive_ratio": 0.5366,
         "ic_count": 382
@@ -127,7 +127,7 @@
       {
         "alpha": "academic_high52w",
         "theme": "momentum",
-        "ic_mean": -0.000174,
+        "ic_mean": -0.000173,
         "ir": -0.0008,
         "ic_positive_ratio": 0.544,
         "ic_count": 250
@@ -135,7 +135,7 @@
       {
         "alpha": "academic_corr_rewire",
         "theme": "volatility",
-        "ic_mean": -0.000821,
+        "ic_mean": -0.000819,
         "ir": -0.0059,
         "ic_positive_ratio": 0.5028,
         "ic_count": 362
@@ -151,12 +151,12 @@
       "zoo": "academic",
       "universe": "sp500",
       "period": "2024-2025",
-      "age_hours": 0.04,
+      "age_hours": 0.03,
       "top": [
         {
           "alpha": "academic_carhart_mom",
           "theme": "momentum",
-          "ic_mean": 0.028165,
+          "ic_mean": 0.028166,
           "ir": 0.1212,
           "ic_positive_ratio": 0.5863,
           "ic_count": 249
@@ -172,7 +172,7 @@
         {
           "alpha": "academic_cma",
           "theme": "quality",
-          "ic_mean": 0.002082,
+          "ic_mean": 0.002083,
           "ir": 0.0251,
           "ic_positive_ratio": 0.5366,
           "ic_count": 382
@@ -180,7 +180,7 @@
         {
           "alpha": "academic_high52w",
           "theme": "momentum",
-          "ic_mean": -0.000174,
+          "ic_mean": -0.000173,
           "ir": -0.0008,
           "ic_positive_ratio": 0.544,
           "ic_count": 250
@@ -188,7 +188,7 @@
         {
           "alpha": "academic_corr_rewire",
           "theme": "volatility",
-          "ic_mean": -0.000821,
+          "ic_mean": -0.000819,
           "ir": -0.0059,
           "ic_positive_ratio": 0.5028,
           "ic_count": 362
@@ -270,7 +270,7 @@
     "historical_lessons": "HISTORICAL LESSONS (from 43 labelled outcomes, deduped; accuracy 40%):accuracy 40%): (1) NO-GO verdicts are anti-predictive: 35% accuracy over 37 labels. Do not treat a NO-GO as a directional signal; require extra confirmation. (2) SOL/USDT verdict accuracy is 29% over 14 labels - exclude it from new entries until accuracy recovers. Do not contradict these without new labelled evidence."
   },
   "lessons": {
-    "generated_at": "2026-12-11T12:54:39.320315+00:00",
+    "generated_at": "2026-12-12T00:29:53.411408+00:00",
     "overall": {
       "n": 43,
       "hits": 17,
