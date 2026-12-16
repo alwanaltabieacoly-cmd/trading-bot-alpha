@@ -1,6 +1,6 @@
 {
-  "asof": "2026-12-16T06:00:00+00:00",
-  "generated_at": "2026-12-16T06:33:16.665520+00:00",
+  "asof": "2026-12-16T11:00:00+00:00",
+  "generated_at": "2026-12-16T11:50:48.774578+00:00",
   "source": "llm",
   "pairs": {
     "BTC/USDT": {
@@ -91,8 +91,8 @@
   "vibe_factors": {
     "source": "vibe-trading alpha_bench",
     "artifact": "/home/runner/work/trading-bot-alpha/trading-bot-alpha/research/reports/vibe/2026-12-15_1541_academic_sp500.txt",
-    "age_hours": 0.07,
-    "generated_at": "2026-12-16T06:29:20.356748+00:00",
+    "age_hours": 0.08,
+    "generated_at": "2026-12-16T11:46:15.173919+00:00",
     "asof": "2026-12-15",
     "zoo": "academic",
     "universe": "sp500",
@@ -207,28 +207,22 @@
         "micro_score": 0.1576
       },
       {
-        "pair": "XLM/USD",
-        "profit_score": 5.2321,
-        "momentum": -0.8223,
-        "micro_score": 1.4589
-      },
-      {
         "pair": "GBPUSD",
-        "profit_score": 4.433,
-        "momentum": -0.4963,
-        "micro_score": 1.4752
+        "profit_score": 3.9854,
+        "momentum": -0.7045,
+        "micro_score": 1.4648
       },
       {
         "pair": "AUDUSD",
-        "profit_score": 3.6283,
-        "momentum": -0.8706,
-        "micro_score": 1.4565
+        "profit_score": 3.2716,
+        "momentum": -1.0365,
+        "micro_score": 1.4482
       },
       {
-        "pair": "ALGO/USD",
-        "profit_score": 2.1754,
-        "momentum": 1.0118,
-        "micro_score": 0.0506
+        "pair": "LTC/USD",
+        "profit_score": 2.1254,
+        "momentum": 0.9886,
+        "micro_score": 0.0494
       },
       {
         "pair": "META",
@@ -237,28 +231,34 @@
         "micro_score": 0.0477
       },
       {
+        "pair": "OP/USD",
+        "profit_score": 1.7585,
+        "momentum": 0.8179,
+        "micro_score": 0.0409
+      },
+      {
         "pair": "NZDUSD",
-        "profit_score": 1.8429,
-        "momentum": -0.3056,
-        "micro_score": 0.4847
+        "profit_score": 1.4926,
+        "momentum": -0.4686,
+        "micro_score": 0.4766
       },
       {
-        "pair": "ICP/USD",
-        "profit_score": 1.1442,
-        "momentum": 0.5322,
-        "micro_score": 0.0266
+        "pair": "EURUSD",
+        "profit_score": 1.4303,
+        "momentum": -0.4975,
+        "micro_score": 0.4751
       },
       {
-        "pair": "LTC/USD",
-        "profit_score": 1.0172,
-        "momentum": 1.6359,
-        "micro_score": -0.4182
+        "pair": "FIL/USD",
+        "profit_score": 0.807,
+        "momentum": 0.3753,
+        "micro_score": 0.0188
       },
       {
-        "pair": "NEAR/USD",
-        "profit_score": 0.4775,
-        "momentum": 0.2221,
-        "micro_score": 0.0111
+        "pair": "SAND/USD",
+        "profit_score": 0.3989,
+        "momentum": 0.1855,
+        "micro_score": 0.0093
       }
     ],
     "scan_ic": {
@@ -267,15 +267,15 @@
       "forex": "weak"
     },
     "scan_ic_note": "scan_ic is the measured information coefficient of the scan score. Use the score only as descriptive context; never treat a positive score as evidence of an edge unless the verdict is 'predictive'.",
-    "historical_lessons": "HISTORICAL LESSONS (from 46 labelled outcomes, deduped; accuracy 44%):accuracy 44%): (1) SOL/USDT verdict accuracy is 33% over 15 labels - exclude it from new entries until accuracy recovers. Do not contradict these without new labelled evidence."
+    "historical_lessons": "HISTORICAL LESSONS (from 49 labelled outcomes, deduped; accuracy 47%):accuracy 47%): (1) SOL/USDT verdict accuracy is 38% over 16 labels - exclude it from new entries until accuracy recovers. Do not contradict these without new labelled evidence."
   },
   "lessons": {
-    "generated_at": "2026-12-16T06:33:16.665211+00:00",
+    "generated_at": "2026-12-16T11:50:48.774279+00:00",
     "overall": {
-      "n": 46,
-      "hits": 20,
+      "n": 49,
+      "hits": 23,
       "misses": 26,
-      "accuracy": 0.435
+      "accuracy": 0.469
     },
     "by_verdict": {
       "GO": {
@@ -285,10 +285,10 @@
         "accuracy": 0.667
       },
       "NO-GO": {
-        "n": 40,
-        "hits": 16,
+        "n": 43,
+        "hits": 19,
         "misses": 24,
-        "accuracy": 0.4
+        "accuracy": 0.442
       }
     },
     "by_pair": {
@@ -299,22 +299,22 @@
         "accuracy": 1.0
       },
       "BTC/USDT": {
-        "n": 15,
-        "hits": 7,
+        "n": 16,
+        "hits": 8,
         "misses": 8,
-        "accuracy": 0.467
+        "accuracy": 0.5
       },
       "ETH/USDT": {
-        "n": 15,
-        "hits": 7,
+        "n": 16,
+        "hits": 8,
         "misses": 8,
-        "accuracy": 0.467
+        "accuracy": 0.5
       },
       "SOL/USDT": {
-        "n": 15,
-        "hits": 5,
+        "n": 16,
+        "hits": 6,
         "misses": 10,
-        "accuracy": 0.333
+        "accuracy": 0.375
       }
     },
     "by_score_bucket": {
@@ -325,10 +325,10 @@
         "accuracy": 0.25
       },
       "-5..-2": {
-        "n": 32,
-        "hits": 13,
+        "n": 35,
+        "hits": 16,
         "misses": 19,
-        "accuracy": 0.406
+        "accuracy": 0.457
       },
       "-2..0": {
         "n": 1,
@@ -368,8 +368,8 @@
     "lessons": [
       {
         "id": "pair-unreliable-sol-usdt",
-        "text": "SOL/USDT verdict accuracy is 33% over 15 labels - exclude it from new entries until accuracy recovers.",
-        "evidence": "SOL/USDT: 5/15 correct"
+        "text": "SOL/USDT verdict accuracy is 38% over 16 labels - exclude it from new entries until accuracy recovers.",
+        "evidence": "SOL/USDT: 6/16 correct"
       }
     ]
   }
