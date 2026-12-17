@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T17:15:21Z",
+ "generated_at": "2026-12-17T00:06:37Z",
  "keep_hours": 48,
  "feeds": [
   {
    "feed": "fed",
-   "ok": true,
-   "items": 20
+   "ok": false,
+   "error": "HTTP Error 404: Not Found"
   },
   {
    "feed": "ecb",
@@ -25,7 +25,7 @@
   {
    "feed": "bbc-world",
    "ok": true,
-   "items": 27
+   "items": 28
   },
   {
    "feed": "nyt-business",
@@ -55,7 +55,7 @@
   {
    "feed": "guardian-business",
    "ok": true,
-   "items": 19
+   "items": 20
   },
   {
    "feed": "gnews-bitcoin",
@@ -64,16 +64,1184 @@
   },
   {
    "feed": "gnews-fx",
-   "ok": true,
-   "items": 100
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   }
  ],
- "ok_feeds": 12,
+ "ok_feeds": 10,
  "items": [
   {
-   "ts": "2026-12-16T17:14:31Z",
+   "ts": "2026-12-16T23:55:34Z",
+   "title": "Why Bitcoin’s Post-Quantum Migration Could Wipe Out Billions Even If Nodes Agree - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaV92WnVyZXpwMkRjQVVpUG1fbjZneU9idE4wemZicTdaMEtveTBnQzZGeFB3blExVHkzUVRGaXJuZGlFY1VmTkFveWRWR2ZoM1FVaEF4Mnl0M3libHhKMUdUaV9tVklVUzFuRGRzd2Z5c3BEMUU5M0liQWRHYk5Td2dZMTdoSE8xdUNkdXZxOW0xUFNvN2I2SGF4cVFwMnhIUHRjNENLdGp0QQ?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T23:54:43Z",
+   "title": "Senate passes bill banning Chinese automakers in U.S.",
+   "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+   "source": "cnbc",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T23:54:23Z",
+   "title": "Robinhood joins crypto firms seeking US national bank charters",
+   "link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T23:49:00Z",
+   "title": "Gemini Predicts XRP, Dogecoin and Shiba Inu Prices if Bitcoin Falls to Its 2022 Low - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLWloaFNkR0RTbk41Tnh1MUNjODdWcVI5d1podHZXQmRUOE16TVFvYktRNjBxUVNGRG0wZldxTGd3TlZkQ1JqdGNYbDlKQkJFaDlCUTFnMzJxcXJhUmxWR3hTWmd2bzB5d0ZUWnpxNUtIbDFTMFp1ZGRVeUQ2UlgwXzB1LXlCR3hsMHJZeVpnSDM4ZWZYeTFCamFhOGF0RjNyM3Jobm9Ld3VuOWI3VVBHWjU2cnR0RXFhY2xoZ0xsWmJxQ2diWkVfYkFyWXNJblBkZzJlMXNUMEI?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": -1.0
+  },
+  {
+   "ts": "2026-12-16T23:48:39Z",
+   "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+   "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+   "source": "cnbc",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T23:45:44Z",
+   "title": "Oruka Therapeutics general counsel sells $114,238 in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/oruka-therapeutics-general-counsel-sells-114238-in-company-stock-93CH-5091309",
+   "source": "investing",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T23:45:41Z",
+   "title": "Costco executive Gary Millerchip sells $2.06M in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/costco-executive-gary-millerchip-sells-206m-in-stock-93CH-5091307",
+   "source": "investing",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T23:36:24Z",
+   "title": "US, Colombia tie up trade deal easing tariffs on key exports",
+   "link": "https://www.investing.com/news/commodities-news/us-colombia-tie-up-trade-deal-easing-tariffs-on-key-exports-5091303",
+   "source": "investing",
+   "tags": [
+    "politics"
+   ],
+   "tone": 1.0
+  },
+  {
+   "ts": "2026-12-16T23:36:23Z",
+   "title": "TSMC confirms new $22.6 billion factory in Texas",
+   "link": "https://www.investing.com/news/stock-market-news/tsmc-confirms-new-226-billion-factory-in-texas-5091302",
+   "source": "investing",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T23:32:23Z",
+   "title": "Mosaic Minerals closes $806,550 private placement",
+   "link": "https://www.investing.com/news/company-news/mosaic-minerals-closes-806550-private-placement-93CH-5091295",
+   "source": "investing",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T23:31:25Z",
+   "title": "Revolution Medicines director sells $1.78M in common stock",
+   "link": "https://www.investing.com/news/insider-trading-news/revolution-medicines-director-sells-178m-in-common-stock-93CH-5091294",
+   "source": "investing",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T23:30:51Z",
+   "title": "Ouster general counsel sells $307,384 in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/ouster-general-counsel-sells-307384-in-stock-93CH-5091293",
+   "source": "investing",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T23:30:44Z",
+   "title": "Saba Capital buys $59,684 in BlackRock TCP Capital stock",
+   "link": "https://www.investing.com/news/insider-trading-news/saba-capital-buys-59684-in-blackrock-tcp-capital-stock-93CH-5091292",
+   "source": "investing",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T23:30:43Z",
+   "title": "NB Bancorp COO Christine Roberts buys $14,993 in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/nb-bancorp-coo-christine-roberts-buys-14993-in-company-stock-93CH-5091291",
+   "source": "investing",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T23:30:07Z",
+   "title": "Character.AI gets court approval to sell its business for $25 million",
+   "link": "https://www.investing.com/news/stock-market-news/characterai-gets-court-approval-to-sell-its-business-for-25-million-5091285",
+   "source": "investing",
+   "tags": [],
+   "tone": 1.0
+  },
+  {
+   "ts": "2026-12-16T23:30:06Z",
+   "title": "Trump Media Explores Spinning Off Truth Social, Again",
+   "link": "https://www.nytimes.com/2026/12/16/business/trump-media-truth-social-spinoff.html",
+   "source": "nyt-business",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T23:22:34Z",
+   "title": "Resy Service Is Crippled as Company Fights ‘Suspicious Activity’",
+   "link": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
+   "source": "nyt-business",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T23:21:00Z",
+   "title": "Is This Bitcoin’s Worst Bear Market Since 2015? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZGhyekM1T1FrdndLRUh5T0hTSkFHX0ZVZk51eGs2VDhPM18xTVNzUFVVYS1jZzFtNmlXYm5rQ3hYLWsweXMzWjlsd2k4YTVqNjhsMDdVQkdzZndIR2g1ZF91SjY2U3J2MG13V01PMGJ6UWozQzFSMzNwSS1fNHJ3TDNrcG1xeV92bDM5MzZsZjRWTENtOVRmWWRvMVUwcmpnQlo4cXhJSQ?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T23:18:14Z",
+   "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
+   "link": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
+   "source": "cnbc",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T23:15:00Z",
+   "title": "High Point Bitcoin mining facility could become AI data center - 88.5 WFDD",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWHk1YUs2TTEtZ3hGSnVQakNPNGdzUlgwSFRyMjJwc0h3ZDZxZ0R0RnRJRlNtcUpkMmhQaVhrY1o2X29tR3EwUkdjNGpqbUdpMEhPdkE0S3lnSm5VMFNwMm5CRjlYMG1mU1Y2QVRXemFQOGZuZ2ttc2VWaFFUQXZlY25QZEhRaTBVd3NRX19fbTdWSHlncGV2cmFhTUFXWmxtLW52d2V3?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T23:14:02Z",
+   "title": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
+   "link": "https://www.cnbc.com/2026/12/16/cramer-why-wall-street-needs-some-bad-news-but-not-too-much-of-it.html",
+   "source": "cnbc",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T23:11:24Z",
+   "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+   "link": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+   "source": "cnbc",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T23:10:02Z",
+   "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+   "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+   "source": "cnbc",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T23:07:33Z",
+   "title": "Dump Bitcoin While You Still Can (Cryptocurrency:BTC-USD) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBRcUZjMVJqbUZFcTRZWW9IbldKT3plaG5hY0lCYjFsZlF0eUE2VzZaZGxON0Qwd1Z6UkFTa1otX3dfYUk5NXBFX0d1R2lnVUI0dzdPRW5adjR1bFB6YndZd2R6T0g0Y0o5VlVXcHV3UFVWZ01YUWNTOFg1dGRJQQ?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T22:47:00Z",
+   "title": "Zcash Is Getting Quantum Protection Before Bitcoin. How Far Behind Is BTC? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSFk3RURXRUZmYTZ6ZVNndVBFR0syRkluMnZfdEJaaDRpVUZVdC1FS1JNR285ckl2RXlTZGlZckk3T1dac2VXaDliXzRSci15WENlXzV3aWJnYUpKcEpYNWU2bEV0MEVUMGZxVnoxWUk3RHFRZzMxamZaOWJhRF82bEs3c2lRdjA5T3Z6aVdfSVVzX3FtaEt3ZXJKejN2VVdBTjFDejFFSHpnMlMtdDdaeFNCa01vOS11NXpYUkhtUm9ZazRPdWpaYlhSQQ?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T22:45:46Z",
+   "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
+   "link": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
+   "source": "cnbc",
+   "tags": [],
+   "tone": 1.0
+  },
+  {
+   "ts": "2026-12-16T22:44:02Z",
+   "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+   "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+   "source": "cnbc",
+   "tags": [],
+   "tone": 1.0
+  },
+  {
+   "ts": "2026-12-16T22:42:16Z",
+   "title": "ABC Extends ‘Jimmy Kimmel Live!’ for Another Year",
+   "link": "https://www.nytimes.com/2026/12/16/business/media/jimmy-kimmel-live-abc-disney.html",
+   "source": "nyt-business",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T22:33:13Z",
+   "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+   "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+   "source": "bbc-business",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T22:31:12Z",
+   "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+   "link": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+   "source": "bbc-business",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T22:30:22Z",
+   "title": "BlackRock and Fidelity wipe out nearly all of Bitcoin ETFs’ $809 million rebound - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ1ZtUzlleV80TU83MUFVdVg2M3FtM0tjQ090cElPdi1sUGZTOGdNT21SNkNpYThZZ1hUZ2xzS2NaMmlxOVVUbmZCaEg4SmE2Szd2RmFjRzhVT1pEYmdrbWszYlNtakVuU1FnVlNIQklyaVMxbkZWcmdJbk9fZEFWSzFlMkNTV3U2VjZ2SDB1T3NINDF2bGlxbU5kdVZaVk5venBlcVpR?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T22:30:00Z",
+   "title": "Bitcoin Could Bottom Before the Economy — Strive's Matt Cole - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdUtJRnQybWpiZXNDZUFOZUFLZXBNRXZkbWZiUXdUWmFMUGJPdHVjSGVNR0d0LThZWjRTSWYyeUFpUUNTVXJ4YXFLMUtrZTEwUk1naldkLTA1VTZmZmRKR184NmkyR29FaFZiMmpCNlBQVHAwdDRqZmFyRkNGaXQyVmpiSll2ZE1sSmc?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T22:30:00Z",
+   "title": "Trump Media Sent 900 Bitcoin to Binance, Kairos Says - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWmFpLWZSSHQ5Z2JyR2Jxb0otVS1KMTVraFZCejRYWDdHRHBQZTlvMWVFMlg5MVZOd1hZNUdpcGtUeEFNRzNMQ0UyendVN0ZfZ01tTS1uQ1VIY0NGc3lDS0JnOGJDY3FzT2hZOUd3SDhDTXFhTDNIMm1OZVFoNFQxbFZiUmNmMFNaV0NZeEZR?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T22:18:37Z",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T22:16:58Z",
+   "title": "This Blood Test Promises Early Cancer Detection. For Many Patients, It Sows Confusion",
+   "link": "https://www.nytimes.com/2026/12/15/science/grail-galleri-blood-test-cancer-confusion.html",
+   "source": "nyt-business",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T22:16:18Z",
+   "title": "Strategy stock falls 5.5% as $1.18 billion Bitcoin transfer raises questions - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORzRnN3l1cDFHVXNrdFZIZ1lGZnRnOTVncjkwOXB4Z3FLV3JXd3g0SlBCWFUta1FNQkxwOVMtOWJ1YXlaYUt0N0M0LUYzSEcxVWc5OXRSZ2ZJbzJBSVFBSFlrMXpVYnoxWlkyME1qNS03U3RVLVduVUZfVWRlaUloR3EzNVl4YjMxRDd6YUtUMERBY1MzcnJ3OEg5dG1qcWNhVEVVQklQWXpKd0lTakN6eXJneXhKVEk1bklsS0h0S1VMclVmUUVVb0tJcXNmcGNiY2o0aEJR?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": -1.0
+  },
+  {
+   "ts": "2026-12-16T22:15:30Z",
+   "title": "Latvian security guard jailed for spying for Russia",
+   "link": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+   "source": "bbc-world",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T22:11:21Z",
+   "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
+   "link": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+   "source": "cnbc",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T22:11:06Z",
+   "title": "Stock Market Today, Dec. 16: Strategy Stock Hits Fresh Lows as a $1.18 Billion Bitcoin Transfer Raises Questions - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQOEhIQ3F6eXUwVnM1RGJkeW1QOFpsZzlTd2ZRbUdRNGdDeTNXZE52cjVtVzh6R05keGNvdDA2LVZNUUx5Y1NZQWNwenVBTU5IS25yZ3Rla25TVGtpSmhfWmdHenlXVk9hNG1mWnluWFVfNzUtblBNdk5VX0NrVWhUeldtMG8tRXZvUjJHUmtDQW5YaXdNbDMxcF9rM250WHM2dm8tWDg4TE9admpBT3RCcVdlcU5feFliNndFWTNIbjVMQWFXMllXd29Canl4Vk1iLU9ucHkyb1VMckctUHBFbllYRzJacjlxRml0bEJYQWdCLXgyVmlRR0JlSTJGYVBFZmc?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T22:10:30Z",
+   "title": "Bitcoin \"aspires to be gold\" but trust and AI fears loom large, says CIO - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43VWExMHROTzRPSlBLeC1KS2sxS18zX1psRjJmX0hjQ2JCbmxVMHg3WTNOeEhTNHBzRm5PdVJkXzZHWWFRNnBaN2pTbVZNaFlYY0lUNllOWDdPd0E0TXNCN01IN0llUUk?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T22:07:14Z",
+   "title": "He’s Issued Over $100 Million in Crypto-Backed Mortgages—and Says They’re Built To Withstand Bitcoin’s Crash - Realtor.com",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcE1aSlJ2YVFzUDFqNGc5eUZndFlNUmNRU3F6eVpvVGJNMkFBdDhFNk84ZW80TzJxR3IwcXY3UjBmSlpTNGxxY1NsTFV0Yi1CWlhILWZiUVlTa29TMW9SQnVGTXRNSjZKZHpiYzVfaklPTURwMFRIRFJPcDRWZENtQnFYMA?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": -1.0
+  },
+  {
+   "ts": "2026-12-16T22:00:00Z",
+   "title": "Will Bitcoin Recover? Retail Buys $42K Dip, Big Traders Sell - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOFFkaDJNemxwVG9ITWhWYlk4cGZOR192Rm5YZ0hlRWdmVUNkNlpfb3o2RzItZ0RtSFlLUXpILWdmMGxOc1Y2MHM4bnF1eDJoNVFnQlBpNXNlcHFMM0ZIM2owSFRGVnVZSVhjVkZGZlJSVzhGSzJBWUhWX3JMZUZTVEFSYU1Ja1ByeGVwUm0tOVcyZlppMG1Qd3A5cDc?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T21:58:01Z",
    "title": "Bitcoin Price Slides Toward $42K as $485 Million in Crypto Bets Wiped Out - Bitcoin News",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbFdLb3pCMEUwdGxrbzZaZ3E0cXpTSkxBZjNic0lXNWV1UGwyVjRBUmQtNnEzSXBQU0pKRU8yWENLODJNbTh1eTV1aEU5OFBGOHpjYy11ZlYtYlBGa0psZXdWeHlRMkJFQnRmVElGQTQ0eU9zRU9xNU9pR3cxLWdVelpJVXBGMk5pU0lWYTRnbVBfdUNnSDA5YXRqNDVMS3VzRGFqbFVHdVJLZw?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T21:50:42Z",
+   "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+   "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+   "source": "bbc-world",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T21:44:46Z",
+   "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
+   "link": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T21:40:55Z",
+   "title": "Bitcoin’s 50% Rout Stands Out Even in a Year of Global Turmoil - Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS0VmY29YYUZmYWdRTHQ5UkZlcFEzRXktZUFlYnQzWTFGS2tsdkpENG80dGdVcUlNdUVnTGw1Nm5CcnBQZ0Fxck9hU2tJcXU1ZmRLOUw4anZjOGUtUVRMTUdvaWRPeWxtTXEzMTJoTkUyNHNYemQtSGtPU3U5bkpjaWFoSWVaM1FWaGxvNHFXNWJ4NE1PX3g2RUN4U3hCZGNlenZZdV9rM2paVS1VYWU2TGFDYTM?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T21:30:21Z",
+   "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+   "link": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
+   "source": "bbc-world",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T21:30:12Z",
+   "title": "Alex Thorn: “People Will Be Shocked” At Speed Of Bitcoin’s Post-Quantum Upgrade - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcXo4ZHRfTTZ1QW5lSU1QeE16d2VYNGhMMmVSV3BpUXdrdjJVOVExOTJUZEFSSGt5Sno1d0VuVEJoVG9PQUJVbEtuR2NEUzBOT0JIZHNUTFZqRGRjTmNhZ3VuZXVRcDBzMFQtT2wzX2tFRmhPYUxxdUw4SjljXy1kVzA5cF9zVzdIcG5fRDdnWFRZaGtiY3ZHSGpuSUxIX3pTWXhudnlfci1zWjVCMUVv?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 1.0
+  },
+  {
+   "ts": "2026-12-16T21:29:42Z",
+   "title": "Kalshi traders put 46% odds on Bitcoin hitting $25,000 before $100,000 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ0JNRF90WHRRUHN4NWFQYlFaZ1U4WW1mc0JvOS1aM3lkeWlXVEthYjdWRXN3RlJsdHhyaTBCVWxiRjZJUVk0Zl9KeDBhN0Y0SXdMOHgzZjVxYnp6SzVrelE1dFE5XzNGQ3RVVEktbG9hWjlaMDhJUDI1WXdZelFyV1RNS3FpUlBPdnBOUDE5TlMwX2VRZXhKWmpqWVZ3ZVl1b3dYV3dvTFRralZlRDFlc3I1ZUtlUVhRck96UjRuRkd6d3dyZUUtRExoUlk?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T21:27:42Z",
+   "title": "New BBC licence fee plan for every household set out by culture secretary",
+   "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+   "source": "bbc-business",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T21:27:10Z",
+   "title": "JPMorgan Closed Trump’s Accounts Over Jan. 6 Riot, Records Suggest, but Didn’t Break Law",
+   "link": "https://www.nytimes.com/2026/12/16/business/jpmorgan-trump-accounts-closed-jan-6-riot.html",
+   "source": "nyt-business",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T21:23:27Z",
+   "title": "Strategy CEO details latest 500 Bitcoin purchase, 2027 quantum security push - Fox Business",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XQnU0bVN0dFZrYjV4b0pfUFE3QVZ1NnpldWg4NGRCZmw2YnJwVUJlSHJzRDlYV25vdm5JVGhNSEdPSXJxSEdlV2lJM3hoZ3lxdy1Vb01COTVzdTA?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T21:22:30Z",
+   "title": "Bitcoin Accounts Unaffected By Quantum Threat, Rhino Says - Quantum Zeitgeist",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTk5UZFlOaDgtU3RadU50RUpja3Jvd2dEQXpBajlZSGdTVWJROTJob1Bwa2cxTjg1VlhvSV9FWERKcDhoVld3NmpsaWFUbHQtMmRVWDV1UkRCeFFyWE9wVExTNm53X1ZHTllWMEQxdUdvQmM4bHZxT241ZGVnYWRrUEZKLTk?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T21:19:53Z",
+   "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
+   "link": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph",
+   "tags": [],
+   "tone": 1.0
+  },
+  {
+   "ts": "2026-12-16T21:19:43Z",
+   "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+   "link": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
+   "source": "bbc-world",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T21:19:07Z",
+   "title": "Proposed Legislation Would Prohibit Betting on Drug Trials and Approvals",
+   "link": "https://www.nytimes.com/2026/12/16/business/kalshi-drug-trials-aoc.html",
+   "source": "nyt-business",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T21:18:51Z",
+   "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
+   "link": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
+   "source": "cnbc",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T21:18:51Z",
+   "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000 - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS3VDdlZxcFF5MnJKVXVxb2JIOVJBUnZuRW11MGIxRERwbjJvdzdnSU5haUlqRHZ0VzB6OEQ5UVRiWk1QM1FYNXVwcmRXOU9UaEtlX1FadVpTOG1valBhTkJVM1FHSk12aktiYWNuQmJfNnY4SmdOT0VLN2pnZnJFa1VoUjlXdWRJZXpac3JGcmhkRE92aTlEZURJeVhLTXhTOVNVUDQ3QXc1U1NR0gGyAUFVX3lxTE1kcEd0MkpDWVRHUUhRbDJwdTU5WVh5UUUzSnEtZjJnR2pHdHhnc1JHS2pIV3FlNi1iUGFIUUlSWGg5TWpLSG9mX3dRWlJtNTZidVY5YW5SWEdJUmozd0VDeDdZZllwVnBESERwdjBGaUhBZWdvdVhtclZGclk2NEVLMVBLR1M3Nm0tV0p4ZGd5U0VLWW81NUU0azg3ZkJjc0FydTZ0NVhOMDBLcUJjOXMzSlE?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T21:15:58Z",
+   "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+   "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+   "source": "bbc-business",
+   "tags": [],
+   "tone": 1.0
+  },
+  {
+   "ts": "2026-12-16T21:15:47Z",
+   "title": "Howard Lutnick will testify Thursday. He's already started answering questions",
+   "link": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html",
+   "source": "cnbc",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T21:13:51Z",
+   "title": "China Fends Off Another Push to Curb Its Cheap Exports",
+   "link": "https://www.nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html",
+   "source": "nyt-business",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T21:10:06Z",
+   "title": "MicroStrategy Moves $1.18B in Bitcoin as Its Loss Grows Bigger Than the Company. Is It Selling? - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfSlZobHhXREdUTzczNHVtczQxZkp6b3BVa180UGZRcG51MmZUeXhEYXVsWGxvZlZuSUIxQTgtYTJMMHNWUVRBeFo5UFRHV2gwVXlLekZhZUJiUGlLMXZqajRVNmhaOW5lZ2pBaktiYw?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": -1.0
+  },
+  {
+   "ts": "2026-12-16T21:10:06Z",
+   "title": "Bitcoin and Nvidia Post Historic Readings, With One Precedent Investors Remember - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNXdVcFE3Nk8xaEs1Y1MxQlRoQlNIWXlGRUZsTzcweF9NbEl3bFZIRlJyRWp0eHB3aEI2cjY1aGR1U2FaUVV0RFpUcVd0Umhkb28zZFJnMTl1MFppNVZTVnd5TXNwUEZOdjJ0dWRSTUQ2R2dST25SdzRNYTFnRHpvd0RQcnQzZENsSEZyVGNNbWgtTlkwOHNyVUVEWTczQjduMGFzMw?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T21:05:06Z",
+   "title": "Lyn Alden Backs Bitcoin Over Gold, but Says It's 'Not a Free Lunch' - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOFFQNnh3RlZna2xFUjFGWThxMGpIc1g3LXRaV0prV3h0RnJ3c3NxQnVmTF9SSkttUTUtT0RoNmE3Q3NvNi1FeUg0Wng3emRyNzV4YnJTS1dqVXc1dTI5dUw1QjVmUlFSLWRxUHVRdFNfVFBWSGdOYllXcWdia1lfOWYyTWc5TjBZRGlQZGw0dFc3WEs2TGRoa2FWTUhWMkpwOWhFcjdZY190dHdYMXkyeU5namJyWUx3bS13WS1XVTkzNjg?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T21:05:06Z",
+   "title": "Lyn Alden Backs Bitcoin Over Gold, but Says It's 'Not a Free Lunch' - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcGFuMlNmWHNJa0xwNTVXQW5LMGh3VVJjX1hFVXNjdDVSWFNFNFJlVHJLblB1T2F0Nng2WnZKa3V4QTlSOGlvVUN3a2l3MThxLXBCaDBtRHV6U0NyaEdOQ2l6dmE5U08wR3lMbHhOcE5yR3d1eVpDVkt3Y0VoTEJCZHFBQnJiTkhSWTVCNWh1UG5Sd2d6b2Ruakk3cWN1UDh3OGQ2R25lZ2pocnRKX0syWEs4aGJPeFpvN3oxZlZoVU0?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T21:02:16Z",
+   "title": "Kalshi Traders See 48% Odds of Bitcoin Hitting $25K Before $100K - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUEpqVFM0ZlhITlU2enRKV052d0pndzhzSkprYXZBR1NlR0JmVWZyQkY1NmhaNzFVbFZfbFp4WENUeWpORlNuaFNzZlB5Qkg0bW92VUZUWVNReXZlTS1ZQmlpYUFXSm9FQWY3Y3ZlbTRmMnBoaHhydlpPbDNiY3ppdlRsOFRaczNXcUV5OGJFY3hxUQ?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T21:00:20Z",
+   "title": "Willem Middelkoop Sees Bitcoin Bottom At $35K Before “Unbelievable Moves To The Upside” - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWTU3QkgxWXZXZllzdmhPV2YzQk44b2FMN3dablptVWNqLXpHX1J3N0JPLXZOUmxYZGpXS1BBcVVpcDB3VS0zR3BoNWxyY1JmM3JtaVlSVVd4d0hWUmlpTGJQU2xFd2hqWlU1UUFpVnlhb1lqdVUxRUQzeHRCSWFnbXk4SXVxMFBCNm8xdEkxRmZmdjBHdW9kSnZ1N054d3lUS3RuT2Z4N19wUkZZM1hSTVRiZFZlc1NpcUw0?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T21:00:15Z",
+   "title": "Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year",
+   "link": "https://www.cnbc.com/2026/12/16/abc-jimmy-kimmel-contract-renewal.html",
+   "source": "cnbc",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T20:59:39Z",
+   "title": "Voting firm Smartmatic asks judge to force Fox to share details on ouster of Maria Bartiromo",
+   "link": "https://www.theguardian.com/media/2026/dec/16/smartmatic-fox-news-maria-bartiromo-lawsuit",
+   "source": "guardian-business",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T20:58:06Z",
+   "title": "Strategy’s (MSTR) Bitcoin Flywheel Could Start Working Against Shareholders - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNlFfcWxtdWNDLXdfS01CR290a2cxNVlobzBrek9rNjh0ZFBCZHFYM1ZUN29YZllidC1wMTFpenhKa25IRTAyLXViQ1pTQ2NEUGxiOTlLRkNZYnVYSnpKejI5d1pScmYxRjBwN3VYY2FPc2hlRldvYkZ6dlcwME5sRU9PR2I2eXFHX3hxMUtTSjg0RjdPYjlOTXhJQlJFVTRJWGFQOTV0VjU4SnptQUFWVkdMcXpvLXp5UUtycm45a3hUT241VkItTTZHdV9iQ0cyakg2a0F4aFhwLTFyZkVlcXJMSFhEMGFpV1FwTg?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T20:56:25Z",
+   "title": "Options Action: A massive trade just happened in Anthropic",
+   "link": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html",
+   "source": "cnbc",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T20:56:02Z",
+   "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+   "link": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+   "source": "nyt-business",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T20:55:00Z",
+   "title": "Cracking a Single Bitcoin Key Could Cost $520T Even if Security Is Weakened: Report - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnRLV1AxQ2lta0Q4ak1kQjAtcWxycjRsczBhQnZSaFlNZlRxZGdyR2V3dWdhODJJbWxiMzB6MW54MXhkVHhWLTNTWWhLckhLZmIzdVBvQnFIYjYxWlZ1S0tWYS1vMzZ5dlhYalBOZnNNWHV4bkJFQUlzWElWM0dqbHhhTnlRNzlaRENlbEhBNUxPM3NlMGVnUkhha1RXOWdsUVhjS0JR?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T20:48:55Z",
+   "title": "Apple announces $8.5 billion deal with Micron for memory",
+   "link": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+   "source": "cnbc",
+   "tags": [
+    "AAPL"
+   ],
+   "tone": 1.0
+  },
+  {
+   "ts": "2026-12-16T20:46:34Z",
+   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+   "source": "bbc-world",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T20:36:03Z",
+   "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried? - Decrypt",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORm8yMEFmNm5aVlNleW1MVUdjZEFKTEI2c2hoLXVnMWtUYzNJMFptTlg3R09aUGJqOUIyYjd2ZU9nSDVONDZBTVoxUzVPcXpXMU1ETlFIWlh1V0cwSld5MGdQRThDaTFHdmhjUHFSUlpBYmtZWHFZai1iUnZ6Z3l2UE92UzlFMl9HdGtlMA?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T20:33:59Z",
+   "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+   "link": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
+   "source": "cnbc",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T20:33:01Z",
+   "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
+   "link": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+   "source": "cnbc",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T20:27:22Z",
+   "title": "Gemini Seeks Up to $50 Million in Notes, May Sell Bitcoin: how 6 outlets framed it - NewsCord",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdENIUGJUMnBFWFhSM2hRb21EUm1HRFFLUE1Va081dDJudlJGZDdObjRsa2RTU0pLZzFWdDRfUTRJV2lPTE5CY1M1X25Ba2JDOU0xTERHTnUtZGtRUFNvamR1dkJUWFdvb3pRR1NoekdfdHdETVhobmtPU3phaHhzbFpQdVRYZGlFOFFwd3hXM0t6X3Axb1FDcmhTMVFyUndaUmdBdmUyQ0x0U295NTR5d2xCMkZTTUV0M1gtV0lNX2xpSk5WSkpoSw?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T20:20:56Z",
+   "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
+   "link": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T20:10:37Z",
+   "title": "Matt Cole: Bitcoin’s Upgrade A “Buy The News” Event - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbVlhb0pZdWR0eUdjYTVqZjN4SXNha2E5cElMU1hsY1ZINlEwQmNTeUxkUlNuNlBwN20tR1lGSVV6T1U2azVoYXF3LVY5MDRGOGdRcVNjUzZrQ1N1dW1yd2dwSDh4M0ZaeGVTQm1fQkpoZmFDejBHS2dwNThDWm9OZEpCbVJPUFJRT3c?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 1.0
+  },
+  {
+   "ts": "2026-12-16T20:00:00Z",
+   "title": "Anthony Scaramucci's Bitcoin Price Target for 2027 Is $75K - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYnhCdUF5ZlNrWktCZ1BWcUd4UXBzd0pTLWlnZi1ncktQWkV1R2NlSjJ1TjdrbXJVMzFCUTBDV2ZBTWlBQmVoMnA0VWRSUEtIUmkxZ1NFMVd1T1hHUGRrdnNIeDBKTUpsaXl0UUc3NzU4X2VUSjdUTWFmd29uT3NtT0ZIUU1NRkpt?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T19:59:00Z",
+   "title": "Bitcoin Price Threatens 2026 Lows As U.S. Dollar Jumps - Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTnp4cWd0WUpTQnVveHQ0NkhLWm5QcGwtYjlyVnF1am1DLWQxeTRNWFlUd3Q0WU1LbWFDWFBxNmdHeUN6Y2VobVlLYzEwWWV2VlBJWkExaHlDel9RcFZycEVza0VzRVJyN2dMbjB6LUlxZnFkeC0tRXloSXh5WjZYSk13MjNOSGxKd0J5LUwyV3Y3TGNBYlZJWkNkX0JwNHktX0RSWVhyU2lhd1pY?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD",
+    "USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T19:53:37Z",
+   "title": "F.D.A. Approves Blood Test to Detect Multiple Cancers",
+   "link": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
+   "source": "nyt-business",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T19:46:38Z",
+   "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+   "link": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+   "source": "cnbc",
+   "tags": [
+    "regulation"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T19:40:34Z",
+   "title": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
+   "link": "https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html",
+   "source": "cnbc",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T19:26:16Z",
+   "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+   "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+   "source": "bbc-world",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T19:17:20Z",
+   "title": "Bitcoin Network Growth Is SPIKING As Prices Approach Recent Lows - Santiment",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQVFYdDBMYVFCNHk4LVliTF9kakFpVHFiX01nQXpkZzdwYVMwd1ZhRGF3aXR4V0FCX2k3Q1p0OTVQS0RRV3ZuUzVhOTFRTnhxRHFTVU1LZi1CclRaUm9kOTE2SENhMFJhc0pGOFlsblBSa0x2czhua084WVNTMy1uZkczRVVVY1RJNU9WZ2x0S0F6YlpOVGg1cUZiSE43OGNwR2p6VFlaaHp4Zk1Pelg0?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 1.0
+  },
+  {
+   "ts": "2026-12-16T19:15:44Z",
+   "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+   "link": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+   "source": "cnbc",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T19:11:04Z",
+   "title": "Bitcoin adds 333,700 new addresses while price slips toward $42,800, Santiment data shows - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOczlwSWVodFFUbDdKY1FxUXBUMkpON18yd0c2QXlTOUVRcE00X3YzeE81RFl3UWg1eWhCR1dta1FGcWFzV2NUbkQ4ZU1pcERCeFZtQ3NUNlVreGc2a2tINmgzUkpDb1BzeVU5QVdRRXhvWFY3aS1PVnNzajgxRFlNQU9qNldhTUJuTWZidFY1RFZmY0NnMFo3SGM0WDdrMGREUFpON05ZRlVNdVMxWk96RnhTMEpuNnp6eDhtV19jdkxwTnNiMTBtaFVRLV9od00tOG1TT0dCSm9jeW9LVnpXaEpyRjZrWTQ?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T19:05:32Z",
+   "title": "Bitcoin Price Forecast — BTC-USD ($43,956) $51,000 Upside Target on $777.8M ETF Outflows and Fed Hike Bets - TradingNEWS",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTGQ2NGtkblJmSy01VkNfaFhOdlc1S1NKLW93RlpZRkVfRXU1cXJGeTlvTjltQmlHaDJKYmctZ1FYUWpPTnJUbnJ6bkpXejRSNXBJQ241T1ZFSnpZYVg3Y0JBNmdVSXhteXJBSjB4UDFVRXI5dXBzeFVDaUQ0OGdkUzZrdFZBSkh0N2hkaXlaV2J2T1h3LVFuT1ZYZllQWGRUZ0tnTEMzVEJ3X2t5ckJ0LS1SMF8?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD",
+    "USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T19:05:16Z",
+   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+   "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+   "source": "bbc-business",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T19:04:53Z",
+   "title": "Bitcoin Falls 3.7% to $43,100 as Spot ETFs Log $250 Million in Outflows - Decrypt",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa0luMGpxQ0JWQmliOEZSSkdBNFAtS0UxSUxuX29LTW9BaWxmWXRFZUZiLThPR0Q4Q0dHcGRsUnBLWHc0X0tLSHhTSmswbERVRU1YM2JSYVJiNUxrQXpURUhXeC0zQVliZHZyRFNhMlYzOENvMnlwNjNUdnJWUGVYaWFSWWZKXzA5bEdZQUpOZjN6Tlc2OFJreDJrOGZFbkRUanNYakY3MEFhNkpnazlVQXA1Mk00QQ?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": -1.0
+  },
+  {
+   "ts": "2026-12-16T19:00:06Z",
+   "title": "Bitcoin (BTC) Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQUDVueHFFOTN2SnVyelRtU3o2RF9ZU3RyOENnU3BYUXFOVTJsdDN0cE8teHpRbW9Fa0ctemo3czhjZmJNaVcyTDJySWI5YW50Rkk5cDZSeHJjMUp6X0lMTkE1MGducnNGZ2lNakJjTjBaTDhxby1XZ2RhbXExSV9EMXVSWjY3Q0N1TEdKbzJ0OXhneWJoRHRDWXJuTW5ESDRHeTdYM0s0ZmRvM2RSR3h6aGpIWjczbUJHLWsxV3dBTkJNN3p0VUdTWGM4TkdTaF9tNTRMQXVvbGhrS1YzekNXeHpWSVhjalFGSEJxMFViUnVWaXhycmRrYlV2eW1XcVhyeDlmSDlhY2dWM0tMUnVpUmx5LXhwNmQzZGVNTGs1TQ?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T18:59:07Z",
+   "title": "No V-Shaped Bitcoin Recovery Soon, VanEck's Sigel Cautions - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVlU4SzBWWDNJYkg2c1hLQnAxbEYtamotUzdITUlrU1hfVjczYlprYl94TnYwT2JhQTlTTlVyQzhTWG1KVUxtbU40Ym51RzNlZnFTSmF5eWRnT2VpR0x2R2dUM0J2dHFpN2ZGUXV6Rm5reVhyS19sYkdXTXZxOVhOMEItZzJFTWN3VGlRMnNkVDkybHdDenlmbzhmMnR6NGp0bklHaFh3OWVVM25aWXd3TC1uRkpYalhEMFE?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T18:58:28Z",
+   "title": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
+   "link": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
+   "source": "guardian-business",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T18:57:51Z",
+   "title": "Bitcoin technicals: Sellers break hourly support. Is $40,000 back in the cards? - investingLive",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN1A5TFZCWG1CZ3daZ1BvWUZZaVNwR3JsN1N4blJTMGRsbVRGcS14dE5uT0FvMmd3M21FU1lLd3lhN1VxOXItblRWRnN1M2Zkd3d1ZHFNY2YxX3BmbU9uOUZKMHQzamdPVURiODZHREFxVzMxUUZvd21fWEN5SG5va2pZLUU5bnk1cG9XUTIyZTVNQ2c0cml0NHhaN3Faa1NnMFNjd1hkelc0dXRYcFVDeE9mZXpqUlR3?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T18:54:11Z",
+   "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
+   "link": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T18:54:11Z",
+   "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYWxXU3ZIdnVNempneTBNQzNLRkpiVEFtTWJsZmVIN1pYN0prNEM4cnZkRUpJWl9CMHI3TDNfZ1FnbFBYeEZCS1FRSEJVemRNTkFqazY0N1BkeWp0Qy1iUTJGWWFEeUZNTXlvcy1TeTlwSmI0N1l4SzhkVlM3a1RyYWJTWHcyR0hldk1ZcFAyUkNDVW1mVjY2ODhoRDNnNFFOYnU0VzA3bnFqaUd6eU9KRXhENnhTT182TDZDWmVR?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T18:49:21Z",
+   "title": "Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbXlYanY3NkJRelRILWp1cnpNZXB0OTV3Nm1oSkVZOWtVNTZ0T0x2Ynd0M2dWaW41TU9IUk5sTmRfV2IwWmd6VGVGbllCbVBKTlNUVm12OWp4ZE82dG1weTZLdmV1YlBhZXZ4ajc1a3pubWpHTlJVWHdobldYdzQ4VEIySlBfOC1TaE80YmUzSHJRRFdLSmdXYmZkamlwUkduMGMwcndEZXduUURjeE9RT0Z6UWVwZw?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": -1.0
+  },
+  {
+   "ts": "2026-12-16T18:43:00Z",
+   "title": "Federal Prosecutors Narrow Investigation Into Dodgers Owner Mark Walter",
+   "link": "https://www.nytimes.com/2026/12/16/business/mark-walter-dodgers-criminal-investigation.html",
+   "source": "nyt-business",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T18:36:59Z",
+   "title": "Bitcoin Slides 5% to $42,500: 9 Factors Behind the Sell-Off - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTWpKRWVGN2ZfWnVpOTIwNGZkVExNeWszcEVZeE50VVBWSHAyWXc1Y1ZoTHNLeGZWZ09ILW95T1k1TmhIOEJ1ekJNTlVzcU1yd3VWS1F3RDJSbFBqMHByaGR2YnRpYm4zd0lRZG5sRmdLR04xX3ZrZ25iV2ktVnFUd1dDdzR0OGgweTNFRUJySkNSRVZRNnFtZWRlcy1pTmZ2b2NLcWJnYzZwaUNrdVRuUFdTb3JqcG5Z?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T18:36:59Z",
+   "title": "Bitcoin Slides 5% to $42,500: 9 Factors Behind the Sell-Off - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT2pvZGd3bkR2djZXUE5fcFZQbFh1ZEg4YWZ6RkZqQjNqRS1qUl9wcXpmR0hWLXZ5MEJ6Ukpib201N1pJY2wyalBhcmNJXzk4RXVjTVdFT1JZR0xHY0xGNTlQbW1GMFNHUFhweVRUQmR2WnQzeFlZMUVQQzJqUHVsWGxmbDZKQ2VpWUpTZTYxVVBibVdPSVlLZmltSi1iYzhDN1lIaGhyX0NoN0FKY2hnN2hwNno5Zw?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T18:35:57Z",
+   "title": "Bitcoin plunges over 6% to $42,660, hits lowest level since January 2024 - Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm5UYjBEcmlNS0JHbkpZWFJuLWNpel8tTmEwWUFRblBRWnhIODM1RzVBQ3FXT3lQdDdtUHRFZ2FUMDEwbVlCNkd5NGxjLU1rYi15TzBmX05hR0s4ZDJHMC1fNmozV1BBZHVSdlJVOGdSLTFndE94amxoc3B2Q0RxLUg3cEMyb05QbldhaFRMSktiUWpPb2c5RlpvQjZaQUY0T0xpVFI4bTFrREdhQnhZ?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T18:35:10Z",
+   "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
+   "link": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
+   "source": "cnbc",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T18:32:00Z",
+   "title": "Bitcoin's Record Era Of Futility Nears 6 Years, Breaking Faith - Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSmxCUWpTYUIxZ240cmtHQUFvQ1EwMndRaDMxdUZyRnd5NFVOSnJJWEtTZ1dGSmJ6bkl0SXVQV3BwcUxsdU9sd2Q0TWVBODFVS19sNGo0WUNCV0Q4LTUyejlVTGI3WVJhc1lHblYzRkVNOU0wa2Q0cDdqelR5UGxQUEZxZDBvSjB3T2tvX0QtODFTV25CRnc?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 1.0
+  },
+  {
+   "ts": "2026-12-16T18:30:00Z",
+   "title": "$2.1B in Bitcoin Leaves Exchanges in Biggest Weekly Exodus in a Year - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSklaUXVrakFUMkQ4MnRodVBTbHlqajc1R3F3LXhJOFZxeXlHMGhkc2hKNy1fc2lPdUlzdF9iV1AyTU1OZlVBVks1a1dDMXNhQ2ZFRlhFWGs0aXFFLWpoMEtfd0trVDEyUmVrR3hmX2hMSnZCT1NWdDVyMWhTUmMzSnRCLUExQlRkeFNRcFh2VVJiNUk5U00zeVBRb21teVk3VnEtMEZTbVlQOWtP?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T18:30:00Z",
+   "title": "Bitcoin is trading 31% below its fair-value estimate. Why contrarian investors see a buying opportunity. - MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONzZ2QUt2OEZXQ0EwUXFyOVlpZHdtMkl4QzVfQ3hjQTNTUjljMEJ0cnZ5N2tCVE4ydjgwU2pWd3lpdmI1dnlvX2J5MUhrNVB3ajFZaUtOU3BiN2J4eXhPM01SRTBHcE9WRGVEZGQ5Q2F1akZxbU1WSTRvcG1JdDliX3F1MVNXSlJZQ0ZPRURCdDFuaFE1aW1ZcWdtVGNhNFZpU1RqVUdnZlQ4aDF6M2s3TDBjeUJlZVNOTndDSQ?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T18:22:25Z",
+   "title": "For the first time in three years, bitcoin is falling harder than other coins - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTmtEWFR2Rk5YREx4MXU1U1R6WUFHeEQwc1k1ZEdPQXZETnI5eUlrcERxMXFqMndCUzRQWmE4R25IRXFuMjR2amVkeF8tdEdIaG04RjQwV1pUQjc1eVdKaW43TG9NMWV0V0tyREQyUU5iVXB1RTVqSDE2RlRMU20xZ2U5VUExcmJhcWxXWjRJQXRzYjVEV1BNWEFYTmRZYzMwQTRJTzQ5Z1BlOEh5aEk0Q3ZIWmdGd2k3V1lYZw?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T18:19:10Z",
+   "title": "The 'Santa Claus' rally looks in doubt. Here's how to hedge",
+   "link": "https://www.cnbc.com/2026/12/16/santa-claus-rally-qqq-put-spread-hedge.html",
+   "source": "cnbc",
+   "tags": [],
+   "tone": 1.0
+  },
+  {
+   "ts": "2026-12-16T18:19:00Z",
+   "title": "Is bitcoin’s slump an AI-driven existential threat or just normal market noise? - MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcEhmR2ljb0htNWhJNDh6aldDMlhwWXgycjJFMjVTcEVzQmw4Z0FYZ2lRTUpXbE1PWHQ5d19QbnZDZ2QtYXpJRmduMGVnZjJRWnBVbnBaZHpUSmw4eFNjZ1pna3ZTUmJRRDhQeDI0QXVBX21Ma093VzNqcmxTR2R2dm94YTVTeXRSenRSRzRBd1BjWnJjVDdCaDZXSExzQmw1MTlzSS04aENoUnFnZ3lVcVVqNEpQU0drUkdoQVlpdzYxSmJkT2hnTjU4S0NFYWZ2clhsMk4xdkEwaTQ5?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": -1.0
+  },
+  {
+   "ts": "2026-12-16T18:18:26Z",
+   "title": "Why Bitcoin Is The Cybersecurity Highground - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOemJUQTVndEw3QlRoMXdmbzlzZ0FMSkNRNl94blRNZExtNkM0dGVPbGZDREN0NGFvMjd4d3dsSWY5M3ItWDVfMlVYTnhIVmlkc2lLV3ExaFdlV0xWelQ5cVMwcWF5TlVlVlVUZUJIOFJFV0hqbUFvNVhxOFJLRUV5VkYxUlQ?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T18:17:25Z",
+   "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
+   "link": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "cointelegraph",
+   "tags": [],
+   "tone": 1.0
+  },
+  {
+   "ts": "2026-12-16T18:15:01Z",
+   "title": "Use 5 phrases to respond to family 'guilt traps' during the holidays—without causing a fight, says Harvard-trained psychologist",
+   "link": "https://www.cnbc.com/make-it/2026/12/16/holiday-family-guilt-trips-boundary-phrases.html",
+   "source": "cnbc",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T18:12:00Z",
+   "title": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant - The Block",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS1BUdFNXZmFXTXVZQWRHVGJOWmR1ei1TRk5TdFAtZ3liSHctMlpNUEVIbkx4U1lDOE40WTVQdmtFUG5fVWVlQTlnanY3Ump2cjEzU1RfS0djOF9la3AyZlRsMndiX1JNUmxOeVNFTzVmSnE0TXVwUF9hdU5ac2tmZ2R3bUh3TnRaamxEZUtTazJJcVJJU0VYekxyb0NkT2s0WHZaWmVLc1hKUnhRblE?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": -1.0
+  },
+  {
+   "ts": "2026-12-16T18:11:02Z",
+   "title": "Why Bitcoin Is Down Again - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY2tTekRKOVJaUFlHZkFRX3NPYktxTUZTQ3BnMENEZ3VHVldrMzA2LWEzZE9VU1RsT1NQZzEwZVlfWWstWk10TkEyQV90VEg4V2l6aHFqVVJYWl9BdWFPV0VuMXlyZ2psNmthSk1ZdXduMTRyNkhzM2hlMWJLc1VJOFM3a2owcGllelVuSnFIZGM?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T18:10:29Z",
+   "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
+   "link": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
+   "source": "bbc-world",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T18:00:07Z",
+   "title": "Bitcoin Double Bottom Points to $61,400 if $40,000 Holds: Bitrue - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQV0s0YUlXTkppRlZObmYyTlNjcjJlQ2FyVFVvaGZmR2xsN0dYMEl2bzBhU3ZwNmVUVWlVNDcycjU4Y3JobUJRUGtJVi1fX1M3NEU2X1RZZTg4Wi1BT0dwaXhZV3cyZThXUnZwR1FtNXpJWEpLYTltVncyRkNhT01VZzlCWGd6U1ZKY2JQa3psSVRpeDdIbG5DNWlUVEtzYnRnZjRKR1AzeFFKSlBEYU4zaHRHUWRhTGp4UFhTaGpB?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T17:57:28Z",
+   "title": "United Airlines taps former American exec Raja to run lucrative loyalty program",
+   "link": "https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html",
+   "source": "cnbc",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T17:53:39Z",
+   "title": "Is Bitcoin Mining Still Profitable? Miner Pay Just Hit an All-Time Low - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95YW9TZllJbWJVQnhWUkJVXzVZQkpTczVmbjhzSlNqY0FKMGxXaHYwd05seEV2Yy1aSmNqbmUwU3psQmJwNzRlZ2g5WHU4MHp6S0Vxc1dRM3FLalptNzVpdU1hcmpoVGxlRW53?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T17:53:39Z",
+   "title": "Metaplanet Moves 52% of Its Bitcoin to Coinbase Prime: Is a Big Sell-Off Coming? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTUQ4b05WeVZkZC05bmFZUHVSVmtFUTMyTHFRcDV4elVkUGFPbkxucW9IcXNXZ3JhREJ4TkZhbDVLYS1VREdEdmoycW5mMHpXNUJialM4NXZGVl8zWEl1NFZJbFFCR0RPQVNWdl9RdXI0M3pvT05SZThIY1pBNTNRWTM4NmpSc2lYSDVpcHlhWl84TE4tSWJHTmE0Z0VoYVhIOVdZ?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T17:51:33Z",
+   "title": "Bitcoin’s Exposure to Quantum Attacks Eases as Downturn Endures - Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRDVHY25vU1BueXgzYjVIaDhxb2J1dzR3QTlLV21HM1JUbEtqT1ZZcW00eThYY0dHZHlUc1hQX3VLdUNzeXhpdjFlQUI2VWdOQ0ZOT3lGTllzUkNSV0k4TWF1THZ5dkJsMm1LaGRONFRRRnhscWxnM3NLWU5MTWhUZmpQZ2ppamxYd3c1WFVTdGZMUWtfWHZ4ZmoxelhXUVZMVThXUE53VWc1VEZxWlljWUpHckw3UQ?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T17:51:02Z",
+   "title": "Why Bitcoin Is Down Again - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vRVlqWFNjUVc5dlZhWF9WMDZwR2JyX1Y3a3J2YWhKZTBCX0ZkNHVMODJtZ3EzcFBGVHFPZkVVVlk0NHFLQ3p3X2pzbGRiRTQyWllEOFp3MTZLak5ILUxZVDdqY2ZMLXk2UHdBLVhrUXhnelZwVUUw?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T17:46:06Z",
+   "title": "Florida couple charged after pet raccoon kills baby at nursery",
+   "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+   "source": "bbc-world",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T17:45:34Z",
+   "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+   "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+   "source": "bbc-world",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T17:34:09Z",
+   "title": "Bitcoin Could Crash to $10,000 Before $1M, Analyst Warns - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOUJWOVlYcW5lZWZyNVpnaHZlZUd4eWRQNURmOEx4SnVlbzVJbzVUMTZnWjBieGUycXI4ZmMwd2dfRVdTcWgwLWh4SEtTUlRfRmxsNlNuMGJBQzdEZjNnZWdjWk9Fd2syUm1pVlFWbUliYnl1Z01tbGN3clBzTmhLUEd2VlctWS0zUVYtSG9yaHB1a1c3eHY5ZUZYNHBKbFlLTHJidHd2MnZfWURWYm40TWUyNjM?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": -1.0
+  },
+  {
+   "ts": "2026-12-16T17:32:12Z",
+   "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
+   "link": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
+   "source": "nyt-business",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T17:30:00Z",
+   "title": "Bitcoin ETFs Lose $782M in 4 Days as Bitcoin Price Slips Below $44K - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWjZkLU9LMDVadEozaWdCTXJfaDUwUlRKNmlmVmVfZ0V1X25lQmhnMUc4cFUxdHpQTUhRM1RYczQ1YnJ6LThaaVlQcXkySk5EbW1nYWFGTm0zbnNVb05hYzlQQXR3WDd0M2NhTU5TN0VQMzdpNWlmbUcyLWl3NnJXeFh4ZmhoZUhwSm5VSGU2QUVMR2RIQUo1TzF5QlJZVWNGS1FFaU12STVlZw?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T17:18:16Z",
+   "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
+   "link": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
+   "source": "cnbc",
+   "tags": [],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T17:15:06Z",
+   "title": "Saylor Says Only $0 Bitcoin Threatens Strategy. The Math Says Otherwise - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORDRsS1hZN2JoZDZhSEVTbjE0bjRoMjdKSkJUMVlOWlBkTU5WQ1B6SnFWbEdhRjJOby1NVGZ2RWhaYnFqNnA0LVg5bWNZelo0UWsyTmJNM1g0NDVEWGRFdUNDeUVJOXU1VzlidWt0ZVcyd1NSUFFINzkzeDh4eXc2WjRleE1jZWY3QjJTSWhmTlBGVVFvdERHNGJ4TnUxQXFQRldrekduZ2loWDVQSFVrVGZsOUp6SDdtcllUMXNjTkg5eEpKaXBSdUlYVQ?oc=5",
    "source": "gnews-bitcoin",
    "tags": [
     "BTC-USD"
@@ -117,11 +1285,13 @@
    "tone": 0.0
   },
   {
-   "ts": "2026-12-16T17:04:36Z",
-   "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
-   "link": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
-   "source": "cnbc",
-   "tags": [],
+   "ts": "2026-12-16T17:05:26Z",
+   "title": "Gold vs. Bitcoin: Why Physical Assets Win on Security - ETF Trends",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR293VnE3TkUyMHlaX0hOWWpqenV6ZWxtUFlpQ0pZaElVNVRkSXZoYnJZVmlJNmRITE5TZHNsUWtMWnZ4bUJiTVM1VC05czdDLWZnWUxRWVlXT3dEZ3BwbXF5RmJNa0NCQ1ZVQTN2NzdRU1dJdE9fdWY1REZ1LU4tQkpUVDNzaXJKSDd0ektVa25vT1prRDNhcTRhRFlacV9zWU1WeWpqM2XSAa4BQVVfeXFMUFV1dmtSNkw4ajdpdFhCRTBCUTJieHd2Z2JHa3F1ejZfenU2NmQ1Qk1Na2hSXzY1TlNWQl9CMGxQNG5LeUlqUl9qREFmX3NoZ09MVTNhVVkxTG1takZ0X0ZXVFZuY0RWQVFLVlZaX3V0d1dEdFoyVzdYOHotWHI4T1ZIcjVPd09DbzNPN0lKNUFCdzZXU1FjMDQ3MkNodnh5QUwwWFp0djFNYVQ3cW1R?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
    "tone": 0.0
   },
   {
@@ -163,14 +1333,6 @@
    "source": "investing",
    "tags": [],
    "tone": 1.0
-  },
-  {
-   "ts": "2026-12-16T17:01:08Z",
-   "title": "China Fends Off Another Push to Curb Its Cheap Exports",
-   "link": "https://www.nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html",
-   "source": "nyt-business",
-   "tags": [],
-   "tone": 0.0
   },
   {
    "ts": "2026-12-16T17:00:58Z",
@@ -231,11 +1393,13 @@
    "tone": 0.0
   },
   {
-   "ts": "2026-12-16T17:00:01Z",
-   "title": "United Airlines taps former American exec Raja to run lucrative loyalty program",
-   "link": "https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html",
-   "source": "cnbc",
-   "tags": [],
+   "ts": "2026-12-16T17:00:00Z",
+   "title": "Bitcoin's pain gauge revisits an old extreme - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMVozVkwzb1FIN2N3YkNYRTR3NWFoRkYzNDRhTnYtd0RfTUhhaE1CN1kwdVNsVHcwekpsN1NPZUxxWFFXeGFWSnNfazVDZXJrcUZKUGJZdFZITUl5NEtUb19yNlpRX2VnRmREUGQ1NTlDeFJ6V1hlV2tsLWdqSkJBY2EySnBzbnlNalE?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
    "tone": 0.0
   },
   {
@@ -245,14 +1409,6 @@
    "source": "cnbc",
    "tags": [],
    "tone": 1.0
-  },
-  {
-   "ts": "2026-12-16T16:57:30Z",
-   "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
-   "link": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
-   "source": "cnbc",
-   "tags": [],
-   "tone": 0.0
   },
   {
    "ts": "2026-12-16T16:57:29Z",
@@ -265,20 +1421,22 @@
    "tone": 0.0
   },
   {
-   "ts": "2026-12-16T16:54:50Z",
-   "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-   "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-   "source": "bbc-world",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
    "ts": "2026-12-16T16:54:35Z",
    "title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
    "link": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
    "source": "nyt-business",
    "tags": [],
    "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T16:54:32Z",
+   "title": "Hyperliquid’s HYPE Sets Record Against Bitcoin - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY1FpYnJDNHdNRzA2T1NFeWhqa1NGNGVxeHM3LWkySzBfemMtWmlnM3IwZWE5N3ZWa3BsYWhNNGZJd2M2M3ltaU5kYi1jWWJtLWpXNHpWNU5RMDRNNGI4ZEtLYU5nOTZQOGhhTE9TMjJ2b0xJZWZqaFRsU18yWU9OTlFHakFRXzZX?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 1.0
   },
   {
    "ts": "2026-12-16T16:53:55Z",
@@ -321,20 +1479,12 @@
    "tone": -1.0
   },
   {
-   "ts": "2026-12-16T16:52:34Z",
-   "title": "New Legislation Would Prohibit Betting on Drug Trials and Approvals",
-   "link": "https://www.nytimes.com/2026/12/16/business/kalshi-drug-trials-aoc.html",
-   "source": "nyt-business",
+   "ts": "2026-12-16T16:53:13Z",
+   "title": "Two arrested in fraud investigation at Evri",
+   "link": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo?at_medium=RSS&at_campaign=rss",
+   "source": "bbc-business",
    "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T16:46:13Z",
-   "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
-   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-   "source": "bbc-world",
-   "tags": [],
-   "tone": 0.0
+   "tone": -1.0
   },
   {
    "ts": "2026-12-16T16:45:52Z",
@@ -367,16 +1517,6 @@
    "tone": 0.0
   },
   {
-   "ts": "2026-12-16T16:42:26Z",
-   "title": "Apple announces $8.5 billion deal with Micron for memory",
-   "link": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
-   "source": "cnbc",
-   "tags": [
-    "AAPL"
-   ],
-   "tone": 1.0
-  },
-  {
    "ts": "2026-12-16T16:40:13Z",
    "title": "New CEO Ryan Cohen Sold GameStop's Bitcoin, What Now? - Business Chief",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNEM2a0J3SER6Q0xhMHA2M1IwZG9nZUdwVWRRb0loOW5KMFh0N0hPRHJYY3Nud2dLRFdkVlJxTmFFVHQzSlk0YUstSWNCaHBfNmF0V0J3RmJWZUlMTEsyOWhGNTBabVFTUWx3TXNuVVpMYlUycVpZN1NBNXB5Y2g4eTh4OG9YcjRpRURmbHlR?oc=5",
@@ -406,12 +1546,24 @@
    "tone": 0.0
   },
   {
-   "ts": "2026-12-16T16:36:39Z",
-   "title": "$2.1B in Bitcoin Leaves Exchanges in Biggest Weekly Exodus in a Year - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSklaUXVrakFUMkQ4MnRodVBTbHlqajc1R3F3LXhJOFZxeXlHMGhkc2hKNy1fc2lPdUlzdF9iV1AyTU1OZlVBVks1a1dDMXNhQ2ZFRlhFWGs0aXFFLWpoMEtfd0trVDEyUmVrR3hmX2hMSnZCT1NWdDVyMWhTUmMzSnRCLUExQlRkeFNRcFh2VVJiNUk5U00zeVBRb21teVk3VnEtMEZTbVlQOWtP?oc=5",
+   "ts": "2026-12-16T16:38:40Z",
+   "title": "Bitcoin hovers above $42,000 as Fed rate hikes and AI jitters hit crypto - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVDZnZ3k0OWk2T29XN1RGRExKWExpZGVhUGY3TlhCbDVkalZyZ3FnWkNGM1QybWwyUWxoaUQ0SURJVmQyQ2FXN0UtM3ZzS2RSVGpaZjY3UC10RmozRWVrMFR1ejFnSkpfXzQ5U1RnYkhqYk1mbGFFNWQwUnRUZ0JJZnhmSlJCLVJrN09iNy1YLV8?oc=5",
    "source": "gnews-bitcoin",
    "tags": [
-    "BTC-USD"
+    "BTC-USD",
+    "USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T16:38:40Z",
+   "title": "Bitcoin hovers above $42,000 as Fed rate hikes and AI jitters hit crypto - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOF9oNHU5VnZmTzJKcXpMT0lmb3RiVm9FOUVkMXlWdTFsTkhJLU80ZWVLRkJYOHkzX3lKdHRsZzZ4R3oxRVNEdjRBZkRLRXhrd1MyZUpPZ0d3NC1WaWpiX2FJcVIteWE2S2U1dW80ODRwRkc0ZmxiY3VMSXdQZXZFNks2SnVJdw?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD",
+    "USD"
    ],
    "tone": 0.0
   },
@@ -490,14 +1642,6 @@
    "tone": 0.0
   },
   {
-   "ts": "2026-12-16T16:20:01Z",
-   "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
-   "link": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
-   "source": "cnbc",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
    "ts": "2026-12-16T16:18:38Z",
    "title": "Cryptocurrencies: Bitcoin Remains Below $50K - ETF Database",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOFF3Y3puVGV2SFB6cWNTMzZBUTJKMFByd2k0Ul8xbDFfdTB2c0lFWm00bU9YRldBbnBUUVNpXzNSemZkS3NFNUdTdlRwcEpXZ1JNeEZtY1BMNExST1VfV0hMOG9UcHc5aVZPdnBKUlV4bzBzTVg5WnpmUDRRYm5UdjlsVGhwSlk?oc=5",
@@ -518,6 +1662,16 @@
    "tone": -1.0
   },
   {
+   "ts": "2026-12-16T16:18:09Z",
+   "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQalluOWNIUlkzam8yZmVoQU9tWGthNGJaWk1jY1hSRjY2VVI5akZiVjVvZXI2dHVQUkZxWWhSejZ1M2s3LUZWbFZoWERTSEwtOTNyNlpZSjh5VkN4X0Ywd1lNazI1RVl6STZKZTNGV3FDOGFLbGFVcnBLUVducVNWS3ZNaVR0b0dMdXpyd2h6d04zMVNhdEdNS0cxc0FEOVFN?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": -1.0
+  },
+  {
    "ts": "2026-12-16T16:11:48Z",
    "title": "New York Fed president signals more rate hikes needed to fight AI inflation - Baltimore Sun",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWWNOTGRZNmF4RlhBeFhBU2ZEZTdNTk1NYnpLTVZ3cmlZa2c1YlM4aVA0cDE2clVONUxMRC1YUVNkX05wTW5odm9XVGtOanFsWkJsV2djWnYtZVlNMnFwX3lLX2hYdXdQWENKZGpCZ29JbkFKXzY2c19XM2Raak9fNjhkRXpXaWF5NEwteTRjY2tZN09GRDRUVDNlbWMzZDFHZnpSTE5RVVZ0NTBneVNPNUh3dTVJNWM?oc=5",
@@ -529,7 +1683,7 @@
    "tone": 0.0
   },
   {
-   "ts": "2026-12-16T16:11:02Z",
+   "ts": "2026-12-16T16:11:03Z",
    "title": "How to Protect Your Private Information From Hackers",
    "link": "https://www.nytimes.com/2026/12/16/technology/personaltech/passwords-digital-security-tips.html",
    "source": "nyt-business",
@@ -562,26 +1716,6 @@
    "link": "https://www.nytimes.com/2026/12/14/us/montessori-toys-playroom.html",
    "source": "nyt-business",
    "tags": [],
-   "tone": 1.0
-  },
-  {
-   "ts": "2026-12-16T16:07:13Z",
-   "title": "Bitcoin ETFs Lose $782M in 4 Days as Bitcoin Price Slips Below $44K - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWjZkLU9LMDVadEozaWdCTXJfaDUwUlRKNmlmVmVfZ0V1X25lQmhnMUc4cFUxdHpQTUhRM1RYczQ1YnJ6LThaaVlQcXkySk5EbW1nYWFGTm0zbnNVb05hYzlQQXR3WDd0M2NhTU5TN0VQMzdpNWlmbUcyLWl3NnJXeFh4ZmhoZUhwSm5VSGU2QUVMR2RIQUo1TzF5QlJZVWNGS1FFaU12STVlZw?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T16:06:54Z",
-   "title": "Hyperliquid’s HYPE Sets Record Against Bitcoin - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY1FpYnJDNHdNRzA2T1NFeWhqa1NGNGVxeHM3LWkySzBfemMtWmlnM3IwZWE5N3ZWa3BsYWhNNGZJd2M2M3ltaU5kYi1jWWJtLWpXNHpWNU5RMDRNNGI4ZEtLYU5nOTZQOGhhTE9TMjJ2b0xJZWZqaFRsU18yWU9OTlFHakFRXzZX?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
    "tone": 1.0
   },
   {
@@ -694,16 +1828,6 @@
    "tone": 0.0
   },
   {
-   "ts": "2026-12-16T15:36:53Z",
-   "title": "Bitcoin’s 50% Rout in 2026 Deals Blow to Its Hedging Credentials - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS0VmY29YYUZmYWdRTHQ5UkZlcFEzRXktZUFlYnQzWTFGS2tsdkpENG80dGdVcUlNdUVnTGw1Nm5CcnBQZ0Fxck9hU2tJcXU1ZmRLOUw4anZjOGUtUVRMTUdvaWRPeWxtTXEzMTJoTkUyNHNYemQtSGtPU3U5bkpjaWFoSWVaM1FWaGxvNHFXNWJ4NE1PX3g2RUN4U3hCZGNlenZZdV9rM2paVS1VYWU2TGFDYTM?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
    "ts": "2026-12-16T15:36:33Z",
    "title": "Bitcoin Price Falls Near $43,000 as ETF Outflows Continue - CryptoRank",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS0ZjQVNjYV90YjNfb1Jabi12TDZRT09ZdjZydW1nRG1nRUNHMTg5LUFLcDdMd0dzaE04ZFFpVllZUUllbzBEXzJJTzQyS1g3T2xDRm40dkMxUDg5NjZSUHlQR21HNFVNOEMxZkYtME5ObjlUbk1FT05JX0htR3dlZTBpQ21EbU0?oc=5",
@@ -740,16 +1864,6 @@
    "source": "cnbc",
    "tags": [],
    "tone": -1.0
-  },
-  {
-   "ts": "2026-12-16T15:21:42Z",
-   "title": "Bitcoin Accounts Unaffected By Quantum Threat, Rhino Says - Quantum Zeitgeist",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTk5UZFlOaDgtU3RadU50RUpja3Jvd2dEQXpBajlZSGdTVWJROTJob1Bwa2cxTjg1VlhvSV9FWERKcDhoVld3NmpsaWFUbHQtMmRVWDV1UkRCeFFyWE9wVExTNm53X1ZHTllWMEQxdUdvQmM4bHZxT241ZGVnYWRrUEZKLTk?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
   },
   {
    "ts": "2026-12-16T15:16:24Z",
@@ -990,16 +2104,6 @@
    "tone": 0.0
   },
   {
-   "ts": "2026-12-16T14:38:03Z",
-   "title": "Current price of Bitcoin for December 16, 2026 - Fortune",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzLTFiMnBOY2VIRll2cnh4NHlTUVY2RXRRZDJsSWVYbEJ3emg0LXEyRWdPTzhnb21DVXRvSjlIclVLLXkwaTZmcHBnZGJQdFNlclVEZHhFYWF0NDRaZVJMUXc0RGVsT1U?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
    "ts": "2026-12-16T14:37:37Z",
    "title": "Bloomberg Says Some Longtime Bitcoin Believers Have Had Enough - BeInCrypto",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vUVJaZVBwUE9OOTFTbGh6UXg3aVh6dkJMbmVOWjlrVFdGdE83Zy16Q2JXeFNqZW53MjlGSUE0SFBpeGJYRkozcFNyM2ozN3E0V0ZsNTNhUl9xQ2M4a0NsSWpLOHh6N3RrNkNtbWVGWEJ0TFZp?oc=5",
@@ -1018,14 +2122,6 @@
     "BTC-USD"
    ],
    "tone": 1.0
-  },
-  {
-   "ts": "2026-12-16T14:37:13Z",
-   "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-   "link": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-   "source": "cnbc",
-   "tags": [],
-   "tone": 0.0
   },
   {
    "ts": "2026-12-16T14:36:06Z",
@@ -1096,7 +2192,7 @@
   },
   {
    "ts": "2026-12-16T14:21:56Z",
-   "title": "France's National Rally rejects call not to attend Auschwitz survivor tribute",
+   "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
    "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
    "source": "bbc-world",
    "tags": [],
@@ -1166,14 +2262,6 @@
    "tags": [
     "BTC-USD"
    ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T14:08:06Z",
-   "title": "Florida couple charged after pet raccoon kills baby at nursery",
-   "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-   "source": "bbc-world",
-   "tags": [],
    "tone": 0.0
   },
   {
@@ -1327,14 +2415,6 @@
     "BTC-USD",
     "rates"
    ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T13:44:09Z",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph",
-   "tags": [],
    "tone": 0.0
   },
   {
@@ -1500,6 +2580,16 @@
    "tone": 0.0
   },
   {
+   "ts": "2026-12-16T13:00:00Z",
+   "title": "Securing Bitcoin Holdings: A Guide Before the Quantum-Resistant Upgrade - CertiK",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbjU5cUdlYVRiZkp5ZHBOX1J1c0FsOF9GSmdDYnFzM0NnTkNNcHhaWno1VmM4TFdiTEVsZXBsWFBpNm1TYVM2V3J2WDAxTDFVMWhndWRlQWFGOWlkaGVNZ2Y1ZVl2bElHakFEZlFWaTNKR3VrSEozZkZOREZ0RzAzSndPWURNOUVPRzFVQ1BXN1F0LVRlQmZfS0N2b1NtZGc?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 1.0
+  },
+  {
    "ts": "2026-12-16T12:59:23Z",
    "title": "'It's the year of the squishy' – the traders hoping for a boost before Christmas",
    "link": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o?at_medium=RSS&at_campaign=rss",
@@ -1536,11 +2626,13 @@
    "tone": 0.0
   },
   {
-   "ts": "2026-12-16T12:44:33Z",
-   "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
-   "link": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
+   "ts": "2026-12-16T12:50:01Z",
+   "title": "AI oversight bill proposes an FDA-like regulatory agency for industry",
+   "link": "https://www.cnbc.com/2026/12/16/ai-commission-greg-landsman.html",
    "source": "cnbc",
-   "tags": [],
+   "tags": [
+    "regulation"
+   ],
    "tone": 0.0
   },
   {
@@ -1632,6 +2724,16 @@
   },
   {
    "ts": "2026-12-16T12:00:00Z",
+   "title": "Current price of Bitcoin for December 16, 2026 - Fortune",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzLTFiMnBOY2VIRll2cnh4NHlTUVY2RXRRZDJsSWVYbEJ3emg0LXEyRWdPTzhnb21DVXRvSjlIclVLLXkwaTZmcHBnZGJQdFNlclVEZHhFYWF0NDRaZVJMUXc0RGVsT1U?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T12:00:00Z",
    "title": "Key facts: Bitcoin Ledger flaw may expose keys; ETFs shed $1.1B; Strategy bought 500 BTC - TradingView",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUU0xZlV6bFRNYWtPalA5cGhIRGxtX2plLU5fclJpWF9BSG1VTjQwTGVXcmZGQ1pFVkVLb1YxTXhfSDVGSDF2SGtEQklxR05LelZOemVUeU9Ua1YwWWIzNDRQazZwZnd4T2hjUWg4Mi1uRk5xYnJtQ0tVbWZCWjBWVWE4aC1XcWkxdDNRNThzVTIxOG43c2NfZ3hkMS15dXZMWER3ZTBxdGowRTYyNlJtUFVLUnVEZUZpc1Ria1dfYUNhOWZjU1BMOHFzbU5DVV9LQUd0cDloQU1RYXV0S19r?oc=5",
    "source": "gnews-bitcoin",
@@ -1685,16 +2787,6 @@
    "source": "bbc-world",
    "tags": [],
    "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T11:44:28Z",
-   "title": "Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbXlYanY3NkJRelRILWp1cnpNZXB0OTV3Nm1oSkVZOWtVNTZ0T0x2Ynd0M2dWaW41TU9IUk5sTmRfV2IwWmd6VGVGbllCbVBKTlNUVm12OWp4ZE82dG1weTZLdmV1YlBhZXZ4ajc1a3pubWpHTlJVWHdobldYdzQ4VEIySlBfOC1TaE80YmUzSHJRRFdLSmdXYmZkamlwUkduMGMwcndEZXduUURjeE9RT0Z6UWVwZw?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": -1.0
   },
   {
    "ts": "2026-12-16T11:44:17Z",
@@ -1907,6 +2999,26 @@
    "tone": 0.0
   },
   {
+   "ts": "2026-12-16T10:13:37Z",
+   "title": "Tom Lee Says It’s ‘Very Reckless’ To Claim Bitcoin Can Be Hacked After Bill Gates’ AI Warning — Calls October Sell-Off ‘Engineered’ - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVy1tTU83S2d5M3dReGZsNjBqdVBXc05tRVVoU3pjUUR2YTZoNzg3UnZNaXRrMlZnbHU4ZFhwcVZiTDd6ejl0UUVEQVVXX3NiZmpKMkNYQjZKSnpYZHpiTG4yc1ZIRmJxODZkaS1fdkpHUGNzNnZPY2tEM1Zfc0JxWmI1QlptQXRXMjdYNE45V0ppbTN3dGc?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
+   "ts": "2026-12-16T10:13:14Z",
+   "title": "Bitcoin's 50% Rout in 2026 Deals Blow to Its Hedging Credentials - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVUMzSVVKcTVJbUd5REdOaFNHQXByY3JWLWlPTnZhNlMyRm9hVm9xbFpFRTZaT0ZDZXNCZjFYdjFfQjM1eUJrZTdXQTdIWWdndTV0MjNDV0Z3VGhMa0dWZUZWRGRVVHVaRkNDMHp4UzIyUGZLczhKcF9Wel9KbGdYVU5XeS1fLUE1Wm9BTHlHMDkwcHR2NXc?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
+  },
+  {
    "ts": "2026-12-16T10:12:03Z",
    "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
    "link": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
@@ -1994,16 +3106,6 @@
    "ts": "2026-12-16T09:38:29Z",
    "title": "Futures climb amid AI stock bounce; Bitcoin drops - what’s moving markets - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN3hPa3Q1dDB6VDRrYlRPQW55M01iNU96STV1Yk4wZl9zV0VEd0ZmNVc5T3JseER2RnZBZXhMc1IzdzhSYm9wcEJPaW9VbFJfeDdwc3hIRVVWT2VDdGxETTRPNUpRR2lqY2t0NmMzM25ESG0wbTRSZHJCc2V2VC01VEprbHZxOXcybVA5bFBn?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": -1.0
-  },
-  {
-   "ts": "2026-12-16T09:31:27Z",
-   "title": "MicroStrategy Moves $1.18B in Bitcoin as Its Loss Grows Bigger Than the Company. Is It Selling? - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfSlZobHhXREdUTzczNHVtczQxZkp6b3BVa180UGZRcG51MmZUeXhEYXVsWGxvZlZuSUIxQTgtYTJMMHNWUVRBeFo5UFRHV2gwVXlLekZhZUJiUGlLMXZqajRVNmhaOW5lZ2pBaktiYw?oc=5",
    "source": "gnews-bitcoin",
    "tags": [
     "BTC-USD"
@@ -2258,6 +3360,16 @@
     "USD"
    ],
    "tone": 1.0
+  },
+  {
+   "ts": "2026-12-16T08:00:09Z",
+   "title": "Bill Gates Just Made A Bold Prediction About Bitcoin - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ralRzZ09zdFBncTNhUlBfUk55MVlyRVFBTnZaTnltUlpGdUVWdnJubTJCdFM3TzY4N0hRQTdTcXp5ZXhJZG80c0lQMU1jUDMxNk9KM3FaekFyWl9PYVp1Tk5BMTdLWWxUeGgyRXg3bHp2R2dIY0tfbmRKOWw?oc=5",
+   "source": "gnews-bitcoin",
+   "tags": [
+    "BTC-USD"
+   ],
+   "tone": 0.0
   },
   {
    "ts": "2026-12-16T07:58:06Z",
@@ -2685,1179 +3797,6 @@
    "tags": [
     "BTC-USD"
    ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T04:22:25Z",
-   "title": "Anthony Scaramucci to Bitcoin Dip Opportunists: ‘Most People Sell the Fear and Buy Back the Relief’ - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNG1hYXd0UHh1d0t0ME1URHVORDBYQTc3dzVHX3FhVE5XeGZNYnY1WjFNZURkMjZUTS1aS19jbGNpRlYxYmJ2dWllWDQyRkR6b2ViOGRCR1VwVDFHazQtQXlOVWMybjdiSXgwWlZDSlRjVm1DWGxXb2lJUHBFeWZUT2pNdm5kejFXNE4xSm5tcDg5NUtPQjJId1g2aloxbXBRWjlyNndoZmF0QlZCOGV1LXVXQmRDYkk1d1lIWjJNNHZ0ek12bWVGOWw3MmpJanlDY2FyczRNaHo4UjJ5VUZhNVY4eW1MVGhXd3loa28wcw?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": -1.0
-  },
-  {
-   "ts": "2026-12-16T04:22:00Z",
-   "title": "Anthony Scaramucci to Bitcoin Dip Opportunists: ‘Most People Sell the Fear and Buy Back the Relief’ - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQnV6enFvM1daT3czNk9IRnlvRVdwYkx5bDh5V3gxTTYtZDdTOWMzSDZZWUZ6Q1k1dW5GeFZxZUZzLTBXbnNzTGM0WjF4dHlUQ1p3NjR1MDBDeXZlR2p0TmhlNklnTzByemVZalUtWEdTUVBJX1l5bG8tX0hsaTR2S3VHLUVXMmRGcC02U051clhtbVhQekstMzMyaXBMRWRGYTQwckZBeExlY01iTHFpTGRic0xQSDF2YkRzMTYyWDN1LUVEOE9GdDNtRXotYk1OMzNxc3JFU29rUWNVYU54OG00bXV1YUxLS3A4?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": -1.0
-  },
-  {
-   "ts": "2026-12-16T04:18:31Z",
-   "title": "USD/JPY 2027 Outlook: All Roads Lead to the Fed - FOREX.com",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVERKVW1LMUc4cTFpMnQtV2ZQYXVsZjRReXpWcGU0TEpBYUd1TXpqajh1Wk1qbWkxTWswVmhiamlHOHh1VG5aYldlTVRCeHBSNmZZMWpmVTMxcURKT0VHZF8zWDVySlR0UGdfVmlYVzNJMDRSaG1YMWpfeHF6SnZkRkhrX2ZiczVPSVhvQ1NiYW5XY21pOHFFNg?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T04:18:10Z",
-   "title": "USD/JPY 2027 Outlook: All Roads Lead to the Fed - FOREX.com",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQXA3LThDMWszR3A3ZEVxTXRMbVFXeUZRTnl4V2tSTlZDUjVUcFcxNlJjZGpYSTdQQUU1SW5qd0E3T2ZmTEgtTDBkWk9FN2RjNzNURWdTMUhCUVBPYXNzRnN1cU9KZ1RBSm5CWmdvSWhzQnZ1emxURFZ5ZXZHVlFCSTRtUmhhaXdsSHE4cEI1NDNjRnNPanlQcg?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T04:04:00Z",
-   "title": "Bitcoin pinned below $45k amid little relief from rate hike jitters - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaHVIckNaX2Z5UW1ZTjRVU1pYeUtCUzBqVTRyNHdvand6U1QzaUF4b0JiS0I5ZnQ3QjQ3ZWVwZHA4MUxCYjhTZnA0YXcyMFBlSXE1NTIxVHctekJkTDVxTVJ0WlNTT1M1eHBNaVZldnVQUDdNMnpWV0RPSlN1T1dKWjdrNUhzVWJYeVM2Y05QMlV4MlhYTC1NTGpR?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD",
-    "rates"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T03:59:54Z",
-   "title": "Gold Analysis: Is XAU/USD Losing Momentum? - FOREX.com",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOENKdC1zY05JSklJeUNpSzZzYjQ0SmU4eG9hUXdHNUJwU0VvWm4tR3ExWTZQOTJYbG1tN2hUZ3lTSndkRko2bW1lTFRlclZCOGNCS2NMQ1JNSDI1S0JLRE5tWjZuRXlMRGUtTTFnaGV1cl9YQ0gtajZZV3VrMzFUbWo4aklXTEdfM2JlMHI5Z2c?oc=5",
-   "source": "gnews-fx",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T03:48:00Z",
-   "title": "Gold falls on firm dollar as sticky inflation keeps interest rates in focus - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS2JRZ01NNWFxRXBwSEI2TU5Pc3E1UTJMQk9aSWs5UmJzOHp1U1lqMlN3Uk9walVBeHgybFg1MGdxYl9VczhxUWtaOFVqckc0YnpWbDhlZnZ6dUZTUzktZWNpMXZZRURFT0Y5Q0loMENRM1RMbnE1QkRmRjQ0U2d6SU9B0gGHAUFVX3lxTE9TTmt5dFFxaDd2SS0zWXBfVTJrRi1iMFU5azVkM1pRbnEwcjFuVzdwYVdOYmFVTjVtZmZoeXU5WThjNEJFb3VxY29WSHJsU25Kam1yRVB1YWo1WTlMZS13VFQ0N2hzNUdJNWVMWE1JaGZnMUJJcVBpWlJPQW9mcVpIT0RldGs4OA?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "USD",
-    "rates"
-   ],
-   "tone": -1.0
-  },
-  {
-   "ts": "2026-12-16T03:42:29Z",
-   "title": "Opinion | Bitcoin’s plunge shows why the ‘digital Fort Knox’ was always absurd - The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRlB6Vy02VzFrcmUzcHpTcFhaU2l3MVFCSENCUkVRblZCX0RGeURMOFZZcDFBeHh1T042bEluYXFhV0VDSlQxdjV3TjR5S25XVjFPU3lKMG9nXzdDWGVWYXZzVTktQkJ1al9Xb1hERGJJSTVSX0lDMUY2Wkk2cGlHbzZPQ1hyX1NPcHFMQlNkTTJhZGVXZUN5ZFNTZjFCMG1qdUlhcU9QWU56Z25CRmFOQ0RESlR2TmM5V2c?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": -1.0
-  },
-  {
-   "ts": "2026-12-16T03:40:24Z",
-   "title": "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 16, 2026 - Mitrade",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWFpuTWRNV3VneThfTnAwWmphX1I1WWktNlhEa0ttU1pNMDY2Q1hrcC1wVlczcTl0XzJwbUhlWklEQVV3ZE5oTnQ5bURVY3BERVRZWGM4TFZYVThvQXpERDlZNkE4OXNyS1lhT0J0UTRfcTJmQm43QS1RWWJoeTJ3dXlUZ3pCZkxUZTVMVXlB?oc=5",
-   "source": "gnews-fx",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T03:40:23Z",
-   "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
-   "link": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
-   "source": "cnbc",
-   "tags": [
-    "regulation"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T03:38:38Z",
-   "title": "Cryptocurrencies Subdued as Bitcoin Stays Under $45,000 -- Market Talk - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQXpoN1c2eEY3Y3pVeG1YNWwweDMwMjFxMWF0cWhSWmw1b3AwVHVTRnV6Y0NWZFJOMllhRXlQbDR4LUhJcjZkSFByUXRjVTQ0TElZNlRyYlhVNVRlc3hXSXFMcWd5cnFUd1BaaFN3bm5FclZUVzl6dzVPQ0JEd3Z1ZnhzMk9ZajBMejZhVUV4dUlYd01rMWRQTEgxZDVHek1JVC1waFdFSlBDWEF4QXc?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T03:35:53Z",
-   "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP steady but remain vulnerable after recent crypto downturn - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNM2JKcloxZnRwTVRzcTUyZGhpaWFGeEs1ZDFrQW5QUDZUUFNKdzZlMHBKS3lLdmhTcVpqSDZLdVhrZlBzVlJzRklob0VfUW9KQXFudGh4Z1M3X085VEtXRzBnalNmV0VzM3FDOHF0aXJxSHVaNk9JNkJ1Y2RiajFWZC1NY2ZHc3phVzd2cTgzMnRuU1RKanlCOVI1Y2VJUDlkQUR1R1ctTnVlX1JFTDAxQWozNnEyV2x2RGhPUEhHVDRZNDBBVkJnSUpOVFdNZE5MN2F6cjJYSmhiTEM4RnJSSzZodzVUTklobUgzMV9wUmVLTkhJWlpmNHNVbEZlN3BYWC1IWWgwajlWZkRR?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD",
-    "ETH-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T03:34:11Z",
-   "title": "Euro - Bitcoin (EUR - BTC) price chart - Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92SlkyVDhrMHZXZ2tIVTJudE5kWEF6cmVrdkw2S3FFalBPSTJoak5xWUZ4SU9tWUhqcS1wemNQZzN0MHQ2N2VkVVcyQkhfaURiWXpaTFotbFpNakg2ZlhvazFZOTg?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD",
-    "EURUSD=X"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T03:30:00Z",
-   "title": "SEC Staff Opens Door to $16T ETF Market Moving Onchain With WisdomTree Letter - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdkNrdEFfUmJJd1RfWkE3MThMMzNFVnpzeDNzVlBodll0OHBYRzhzX24tc2Nickp2Y041LTMxeENhb2lvS0g4WHZvV2VWUFJKZldJN0xfNmthdkhRR1hSSF9iMTZxZkhkTTVGT0U4UzlIV1FYbEVRekJVUVgycGlZRThLdkEzY1EtU05yZ3JIOFFKb0NqTVVqSVl2MlVFV09hZUc4VE9SNm81eUxZVG9yeEZTUTZrZw?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD",
-    "regulation"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T03:29:45Z",
-   "title": "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
-   "link": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T03:26:36Z",
-   "title": "Bitcoin supply exposed to AI and quantum threats falls by 880,000 BTC — CryptoQuant - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZHZ0STJ1Z0FVZFBwQjZnZlhkbTY1bEU0dm5nRGZmaThUMjNYSkxQRFhwOWM0My1FdkhmWUdoRXF5TjZFZkNxQzRWUUl4cm54SmM2X01FbkgzZm91dGxvMUloV2wxQ2pNY0FyTWVKaDFwZXNZRXo5Y3VPRy1yak9mT1MzaTZXLUNDS3VSUDhfT3pwclR6NXlqQXdleEZYUzR4OFlaNHU5VDRXSmoyVVdvZkRWNDd4VG1janc5WGZUbVVSbkdOWkRKcG5RR2djYXhac1NNR2h2NDQ?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": -1.0
-  },
-  {
-   "ts": "2026-12-16T03:25:00Z",
-   "title": "Schiff Sees Bitcoin Sliding to $30,000, a 76% Drop From 2025 Peak - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PVFo3dFF4TlBvLU5oQTJqc0hxcUNZejlTVGRhOEQ5MDNKTGFCWUwxQ09xT0ZPaHFVUUFkS25hMUNzYW5mc29hUVRUSV9jbmJadWE2M1FmU1JsRnVhN3Y4UWJ2djVGME9nbnJaRDY2UmhUd292ZGc?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": -1.0
-  },
-  {
-   "ts": "2026-12-16T03:21:12Z",
-   "title": "Play It Again? Three Unlikely Heirs Have New Ideas for ‘Casablanca.’",
-   "link": "https://www.nytimes.com/2026/12/14/business/media/casablanca-warner-bros-copyright.html",
-   "source": "nyt-business",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T03:00:46Z",
-   "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-   "link": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
-   "source": "bbc-business",
-   "tags": [],
-   "tone": 1.0
-  },
-  {
-   "ts": "2026-12-16T03:00:36Z",
-   "title": "REALITY CHECK | Record Bitcoin Dormant for 15 Years Moves in 30 Days, Says Report - BitKE",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNemFwcFVlRjF2bnRNSzU3a1hEa3Fyck42LTk1a0ltVk0tWnBhSjMyR1IyRFlUZ3RHN0FEUnFuaENEaU15QXpST2Q0ZUNzQnhSNGU3SXdmTWhTZUlzVmVzbmlGbndwTEpVclp5SHBtUVRWd0hsVEFDU3J2OFBDT05kdVNOM0dIeXNY?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 1.0
-  },
-  {
-   "ts": "2026-12-16T02:54:51Z",
-   "title": "A Whale's $68 Million Bitcoin Long Is Back, Despite $34 Million in Losses - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNndRdFFpemx5ZERhZlQ0U1ZJVi0wanFlV0JGeWVRblF4MTFZSjVIdlNFVmFvMGpTQ0swWE1ETkQzamdaOWhGaXMyUXBybFlEMVp6eDVkbTctOTNKYjZERVIwSS1hRnpBRHh4WFQzdTJRVlozWDF1cUdkSTRISWxseW1UMmhNRGF0RVRPd2VFLUtUZ2h5RXVkSUlHUQ?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": -1.0
-  },
-  {
-   "ts": "2026-12-16T02:54:29Z",
-   "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-   "link": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
-   "source": "cnbc",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T02:42:29Z",
-   "title": "Why Trump's G20 press conference remarks matter for Ukraine",
-   "link": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
-   "source": "bbc-world",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T02:31:00Z",
-   "title": "Asian Stocks Fall on AI Jitters, Inflation Worries - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcUExT3lRZ3hqRHZhbVZMeFVVN3BqdHdFMlhueDFjbFBGLWFXbGlPbWdmQjQ3clozS0NhS3BFTmRZYTd6NDRLcFBTU2k0SnJaOGNsRERfTHlBS054cWhadVBRbksyeDJSTVFqVTFERDVyTEpRX3g1bGpPS2JfSzBqRXBRUkJKSDlyenJzYUxuZVhNdENmTDhoSw?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "rates"
-   ],
-   "tone": -1.0
-  },
-  {
-   "ts": "2026-12-16T02:31:00Z",
-   "title": "USD/JPY 2027 Outlook: All Roads Lead to the Fed - Forex Factory",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORXd0QWxISDJpUmNCSk5NR2c3TWsyc3FaZXRzbTV0Rl9iTzNkbFhvSGFKc0lMb05IV05faEFxUndaVVNUVnk4dlBXalFTV0tjSVF3OXQtckhzQXBiUXhwWnRTaFZCUkFkRUpNSGdaUlVsU01aRTFZT09wcU0wT1N2R3JoRURfTGpjd2N30gGQAUFVX3lxTE9MQlRleTh3dEpGY29MNi1QVmZHaFRzeEpiREt5M1BqeHZPWXQybUY1VnFiX3NoS2NEMlJPNnE5bjJzRGNfd3FUbDMyZUtIUms4aTlDdVV4UEJHWDFna3pqaEdieHotX2oyTmsxTTdkZDFRMWxvYjBjSlVlOWdEYXRZSU9YVnFnT1FkM0FuQ2ZGQQ?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T02:31:00Z",
-   "title": "Fed Is Regaining Credibility As An ‘Inflation Fighter,’ Says Charlie Bilello – But Critics Flag Overcorrection Concerns - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPejJTY0NBTXpVam8yXzQydHV3VnZDZVZtRnhQd000OEhXTDVzb085SEhVU0xrQVRNalYzWTNQcmRFT1hjV0x4cEs2R2NhamM4ZnRVY0NvSXlnVGRYY2hhOVpRdUZQMzN5M2dtZVRJbWVvMWNOQmNfZm14OVFWRHl4NE0wWlNIa1VWNlBsaHo2ZXFDOFVRVVNIbVlxQk9RblY0eDZyNnZfc1JZeFc0aW83bGl1WktpcDBpZkR5RkRyLU11ZlZFUzJxTkpsYk0wdFNTdjd5blpkaE9FSGh0Z3RWS2dJTmxxOGZoaTlFUzBwUGc4cjI5VWVmbXhsYjZnQ2FHOC1jNW1B?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "USD",
-    "rates"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T02:30:00Z",
-   "title": "Bitcoin Lows From $170 to $15,500 Back Scaramucci's Case for Holding - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTVhHc3Z6YXpPZ2FhaC1kRHlRUnNmOXNWZUpnOVZTbWRhOXRSMzZnR29rX0Q1U3lHSGVRR1ZLdHRXRjgxYllpZnk4VUk5MVhncFJXeTlqb1Z3WTVnMmNYV1AwU1hFcHQ1dFhfR3V2eHd5WG5PLVhyNnRkdDk1aElBa2RwMTJkTXl2Qk43UDZicXRUZDJHOUJVbzRTWFlKZlUydHc?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T02:27:20Z",
-   "title": "Dayton feature to Bitcoin King - U.S. Trotting News",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rU2xpMzNsZWJmN2ExRU5RazRxV0xiQWdpTzlXdXFUN3lQemIzUzBRd2I0Ml9PV0VsN2doVGc5aFFER0V4Nm5iX0N3THkwbVYzRGd0X1FrTVNlWXh3OUl6d0Izd0R3QjZ2U3c?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T02:23:07Z",
-   "title": "Williams: Federal Reserve May Still Need Further Rate Hikes Next Year as AI Boom Continues to Drive Up Prices - 深潮TechFlow",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNclZPT0xPRDF2cWx2LWViMDgtQTJiV0VjdktHMEhuaWUtb3VHand3TjZ4cmMwOW1ybS1wUjVjek14RE80WmwtdkFJN2pzWmdmcDh3SEprWGM4N0I4MGQxNlFyYVQ2ZW0zYXNraVd2SlpSYkx1YkFoLU82dDBiZ0hqdEhaenVoaUlJYWMxQS14YlNBTjQ?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T02:10:57Z",
-   "title": "Metaplanet’s Bitcoin transfer volume exceeds three times the reported sales volume, with more than half of its BTC holdings moved to Coinbase (COIN.US). - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU3N3OG44cXFHbENlaUNJdGJiVXYyREEtV3l5UjFaZGhsUHZLZGlvdkJhN1FDV05qT0NNcGkxMDlZcldnalpwNkh0TkI5VEZYMTRLRy1ubG94RVF3QzhBOUhMYkN0SGs0MHhCYlFJZWR0Mk4xQ2RLeWpKTzlHZzZuNk9xWDJTcDlQY3RYaUlTODNKRU0yemZpMUQwSmVKQjQ1VXZXN19ITndXUk5zVDV2RThWMA?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T02:08:47Z",
-   "title": "Bitcoin, Ethereum, XRP, Dogecoin Slip as Wholesale Inflation Runs Hot: Analyst Says BTC Correction 'Could - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV0U5Qzh2ZUM5LVNYcXAwZXZDMXdLbVpVSUVwQk1BQVFjcTNnckJDYTFNRGpIbGVXRWxJX1hoZHNid3NDdmVzbEJ3OTM4T3B4UUtBTzlHV0hBNDc4Z3Qwb0RzSTJJLVZmZ3c2S19BazAweVNTWU9QeENkT1dzelF3cHJBTE85ZHVDSE1CY1R2a1EtYzNieDc0RVp5Q0tHd1dlRTk4eUNaUlB1VTg?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD",
-    "ETH-USD",
-    "rates"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T02:08:00Z",
-   "title": "Bitcoin, Ethereum, XRP, Dogecoin Slip as Wholesale Inflation Runs Hot: Analyst Says BTC Correction 'Could Be Nearing Its End' - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNZlFDQkRtXzV5V1pwbXMtTWNSOVdtek5pT2MwcENvUXVxeUVrbzI4d1V0ZkZWZWZxNVFqeUQ5cEZ1RmkzODJsb0xHb0lCdVA4bWk1RE85Wm9wQllSd0NSV21WZGNpc1B6cjNzYkRPbVFaaUJib0hZdjBOYmlPSm5zU19naXY5ZUt1X0duU3JfSnhDOUFDMlFaUzJiWXcwblZxX3oxZ2wwNFY0V3JYVnF2dVdNazdjclp1NGcxVG9XR3l5RnZPTWxCeTEtclJ1Z3V1QTNjaUwtcGJ1YUpyLXNnX3Q2RlA2Qll6dFZJbXg2U2dHdnBkVlgtZjlrUGxTRTBWaVprUG94SjRwdw?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD",
-    "ETH-USD",
-    "rates"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T02:06:00Z",
-   "title": "Bitcoin's Quantum-Resistant SHRINCS Framework Receives BIP-363 Number - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcGpKU1NmcDdnYW1zTERxRjRTNm1DSkFtWlBCWVBnTnVCbThBZnJlX0RDVFdDWGRWeU9ySXFuOEJDR1Z4RXl6YzRCOUJSazNOODRkdTUtUEJUdnhpdVhkNUF3all4OVZWLWZOLWJhV0JKNGJiQWdtOWUyV0dzWGRCZFVwRkdzUWtwb25weEUwVmQyaFFkT2FScXdoMnNsVXNQSTgzd1g0WlRqdGp4YmdGcVBmYkZzOVlEMTBvZkF4WmVrRTBZeHRKb182ZVo?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T01:55:33Z",
-   "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
-   "link": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph",
-   "tags": [
-    "ETH-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T01:50:37Z",
-   "title": "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSVg4RU5rOExMcHpseUhUZ1FPajREcUpraDQ3ZXV0NFdWQ0xqSG5yTThwVkJUR3dJOUJleDF6SVNKc3QzSzgtaW5OWFdYbEdGUnl4YzRyaFVWQnhkUHFQQS1ZcE1QcWdlLUtYV3NDcXdBYlFzMzVUV3NIRkRtcEFyVVZmanJoTnVQakVRTHdMNGVhQ3cyZjNOQkpyS1pTZUJyZzBWNDAyQWFrZmVubW02VHdNa1ZSOTZZOEwtckU1UXNqcV9QWjR6dzYyTW1Eb0dXMVY4cnB5eC1OVFFlOEE5U1A1V2hiVDR3WTh4WURJY3EyZ0FZX2c?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "USD"
-   ],
-   "tone": -1.0
-  },
-  {
-   "ts": "2026-12-16T01:44:27Z",
-   "title": "G20 exposes rifts between Trump and allies on Russia",
-   "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-   "source": "bbc-world",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T01:36:00Z",
-   "title": "Federal Reserve branch warns AI attacks could freeze economy - cbs8.com",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQaFh0NlRyN1F6UG9mTnNZVU5lVEFxZ1VHcG1ydG5sV2lhRlhoNDV3UEdFVE5qQ1pJUlZlUVJGbGhmTHZ0aUp1aUh6OVV4V1pEZ2ZCWk5iY29UUWI5cDdWelY4MFpLclNNZVo4ZUdSdFpjY2tSampOdzJnSEozY2dwSVlyOXJ1T3FkaGExZ2F0aVlSTDMyUGl1cDNUelR2M0V6ei1FdGlpT1dsZ2cwTWd6NUVURkxTbGJsY0cyNmVpLUdTNFkySWg0U3NlUUY0eWNGei1sQTBvT3BSVHRHSzlkeFVzWjFzX2hwdlo3TUZIc0ctUQ?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T01:30:39Z",
-   "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
-   "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
-   "source": "cnbc",
-   "tags": [],
-   "tone": 1.0
-  },
-  {
-   "ts": "2026-12-16T01:30:00Z",
-   "title": "Bitcoin Security Scare Calls for Two-Step Upgrade, Samson Mow Says - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVktlbGxCNkx1T3dmc0dlRF9vbmp5dWxTQzlDQ3g0cVp1U0w0eWpzWllCbzN2UktEWEpDLWM1TktadHF5UWg5N0hlOUo3SEtJc0tVSnpBaXV3cWRxVzE1TF9FS0JqeTdWRVczbFB4WHJETzUtNk9VemNRVXdaZmVkN3dVWE83UE52bnB2RGk5djFhcUZPc3otZVowRW52bkhPTWc?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 1.0
-  },
-  {
-   "ts": "2026-12-16T01:26:31Z",
-   "title": "METAPLANET MOVES ~$445.5M IN BITCOIN TO COINBASE PRIME AND FRESH WALLETS 🔴 Over the past 18 hours, Metaplanet has moved 9,875 $Bitcoin (BTC.CC)$: - 8,410 BTC (~$379M) to Coinbase Prime - 1,465 BTC ($66.49M) to fresh wallets, poten - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaUYwNC1kMzdnY1dWdjZlSGViUUJBVkw3RUVMRUY3N0Q5S014NmxPOVV2QWhka3pqODRnWlpwaGtsb29FUnc5cC1MTzU5cC1NV2pBYWJZeUc3T0tuZUprWVp6M0JoTE1NbGZ5dHdxVzBXOXVacXJISFZtYWxWQ2tpemVJV3NSUGpjUFU0TjdPbVpTNlFEdXozeDhOdl83M2ZPOUpiREk0YVNxLTlkLXl3?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T01:21:05Z",
-   "title": "Riemann Computing Launches Bitcoin Efficient, A Post-quantum Hard Fork - Quantum Zeitgeist",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMzlfU3o5SnZtNFVCQ050Tnc4TkQ4c2xqYW83bng0Y0Yxdy1NWDFvMEhIUlZiZFlTMDBOTVhROWt0anZRSEJfRkNRVlVfNDl1bmpkd3YwZEoxSE5tX0FfbDJZY1Zyam9JbkMzZnVVQVlnSGdTQWRlNVd6YnZLdjY4aw?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T01:20:21Z",
-   "title": "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOZDRhNi1mX1YzS3hETHNoRTY5TFh4UHVLd012RlNxSnVUQ0hGZnVjSllyX2x6cVZteU10cU1QUFRocEt3MHpCRk1nX0w4WjVZTGdaamFUUFZxZ2Z0Tnl4cUVWbnM3c0dNdjRMVzZHbXBXbUZ4TnJnaFkxaWZEZGZNUTc1NGdLRm1SNWxhMmYtZzZIOTh2bmRwUFFpWVQ2d3RKY0NjVVp0VEkxRTNpNFVjVks5NVgyd2lhcEV5Z3pXWFNpX2tMaDVwSm9YMmVyWDY0MTFzWS1xaWt4eVhRQ0ZLRnEtM2ZMQ1VrVVZqTDJfVWY3TExZOGZvSw?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "USD"
-   ],
-   "tone": -1.0
-  },
-  {
-   "ts": "2026-12-16T01:20:00Z",
-   "title": "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORE1VMzJneGt4dnhVVXdIbzVoZTJTU3hTNzVwLW5jRkFOWXJZRm9pTVJkekxOSVQzcTFvUkNWN0dhODduMmUzVENZRHdOODRtTDBwcVpzd1A3N0o0ZG1Zc2w0ZFNJbU1BeV94NnFuSGUxNHFyUlcycXZxM3oxVFRkT3pPRVUxaDNnNlBjS1E3ZXNnRmRmeGhRQzRHRkJUYS1hTE5qZw?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "USD"
-   ],
-   "tone": -1.0
-  },
-  {
-   "ts": "2026-12-16T01:20:00Z",
-   "title": "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPXzlLTGx1a0xjOERmV19DV1FfY1NyZnFVSlljX3dsNzhRNFQ3M0xBSndJMWVERkc5c25oM2pvQzdlUFZmdXV5aVN5cF8tX0xSbHFMTVlkZ3JBcUJtMUpaX3RUTjhkV2l0QmVjcjB4TDI3QTBQbkUxTnVma1hzV09oZlQ2Q0VhLXZHYTd4OFp1TktEblNTbTR0YmY2aXJvM2ZiOEE?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "USD"
-   ],
-   "tone": -1.0
-  },
-  {
-   "ts": "2026-12-16T01:16:48Z",
-   "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
-   "link": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
-   "source": "cnbc",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T01:13:19Z",
-   "title": "Is Bitcoin Mining Still Profitable? Miner Pay Just Hit an All-Time Low - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95YW9TZllJbWJVQnhWUkJVXzVZQkpTczVmbjhzSlNqY0FKMGxXaHYwd05seEV2Yy1aSmNqbmUwU3psQmJwNzRlZ2g5WHU4MHp6S0Vxc1dRM3FLalptNzVpdU1hcmpoVGxlRW53?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T01:13:19Z",
-   "title": "US PPI Cools to 5.7% on Biggest Goods Drop Since June, Bitcoin and Gold React First - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE51MWdsLVpodTc2ZENpNHR6NU5hZ2JFSTN0Z2RsTFNoaXl0NU83SUFHYkhEQlRId29DWjd2V1U0b2JhN3ZyT2FqQjNTSW9mZ3laaGVHeFdWcFhoVzRoaVZMaGFB?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": -1.0
-  },
-  {
-   "ts": "2026-12-16T01:13:00Z",
-   "title": "Bitcoin ETFs Keep $50 Billion in Net Inflows Despite 65% Crash - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSGoxdEtUODJydElSYTkwZjg2SEJtZm5XbEpnSXl2OG9xeDg1OHI3UWtIR185b1FwSU5mZUJqdjA5NXE2dmhaOU05OFBzMTBndDhOS2RhNm9DMkl1SkJoWlNBSERyN05vV0o3azhmU1I1d19Oc29aSXN6VEdHUVJQVkkyeEVCaVBvd2gxWnA1ZGlSUlR1MmxsVw?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": -1.0
-  },
-  {
-   "ts": "2026-12-16T01:11:00Z",
-   "title": "What $1,000 in Bitcoin, XRP or Ethereum 5 Years Ago Is Worth Today - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeEUwMXFmdVFMekROSGJNRGdwbTcweGozU3R2UV9Ddm9CRDdDZThTeVpsaVQzTmVLTEJYd1l1Ump3d3FxZkc4dnY4QVJiQVdIZ0dkelhLdTZ6VkRkam5VTnhJa1pHRE9pdUw5c2JtQ2hVSm5sUmlacGlvMnVHVU1BcDJSeWxHRUJ6RUdxX2ZJZ1VEVkxwUWJqLVg2aU9PWU5XUUxIcElKR0pvLXNSTm5MQWl6bDF2ZWRCZ2RDRW1Hcw?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD",
-    "ETH-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T01:06:26Z",
-   "title": "Peter Schiff's Bitcoin Price Prediction Points to a Crash Below $30,000 - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQmlZV1l0M19SQ19OaTBuY2d2V1FJalhmU0NoSXpDNjRZdnhyb0VyMUU3bktDcTR3YUIwaHloLTRZdGxNa290Y3NJeUwyTGoxNkNod3o5ZXNRNE9JTVVtcEZ2Y2dLbGpkNDVwME95Qzh0TnVqY29OUm9IM0dwdVpwUklUcklvdVZhR0Voamt3RlhmdWE0RTNTRDVEcmxBdDA?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": -1.0
-  },
-  {
-   "ts": "2026-12-16T01:04:02Z",
-   "title": "Media Is Tech and Tech Is Media. Whether That’s Good for You Is an Open Question.",
-   "link": "https://www.nytimes.com/2026/12/15/business/media/tech-media-consolidation.html",
-   "source": "nyt-business",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T01:00:00Z",
-   "title": "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNREljX28yQmFUMDB1Nm9ydzZ6QmF5enVTcExKeS1mWjM5ZTRETmlSX3RZUDNkRlBmSEFVN3ZxR2llbHZ1SkZnRExvX2lXQms4Wi1pSkFVSW5xWkpZVnZvV1BLQ29VUW1wUEl5MG1mX2xMcWNVUHctdS05eGxRWVE0R05RNXQ1TDl2LU9PZ3BqZmlWR3ZzVU5zTXBtcGRHZ3pucnl4Z3EwSXRjb3RHLXBrS2NfV0tvaG94ZW9ZWUpn?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "USD"
-   ],
-   "tone": -1.0
-  },
-  {
-   "ts": "2026-12-16T00:55:00Z",
-   "title": "Gemini May Sell Bitcoin as Shares Plunge Below $1 - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0ta3hSQXJuLWp1NGdSZHFYalJ4VW55THd3YmtraXNTeVdmQUQwUEhLNDJGNmRUVkU5dGlJZnNZSDliUlRiZ3lZM0JWM25na2xEeVp3S0VUS2NZY0RTdFYzcElzRUVrSU4zQjczUXBHS2ZxYldCdFJrRHNCWWZ6Zw?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": -1.0
-  },
-  {
-   "ts": "2026-12-16T00:40:16Z",
-   "title": "Bitcoin Falls Below $45,000 as Crypto Market Sentiment Hits Extreme Fear - Businesskorea",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5hRnlLSnViZWFyaWVzcmF0TWM3OWJqOHQ4NDdoNkR4YXprVU54MDJTVXFRWFdzUzRPYlRHUFN6UV9rSE9UbFhhblZ3SXNOb3ZHbWltOFoxLUY2eVlKallUdGQyTVhlWTh4T1lMQ0JvZWdlR2Yy?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": -1.0
-  },
-  {
-   "ts": "2026-12-16T00:30:00Z",
-   "title": "Bitcoin Retests Its Crash Low With $40K Key to a Double Bottom: Bitrue - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcUxJWmxMSk9FWjdVSHFqb1ByM0FsdHJ0NmU2T2kzTkNjOWhfOG9EbFR0WHJkT2w2SUhNWmdPMGE5SzFyYktJaTVTQ1ZwbllsRmx0SUYwQ1VMVkZjQk81akNLdjZXTG45dThDUExqWGR2QkJsc2ZRVEI3a2hUZkhUT1FTX0tpVXVhMEJ3QURPZmR3S01oWXoxb3VrdWp2S1VkVmowd3EyN091V2ZSYUE?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": -1.0
-  },
-  {
-   "ts": "2026-12-16T00:25:42Z",
-   "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
-   "link": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
-   "source": "bbc-world",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T00:23:55Z",
-   "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
-   "link": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
-   "source": "bbc-world",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T00:23:00Z",
-   "title": "Bitcoin Price Prediction: How High Can BTC Go in 2027? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdW5jWnhORXh0TVJfSEVCUzNmX20xR2tLdTFpRnhuR01oN2dEdnJtTng3aUhqUV9HT21SOFVOTURvblhoNGVDazJtbHZTMkt5MnVYNWV1WTVyZlBlUUNJLXFsZk5OWkVrZVRPdDB2UzhfM1NxU2VLTFU5TlBhOEhoR2w1VFhMVUt4Z2tJZFRiaE5yb3EwaW1lendJYkZ1TmlDY1dFT2FReFQza3ZmLUpTeg?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T00:23:00Z",
-   "title": "Bitcoin Price Prediction: How High Can BTC Go in 2027? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMHRXYWc0dm56XzdyR21WdFBYQ3NMY3lsM0ppNEEyZHducXNPbTRjd0xka3hNbHVheEZaLXZRY1JRX1VEUlVNR0F5SlBZMlJZc09jVFlCMmUwM196MTFwc3p5SXNJdkNwUnJ2bmlqUDA0ajZTOUZDeDZTaHhfVXJmSTdjUlVsUG9qVFM0cGxJbUxuVHQxQkNmU2Y3NnpUcEU?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T00:21:00Z",
-   "title": "AnchorWatch CEO's AI-assisted audit of Bitcoin's SHRINCS post-quantum signature draft draws 600+ contributors - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQZWVsajlpM21Qckx5Z2ljMDJha3Z3S0hlLWxoMFkwekwtd0U4RmtlQzJQd2dKbEVjdnhyY1VmRUZ6RjBKOFliZDRWOGhHdjRTMlBFUmxOc2ZScTZpVlZDUlh2Z1FscUdKSWxOdy10XzJLQXN0Tm5ZeEFzQkFmc2loUTRPQmc2Q3JGVHBNU1IwTDhLQ05KMWNRaVhpWFp2aHhnSlE4NEtGYklhUkU4TWtBeElHNTNVNmg3ekxXZ2cxMTNvaXBqNm1UOG5aeHRZaTNSZWZZRy00TXVEUzRWMUkzT240c3dsNnp6TEZYTVA2VkoxOE0takZudnEydGxfRGFNd0Rv?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T00:12:24Z",
-   "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
-   "link": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
-   "source": "nyt-business",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T00:11:15Z",
-   "title": "Michael Saylor’s Strategy Bought Just 500 Bitcoin Last Week. Yet, MSTR Stock Has Plunged 49% in a Month to a Multi-Year Low - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOWTR4d1psT3Q0OGdCRzRoaXBmTnFjZ2hucVZUNkJ4Wi1xcWFLYTk1N0xYekN3WG1ReS1HR19fZGUza2h2MF9ZZWhiLV9kUWo4aWE1VjJkeFJsT1hqXzFGaGJpUGxMWG45WFpIRUR2OHdfQk9Pc0FZZVQ2NnR1dS1VZUhRMnBMSS05dVZ1OWpNemoxd3FJbUxqd0ZQWUp0Ml8yWE5VRnJsOXk4SEl2SjBhSklXMFVCTWtTR2hFaXBaSDF2U2ZFOFJqRUNSUU1ZYnVaeU5jVEMxT0tNSk1GX0twUFFfcjM5cG84Q0w4TE5PbVFVc1VkdWNReVdNUzlRYkt1ajFJVUdZTVNleHFTU2JBWEVLRmx3b2JLLXI1NnV0aENUNm9KZ1pKLXNTdlU?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-16T00:07:01Z",
-   "title": "US immigration agent charged with murder over Alex Pretti shooting",
-   "link": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
-   "source": "bbc-world",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T23:54:10Z",
-   "title": "Strategy Executive Admits STRC Overissuance as Bitcoin Losses Hit $26 Billion - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOFlJZHRhd09VSXJ4dWhValVXMUN0YkJlY0FYR2ZVUTVsUGJ4Xzc1bDl1aE5MM2p6TUdidU8taWx2S2NmNkpIVWlONjBCMHE3dWxGVUFYUmxYaW44OFZiWS1lNTVUdW5ObWlOb1g0RG51Z0cxWEJhUGNDUUZ6SGRjYW9lSHpaZk1OODVVZTlHa0JHUndBZEc0V1p3a244VUlXNUk5V1NrZlBCQXlh?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": -1.0
-  },
-  {
-   "ts": "2026-12-15T23:45:56Z",
-   "title": "ECB Raises No Objection to de Cos as President, Boone and Brunnermeier as Board Members - Forex Factory",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUnlaMlU0a2NXeE1rdFN0SmdlUm9wVVNaRmstUng4LWIza0ZJa3VxRnVfQkg1RXQ3RXZTQ2ZONUlDdkNiLUpfbzB2Z3lOQnozM3NRdWc3MHJjTlhaZV9SQk5oU0g5YnZYaFZ0NlZJLWE1VWJqWkI2TFA1c1p3dmZ5M2U3dnrSAYoBQVVfeXFMT2dCSTNEWF9zeWxtclVpMzVxSHZEMTFDazBfa094U3duSExEblZYOXMzX0wtNS0tRjhBcFRPRi1uSi1XWlcyYjVkblF2eU5VaVhzWGZxd3BiaXVkRmgzbEY1X2xGSzdlSE9tcUpycUdlcV9oanZtZ1JKc1JSS01zZGFvZUhUR1lhaGp3?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "EURUSD=X"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T23:34:29Z",
-   "title": "Strategy has cut its bitcoin floor, but the bitcoin price has fallen faster - investingLive",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNkZJck5ZVUNGcUhjMll1Y1RiUVp5MXlJaFFvSlJRenZDd2tjYkhncDJxRUttVmJzc3RKYXRaRVREWVh3b00welBRTGlxZ3pjNzBfNm9VX0RhYVZlTlJGd0hMTnlLMTFXRXp6bXlCTWUtamhSeDZHWTRsTHV6c0J3ZjRyeXMwVmNSUERsZUJsbW9zay1ZTTJtdVFrSGt2Ym5Eb1NxY0hob2IwbHN6alM0aWE3eUw5UE0?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 1.0
-  },
-  {
-   "ts": "2026-12-15T23:31:07Z",
-   "title": "Yale Cryptographer Proposes New Method to Make Bitcoin Quantum-Resistant - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMVU4R1ZFQldKOUFDa0RtOXp1dlVrWWl0SUpqME1CaU5mYXoybU9NaGdnUFRYTU1kVFpTRGdPdU80aFE2QzdFVWFuWmQxdkYyb294b1lRTFpMRG4xNlNYWm1LNGRwLVRQRzVqczB3dUVmYmVDUU1jUjI1cWZIUkRSb0Y3NmRVaGctVFNfbDRSdnU5MDBxMFlnV29fdGNXdEtMU1ZIVEEtd3o5WUlLQUgzZTY4a25jVE1LaVpxUlloaGd4bHU1SHhBcFhYbGFNZTZx?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T23:30:07Z",
-   "title": "Starbucks CEO says the coffee giant's turnaround is gaining steam",
-   "link": "https://www.cnbc.com/2026/12/15/starbucks-ceo-says-the-coffee-giants-turnaround-is-gaining-steam.html",
-   "source": "cnbc",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T23:17:37Z",
-   "title": "Is Bitcoin Really Worth Less Than $1,000? Claude Responds to Michael Burry’s BTC Valuation Criticism - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONERpNXNueG5EOU96YTk3UXlkelFWb3pJRXRMVWJIQVk2RURCdmpELVlIeXFET2F5QndzZzhacHd0c2FJZVl0SUVJWjdWcmswU0Q2LW0ydUpfcmxhbzhmRjNRNlR0LWRtNDgxWVdnWGNKWVEtRVpoZDRQeXZSbmM5RklJVGJkMGJyNThOdzAwQVROSy1fZlNj?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T23:17:00Z",
-   "title": "Is Bitcoin Really Worth Less Than $1,000? Claude Responds to Michael Burry's BTC Valuation Criticism - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdWdGZlRyM2NueS02cWhVazZnSVBHc09NZ3ZBVENxU1pCeXVSZEVaYU9JMkxEdnpTRld6R3dlNzVNY1FhU09rNk4yaTFhS3k2WFhFaFU1M0h6clZzVGFoM2dIYjVhZE5pNTVrR2NiSFhHY0lmTXFMOFIxY2ZDa05qcnBPNjl3UWRNY3QxWTAwZ09CMGd0dmJrSk9lVFJRVHRHWHl3Q1IxMTU5X196dmRoZzdEYjFaR1pwSXhkOHc4T3hfS0czRDczeFFYbEQwazBuODZHcG1EeDR4Rm9OdW9PbjczQmg2Tjhodm1J?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T23:08:43Z",
-   "title": "Bitcoin Price Drops Below $44K, Nick Szabo Warns Against Panic-Driven BTC Network Upgrades - Crowdfund Insider",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOHV4cTRXWU93ZE8yeUozLWRzWTl1RE90QllLblhkdXF6U29PNE9ncTF0bzlGcHpiX2FPdFJKTVdNRk1JRU90S1ByTERVVHZDMEpWM1VKZlRYVi00WE1nT2F6OTdEb2tjREFtMUZfLXJ1MkVWZno5V2NUUFhRMkdrMTMxYWJ1cXl3S3d6U3I1Tm51X3pBYkt3ZEpkaFNkSHhCNXpFN0U1RktJbHBKbUVydGVNaTQ2Rkd6VDY5X2NTakwxZ1NIdUU2WGI5TUF4X1BwRjVr?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": -1.0
-  },
-  {
-   "ts": "2026-12-15T23:05:19Z",
-   "title": "What the Uncle Nearest case teaches founders about telling investors the truth",
-   "link": "https://www.cnbc.com/make-it/2026/12/15/what-the-uncle-nearest-case-teaches-founders-about-telling-investors-the-truth.html",
-   "source": "cnbc",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T23:04:56Z",
-   "title": "High Point Bitcoin mining facility could become $20 million AI data center - FOX8 WGHP",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPb0VmSXZpRGNDbjFGcXlaVzZBNUpJd2djZXNFU1ZEckZrOW1yQXhqT3YtckVNSEZ1SVkyeWl5aVpkOHp4b09SS2pSeWV2ckRhMHQtWVlOZU02U2tGb0JFbnEyMTFUMVpBQl9tZlQtdHIwRVo4MS1zRXgxU3dWMl9mMVpDSGcxNGRTNDZrQlV2XzZVLXg4QmZjVTl2eEotdG1PZXR5YWxzZndzQjFIOTZzQTY3aWJmNV9rZ1RtT1ZySzZNZ9IBxwFBVV95cUxNaXJoNkN0Wl9sY2ZEaTF5SUJoY3NWQjA4R25FY3RUSV9Ucno2XzlWazE2WUEtQUFBbHkwRjk5ZnBsZTJmcHlfREo4VWxDOWEtMFVMNXd5R1VQTnh5QkdTYjlfZEptYUNaR0N6c09oMWVQemtvV1VxcjlFbnJuOVdKYm1ETFUyVmZTalJDQWtBM3hEOHlkRXdLTUV0RjFhQ19SZEY4bXRESXJYODhGblUxeHhpUkMyLXJpaXJES1NEVjU1cjZpeFlz?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T23:04:34Z",
-   "title": "Bitcoin lost half its value this year - ABC Columbia",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSUhJOERkSkJuZjZ4NVV4MG43WkxWSUJHeFJPeGg2aVBWUkExZnhLWUNzMDJ0Z0ttci1PTjRsTXFjYUF6c3dQWEV5cmt0aVBiTmdpVmJ3cVN2Ni1qMUlFWF9XdDRTVVo3N0tiLUhDNWprUUo4cWc5UG9BaVA4bHVCZktpYw?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T23:01:37Z",
-   "title": "Record 23,100 Bitcoin dormant for 15 years moves onchain, Galaxy says - PrimeXBT",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYlNzMDY1b0FNNGxQakl6S2ZmMm1JOTZ1MHVhbEFoVl9ZVHFrcl9ubVMzalhWS3ktQTFUUzdtdHJ5d3JQdy1GTlBsbzJGajZyUEVOSW5jLURaM2c5NXp1dzltV3lzbzk2aDJNSGJfVV9qT1JBa0trcmhTQzNEdVlPdExfLTM3ajEzakp3UDZna2dGbWxJY3Y1V29n?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 1.0
-  },
-  {
-   "ts": "2026-12-15T23:01:30Z",
-   "title": "High Point Bitcoin mining facility could become $20 million AI data center - FOX8 WGHP",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNck5BWWtQdE8wSmtTZzNpNjFwVEJ1Z2lMY0xDaFd2TnExXzVyVWsxamIzTGYzSkotREVHYTczQ2M1ek9zd1BoSkFPV3c4NVlQNjBQeVFSamxJeHkyN1UxU0MyR2tMZml2NVkxS1lsb0RfaUFKYjFnM1hSSTFobU84Z3VHVHNEajNZWFlsclNBb3BldUhtYUdDLW5aaGdUQzY2VzVadFA4V3g5eUQz?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T23:00:52Z",
-   "title": "Yale Cryptographer Reveals New Method To Make Your Bitcoin Quantum-Safe - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbzRNTFpjVjNoMllQQjNKel92TF9kQnlWTUN3WVhZRTc1a0F2SlhlX056QXkzOW5SSmNOU0h6NGJVUWV2TDlwR0xWSGJmZTI2LTY4dGVZOS1RcGlWSU5KTWdRN0hQRnRENlloWGt6WC1uRXF0Nm84b0xWVFRUeHJnb29vQnpnMnZtWVJ3RTVUbEh5UjBVcnpDRFYzYkFaaDNKQ3ZUTzg5YWRDUQ?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T22:35:05Z",
-   "title": "Federal Reserve Vice Chair Williams stated that further interest rate hikes may be necessary next year, while JPMorgan lowered its S&P 500 target to 7,700 points. - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOem54TUFGb1lkZTBfdm5MTzZfb3N4Z2xNbm1Wb0d1Uk8yM2E2QmpkTkVEQnhNUlhGaFNldjlMSnJBNG9oTFA5dDVQa0pvWDlnREZSN1NORzExV3Q4NmZmM01zSmFjQ3NLN1RHcENDcFZtZTdfbG1ZMmhxRzBGSWpJWjRiOTZsclNWTDBwYmFPM2h4WVNOeEptS2hURDJzN3Bmak5ZZHc5WTJkQ1doZFlBd2xhbw?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "USD",
-    "rates"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T22:30:06Z",
-   "title": "Bitcoin Is Down 24% in December but Anthony Pompliano Is Still Bullish - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYVFsM3JKdTVwWmhGSUZ5ZkhDQy11aXlkeEtkaS1STjZhMTNGRTZLR0ZwQjRaSEFQbDl3bXpib1dCdEJ5a3JQcDE3c1RFTEw5R1ZWVjJ5X1VWOFNwWklZMklIWHZ0dV9SRXE2SVRQcENUdENRY1JEOVNKYktnQjBjSnZhekd1c2NWN3FpWTlvdldKWGQybzVYLU9VUnQydG5jZ0tzZ0pHTzBBNXVWWXpwU01GdGFqQlpiZG1ZU3FOLTJjaU9FakdNMmJnTQ?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T22:27:35Z",
-   "title": "Bitcoin Price Battles to Hold $45K as Bulls Suffer $349 Million Liquidation Blow - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcVo2Zjh0YnJwY2NBS0pmQUs0R2ZmbWFON0ZsS2xqRXdQRktDR09OSXYyVkNxMnNLd19zVGNtWnhocmVwd1B6OTVkVFlJNFNXanVvNlY1YnpMZ0VpUlVPZTQ5RnFaOE9pS01JbkNOc3FDNEdfbEt1QUludDV1bWpjOFRhYVRFNzgyR2tjZjQzME8tc0ZNV1RZaE14VElROEgtNVNWZEFEMVpQTW9LYjBvMlBuZw?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T22:25:03Z",
-   "title": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
-   "link": "https://www.cnbc.com/2026/12/15/kalshi-asks-supreme-court-to-send-rulings-on-sports-contracts-back-to-appeals-courts.html",
-   "source": "cnbc",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T22:24:52Z",
-   "title": "Euro is down eight weeks running before an expected ECB hike - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSEp1bjZJd2pqYVBhYzBNRy15VV91MV9vRzY5eU5RTVI4SXhwOFY4UzFRLWZOSDhkdWlQcWpoYVF4ZXVhSjIyb1FhRFdJUlJtVXlrUC1PSkdDN0xxTWpXM01aSS1VZjI5Tmp2LXk2QkxUYktJbTdidlozU3VoMHA2RlNNbmNWV1NzVWpyLWRFZjltZHppTTRzZURTdTc5Qkw2VWZ3LXFR?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "EURUSD=X"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T22:22:33Z",
-   "title": "New York Fed President Williams stated that the Federal Reserve needs to raise interest rates further to curb inflation. - 富途牛牛",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU0dIc2lwdnZzOVJXMHVKRlI1ejN3aXZuSGI0VXprYTlLMDZkQ1FkN2djZVluckpzWGVRcjRvb1N2ZWNQOEEzV1lES0g4SUs2NzdwbkV4M3JoQTlWdjMycTV0NG1Cc1NSb2ZDRVJOX2RHVGtyY3ZBRGNpT1FReXJvLWZPM0lUZTRaVWg4Nk5ZWGt3WXRkNnJqQTFxUGwtTDlvbWZRUXNtVk9VUQ?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "USD",
-    "rates"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T22:16:15Z",
-   "title": "F.D.A. Approves Blood Test to Detect Multiple Cancers",
-   "link": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
-   "source": "nyt-business",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T22:11:01Z",
-   "title": "Bitcoin Plunges Below $45,000 As Interest Rate Concerns Roil Tech Stocks - Forbes",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZFZMUFRfWVBfVl9wQWc0SXhnS1JSdFNtaDVYRGx2NFVsbGhOc3QxV1BsZXJ6Q2tTaXg2bjVjVFRicUotZzRFaDhsa3ZjLWs2aUJxYXJtckVPNGtESFR3Y091Q2JYb1RseTdVUElMdWhBV1ZQUzlDTFpuaGhDSDhUMjhudUp6c2JjMnB4TFBuek12b1hnb2htdkpGODhiTzl1dk0zZktLcXBGa0pkMTVyTXBlVHB4UkItQlI3TVJGN0M4ZENa?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD",
-    "rates"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T22:09:00Z",
-   "title": "Bitcoin Has Lost 30% in a Month. Why Have These 3 Altcoins Held Up Better? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUzlCT3o0MndRcFlmSEhTdmhlT1RPbkZnZjZ4a01IM0Y5amJrbmxYT2cwNlozeEdvRU96T0tEaUt0YWZPVDRGYkpHeE54WWJyNk9QOE1PZGxfaFktQmlfYTJVUW9zalBmd2ZSMGNpUU1XWUFlMU1hOEpaUFhKS3hQdlE1aHFKZnJkdWFCMFA0Q3ctX2llZjNaMTNEaVZHVDU0R0lSeG9CcGNHR2kzN1ZxVlQwS0d6eGx6ZGRCUmMtNGxqWHBxQm0xRDNR?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T22:02:38Z",
-   "title": "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 15, 2026 - Mitrade",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLTZEeEttM0FWUTFRQ191TFIxTDB4WU9QdS1xR2MzQXM3NHdIQTU2OE90Mk1ud0dpMDJxa1U0MXFZRWdrUXdVLUhfX3AyRndpalFudjlNMlZNRGE1dzFnS3h5NHRfV1dmX0dWMTRBeUlseWZtSkVQZzdUcFdMckRXMUZTVVRoTzRSNkI0VEZrUTJhZ1U?oc=5",
-   "source": "gnews-fx",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T22:02:20Z",
-   "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
-   "link": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 1.0
-  },
-  {
-   "ts": "2026-12-15T22:02:00Z",
-   "title": "Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLThaaHhDUDZaLVIwX1BlWmdwNDdwMUJmZVJGSmk1Umx5SzBEQVhKNk83OUtDYzZENVBVNG13ckl3SE4wYnJ6ZERNZW9fS2FBNEk3cFlrMHBrU0VqWVZRUTlvV0tHeFh2UUhabDIxZkkzQTdNOFhsZXF2NzRLbXVUOEFpbDlqZW9BTXA0bjhUS29iUllSUkRaNXVqQU0xeXZjeU5pN002WXE0WGhHdlF5TzJZSHl6ZWVJYkN3?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD",
-    "USD",
-    "rates"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T21:52:22Z",
-   "title": "Dollar Drive Highlights Fear Ahead as Fed Picks Bonds Over Stocks - FOREX.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQjVZRW5GSGkyUXZ2clJUMi1ybGFvZ2RFLUZkYmNKSUdSSlRnRmlrRVpRWkZYVmhienJZTFFFYmxNRWdRQjQ5R0NGSlNRamZuRjVud2hKXzg4Y0wtQlF2MXR2Z2g1MFNzS0hHaldqdWhlUThGT3h3YlpRbnNfeG5CdGxja1R4Y0V5aENoQ0p2UUFOZXBJOTlnU1pNeUc5MGhqdlI0Y3Z2WXR6Y2xfbHhGTThR?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "USD"
-   ],
-   "tone": -1.0
-  },
-  {
-   "ts": "2026-12-15T21:52:22Z",
-   "title": "Nasdaq 100 Forecast: NVDA’s -50% Drawdown Drags NDX Lower - FOREX.com",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaXAxUW9oOGhfWTd0SUIyT2hHcW9VdFpTczZrTXgwSXN5Z3pxWmEyc0hkSXBWUlo1dUxoaHdfSW1QWTFJZ05fd0FTTTdXSFRIMUZ3aWdyc1huZ2RoZjhCcUx1Ul9SSzdXeGZtNDZFRjY0Tl9VVGg1RGZTVUZvMURPcnd1Q0tUeW1BZUhuOEJ5MjdLcEw2NGJKenBFWUV5alFDQlUtX3kzbw?oc=5",
-   "source": "gnews-fx",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T21:48:51Z",
-   "title": "People from all walks of life are using AI more than ever before, CNBC survey finds",
-   "link": "https://www.cnbc.com/2026/12/15/ai-usage-survey.html",
-   "source": "cnbc",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T21:48:11Z",
-   "title": "Bitcoin Falls Back Below $45,000 as Risk Appetite Falters - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQU8yVFNJUVpkeWRlZmhsWDNMZ2toUm5ITi1takt4SDMtZjQ2X0U5c29FUzNiQ2RPU29lOVJibWhicklGaEp2WHJLT0pUbzY4S1dXR1pjY1NUU1lvR0VqZExQZHk3OTBUbFJMZTF0Z0xTcXlRUTB3UUd4bEpGTUpzcjE5ak1iVnVwSENMNnhTcGtiNFlpVHZCTDNmYW1LeERGeVdSOVBuc3lxSHZaTmo1V053?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": -1.0
-  },
-  {
-   "ts": "2026-12-15T21:47:40Z",
-   "title": "WisdomTree secures SEC relief for tokenized ETF shares",
-   "link": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph",
-   "tags": [
-    "regulation"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T21:46:32Z",
-   "title": "H&R Block to pay $5 million in refunds in free tax filing settlement",
-   "link": "https://www.cnbc.com/2026/12/15/hr-block-free-tax-filing-settlement.html",
-   "source": "cnbc",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T21:42:35Z",
-   "title": "Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQNzFzRnJEZVVvcl84bFFNTEpPSjBzNTRrdmZ1dU84YkRWV0hhUUZqcWtMQ0dDVDZzbS15OC1QNEJYY0p4Mk9EUk1qMEhSb1d6OFp6RFBVczNULWhuRXowZDVrX1lyZHJzaklGSlZUY216TXI3LVhQM2JRdngzU1Brem5SbFFzVjVjNlpLMm5BeFE3RUVOR0VZOEhOZ3ktMU82UjNuY1RNVXNJdTZvRGNDSWV2QWxIV0ozZEtTcHZjSlBMdEh4SmtBVVgxbEVXTkNKUWlRNHdCS0RTYlRfU1hya21Tb2piRFVPVWxXX0lYeXppc0J3SGpoNHYwbkxfV1N3cmQ3V09RNU1KTW1qVlNONw?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD",
-    "USD",
-    "rates"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T21:32:38Z",
-   "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-   "source": "bbc-world",
-   "tags": [
-    "politics"
-   ],
-   "tone": -1.0
-  },
-  {
-   "ts": "2026-12-15T21:29:18Z",
-   "title": "Saylor’s Strategy Is Now $25 Billion Underwater on Its Bitcoin - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ2RXRndiTWV4Wk44SkNBTS1MZFJSS2VVUllsUVB5WWRxNXMxZHc5MHdUdnAtbnJnd3RYcVRZd3Z4ZHQxNWdwUnlldHE2QUJDY0VIczRSZXlnRUJfVml1cEY4UXNqMm1PWU4tQ1BuNG1iNFdnQ0VlelhVS0txOC1oeHhZTE9GTW00N2hOWm1UdmpQdmxFVHpkQy1RZw?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T21:28:29Z",
-   "title": "Bitcoin bear market deepens as 60.7% of supply sits at a loss — K33 - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZXhtQnl5VFZDaHRzLTQwVGh4Z1NtcXpBLXBqZ3l6M2RtVmp4Z1dFVVpyeFdvVnpRSDRQTENtTjcxR1pnbHdFdUh4eERQVWRFLTF4MEJibXhnWTNHck5wQkdZd2Jad0JaWTNORGNpNDd3ZTBybVlKNmU3Q200bkpINUVXNGJPdXJrSkJoSUhQdTd1QUJPYUxsSnpDdWJ5U0VoQ2VJYjJQVXhiTVRQd3FwTXBtZmtXU2dhYV9OVnNidlY?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": -1.0
-  },
-  {
-   "ts": "2026-12-15T21:23:00Z",
-   "title": "Strategy Bought Another 500 Bitcoin. Who Else Is Buying BTC During the Crypto Crash? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdlZFOU5JT0JSQTBuRGFTTDRmRDlJcWg2UmVLNVpDUmR4aVhwU2o5TDBLdG00SWRKS3BOckxiaXRZa0psWHlNVy1LelREM3BqQW5lN19kSVpYQkNmQmlTS0c3UUJkZGx2bnVjT3pHdXRSX2dEOG9ZX0dLaGNuUnZVakhDczZidHNralcxbUN0U0NsWk05QUVZb1Y4YzFGUmViMGJlSjJEMUJrcDlWNFdiMmZObTBISTlxSGVmY3U5V3I5R3BGYldOZERZMG5SMUhEV25wbncyTEg?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": -1.0
-  },
-  {
-   "ts": "2026-12-15T21:15:18Z",
-   "title": "Why Is Bitcoin Falling Again? This Time the Dollar May Be the Problem - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOanFJLXQ4bzFQcEZyUnVGam5SQ0YwQ2NtaUQ2YU55dGpOTmtMbjNwUkUyVlU2LXBaaVBQZlBuNjhPQWduSXlHd21NdGFUYnA5djlfbU4tNXI2dnNreWJQTGNSZlB5UGJNNDJybTQtZGhkY2VjWThrSUl2RVBYX3lqSnJYbEEydTUycVlZb2hMVk96VElvY05fY2p4Yw?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD",
-    "USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T21:15:00Z",
-   "title": "Why Is Bitcoin Falling Again? This Time the Dollar May Be the Problem - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTnU1NWk4cmhodXRpcGJGb3AxSVNWZi16VHVsTmdOWTNoZGloS3ZwTk5nRFNSNGlwbnBTMXRYd2NBYzU1aXhqY0x0aDlUbzgzLXNGbDJETnlQWGhjQW91cl9RRFR3b1J6WXpfam9uYTVmU1RzRC16R1lCNU1kNTMxR2NCZ2ZBTVA3Q2hBaGM2Y29LbnBZN2xXTEN6WUx4dV93MVlxbTBvNWlPM3lkMTZjS0dETU55U3J3NHQ5SFVUWWpTN1Zqcmc?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD",
-    "USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T21:11:00Z",
-   "title": "December ECB cheat sheet: FX concerns (re-)enter the room - Forex Factory",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVnpvWFJLUnFoVFdYLVhneEhYRmQyMGxwWXJXSXZFVm5veE51VzV4VUNhem9pSVZNMnpvTlBrN0dRVkNQQ29hQW9Cb1pfbV8zSGZ3MDE3VVRjdllBSGRhcTl3LUY2UklmWFUtamN2N29BNm9JenluYXMtcWNNaUJwOXA4Z0NwQmlpMVFKTTlBN1VRODZsd0HSAZsBQVVfeXFMTU1TeDFENkdvLXYyYmh1Ty1LZk44MmZocFNDTWZBX0paRXM2aHVqMEZlV1NJMHlwNzBzZEVqaTdLVWI2aWJRRHRScjBSdGtkaVQxYUdFaWJDODdKWkRVZWtVd2paWnZ0cWFZSzNFdDZtVUZOVXA0Z2ZwUVN2ckowT2JLbTBxcmUyR1BsZFNjNzFLTUg5N0RfY2h1d00?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "EURUSD=X"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T21:10:26Z",
-   "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
-   "link": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T21:02:08Z",
-   "title": "Fed's Williams says 'some further' policy tightening likely in 2027 - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORlA4MENFb1liVlhCNmgtLXZ3VUxBNDhoVG9tWHl2MnFFQ1JlQ3lfeUlxMjVNTjE1UGRock9Wd1J0ZF9HZEJoQW5RWm80eUZVa3h4amhNX1d3RlhUU0ZCMFlfM181XzFqZjRWRmZZdVBZVWxUbWtjeFlucjJTN3ltdXVkbmlKREpmS2I1dEFuc19yd2FEQThHbXFHdFBiMERyOVE3RXNMcUtva0Z2T2xVcER0UQ?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T21:02:00Z",
-   "title": "New York Federal Reserve president forecasts more rate hikes in 2027 - The Hill",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUHVNelo1UmRFOC1lSzJ2VG4ybU1hYUxnX3huX21KbDJLUENQMzBKN1VsMmNyb3RmT05jMmR0SDh3V1dKUmtGNlJiNlhJWjlIY0xkbVVoY2drWUNJaUJ3Uk1QZzhqUGotMXFRLUdYek00cUZ2NjZMX2tPdGdKUVVOR21fLW7SAYoBQVVfeXFMTWRqeVlXb3h0T3IwejZvZ1ZjSG9aWXdHZkI0cElETlk2c1BsbUNXRGF2X28wbzBXdmp4WE0xdGtFWXBEVEdaNjdEcWlfNG9nelg1bUtkVF9TYXFMSlJPamthRHIyUGhlU19YeV83a3VfYUdpZ2pnS2NyVE1OSi1IWW5zWGtRUm5oM193?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T21:01:00Z",
-   "title": "While He Ran the Federal Reserve, Ben Bernanke's Two Largest Financial Assets Were Annuities. Each Was Worth Between $500,001 and $1 Million Most Years, and Both Came From His Years Teaching at Princeton - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNMGp5di1kV19LM1dTWnhmSlg0b2xuWm5PZzZyOW5QS2p6ejU2dXZnT1hTR1JkRTNmUkhncTJsdkNiUXRmbXMxMjFqOFN4alVWa0tzRlg0MjdXeGRlRkxtMm9FbVRhSGNzNVJXeVEyN0MyY1ljcnhPRDkwV2FBWHdxSnc3VjFnSnZPVzZlRzdScldic01KUDlaVnZRZDRuS3EtVllPdmZvMzFJeXhQWW43R1hNSkZDVkRPVm1rWndza3hqZnlmaERkOENKN3RYUk8wQXRKNVUtb1VQQV9vMWItSzgycF8yaUg0RUhORWFuSjgxR3BJNWdDc3NBeUJRRzJpX3NXX3NYamdOR0ExWWxRLVptR3hQTEtPRlEwWlZJWHRVSXFLWVVKSEx5RmRfbXVRWjVuaDZyZTd5NnVubktnaUxlUUcwQ19rUnJ4czdxMDFROHFzTUpURTFuZmdsZXBf?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T21:00:00Z",
-   "title": "Federal Reserve: Markets see two hikes in first half of 2027 – BNY | FXStreet - شبكة تواصل الإخبارية",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LTDlmZEpxakpaYW9jUFBkVUxucnhzNFh0SEU5ZHA0YWN5SVdmUFF0dS1zQmUzdk95NlNIRVFhM3ZZVVM4aW1DVzEwNG91bm43WXdB?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T20:58:00Z",
-   "title": "Bitcoin has lost half its value this year - Atlanta News First",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYlVyclR4TmZlWFNrNXJjbjFmUS1GTGl2WHl3SWQ2cXRRMXp2VVg3TnM5WnlJRnliekFWeURiVkVnNkZ3S0w1SEIzUkpXTkNfTDUzTEZZZno3VHc4N0g3dl9GTnRRVTdZSzlyTFZVNzlKdkpyMGZWSi1IbDE3U0JWeXYyTmFaQkE4T1Y0eEtGMndVb3ExNG00?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T20:52:00Z",
-   "title": "NY Fed president says more tightening needed to curb inflation - Crain's New York Business",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcUhYakY3N096dzJvRnBjOWFZbTY0Q1dDTE5GSk5kaG11SGdWRkJZcmVDaGJtTHBCSEN6VEN3ZHcyOWl6QVFhVnpZVUVDaFpzeWl5aGE4aGpYNVNnMUd5SWV4c2tsSmxaWlllVGlBS3dGU3BRLVdKQ0Z4ZlZ0SmpoVGxycmJzVWQ3SFNNT2xB?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "USD",
-    "rates"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T20:44:48Z",
-   "title": "Bank of England lays out final terms for sterling stablecoins",
-   "link": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "cointelegraph",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T20:43:00Z",
-   "title": "BREAKING NEWS: G20 declaration reaffirms 2021 accord on implications of forex volatility - Japan Wire by Kyodo News",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BaFJvQzhCRjk4T1BHUDc3aHFBOV9QN0ppa09WWmdELXBCVERlYW9YUVJWd3JOSzdoUHhkOEE0VnpoZml1cWZyeGQ5cXpvZFJ2NTExOHRHLVNzQQ?oc=5",
-   "source": "gnews-fx",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T20:40:22Z",
-   "title": "Dollar hovers around one-year high ahead of central bank meetings - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdEVqRnFqNDk3VHdQdGV4a2xwbTRLUmR2YzZxdzBTV2JyMkV5ZVpady1BdjRoZTVlZ3JDMjlWd2F1bkZ0RGRHblZKRHFod1MyY01zMnIwWVh5MWc0U0Z6alJWUGpxeHc4QjRuXzYxNUVSOTRMN0NPS2ZDai1Wdkl6LXZOM3NKWWI3cFRuRGNzOW5aZTEwblVUbkVzMUs5UmNneEVqOWFhQXV4SDdG?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T20:34:26Z",
-   "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-   "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-   "source": "cnbc",
-   "tags": [
-    "USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T20:33:27Z",
-   "title": "US Federal Reserve Board Announces Implementation Of Several Recommendations To Enhance Supervision Of Large And Complex Banking Organizations - Legal 500",
-   "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPdE5mNGhpazctWWR3YTJUZkV6MEpISFVsSE80QlNTSEdxajFyek1mZmpSV0xRNnhhdkRBMUQ0dVNpNF9EUVNVZ2hQaDlmUDNNZTRNZVRrczJkNVlQNW1fQ1hiMi0tRWJvNGJYMEpKZnJzTFktMjlTclJfdWNHWHlFdnBaR2JUQ0tSeFlfTTdnZjVyMy1aOVk5OE9JRFJWRE9mQkdUYlU0SlJJN2Rlc3ZqOFhmcDZEM013MVl3S0l0QVlFNWFHbmdja2t4QV9Bb0JGY3RNSjllX3FnNENQSEpDUUJpRkwwSTVCR2l2NUJWMzZfMU5rbjFvSDR0TnVSNnlvbElVb1ItVVFrblY1RkJOcHNTMGNJWVFvdDFPVndIaTd1WlBuTDV2eWxnSFJ1XzVrcmhrOW9TaFVMQQ?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T20:28:46Z",
-   "title": "Bitcoin forecast 2027: Here’s what crypto analysts predict for next year - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUDNwejJSUUk4bm5EMVE3eGlpVms1WDdlcDJKeU1tdzUzZ0UzWlhzZzlvMmpscURkaG5nWjZvSHZmY0xxa0xkZ0FJVEx5NHoxT1pxVFN2eW13ejNkYWVCVG5udE9jcFhGMVZOaVNyLWtLTVVOcHpSdEgxTThyT0V4UnBZalBlSjI3TTI0?oc=5",
-   "source": "gnews-bitcoin",
-   "tags": [
-    "BTC-USD"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T20:28:45Z",
-   "title": "IRS staffing shortages limit in-person help for taxpayers, federal watchdog says",
-   "link": "https://www.cnbc.com/2026/12/15/irs-taxpayer-assistance-centers-staffing-shortages.html",
-   "source": "cnbc",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T20:28:00Z",
-   "title": "Why Some Viewers Say They Left ‘60 Minutes’: ‘Trust, Leadership, Bias’",
-   "link": "https://www.nytimes.com/2026/12/15/business/media/cbs-60-minutes-bari-weiss-ratings.html",
-   "source": "nyt-business",
-   "tags": [],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T20:26:00Z",
-   "title": "December ECB Cheat Sheet: FX Concerns (Re-)Enter The Room - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUlZpakJzeTdzNGpzYk5udFV3aUdYNDdOTVI2S0hGWDRiV3VrT01CTWlXWkRmYnFNcEZOMDdodzFlSkoyX0tfOF9uUzZRR2ItMzV1RjhWVEZxMThQR1BOWXppbUJ6SkJoZUJGbGl3YTJLUFJQajRxN2NnUmJsam1UT2VJdGlWUDNXR1N4ZUlCOTZzXzVKMFI3SWM5SFBiZkVFb2FVamw3bEFIN0NBYWxXTnBXSy1mSlk?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "EURUSD=X"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T20:26:00Z",
-   "title": "December ECB Cheat Sheet: FX Concerns (Re-)Enter The Room - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMTU5R3FRWE9nQVltV2hzWVRjVXdhVC1zWHR3X2dWN2ZXNlhJa2wzd2Zjbk9QWlROMlBDZzFjR0YxZE5NbU8tN0xHNkpJZjlrRnEtMkh2S1d2Z0VRQldGQkFudFF6WW43QzJ3bXp1anI4V3o2di16ZjA3dGNES19ORS1FNUlTNGZneEMtZ1gxazVOLW9SY1E?oc=5",
-   "source": "gnews-fx",
-   "tags": [
-    "EURUSD=X"
-   ],
-   "tone": 0.0
-  },
-  {
-   "ts": "2026-12-15T20:25:57Z",
-   "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
-   "link": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
-   "source": "cnbc",
-   "tags": [],
    "tone": 0.0
   }
  ]
