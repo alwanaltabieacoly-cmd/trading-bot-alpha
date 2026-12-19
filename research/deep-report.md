@@ -1,13 +1,13 @@
 # Deep research report
 
-- Runs analysed: **189**
+- Runs analysed: **190**
 - Candidates per run: ~142
-- Cumulative candidates evaluated: **26,514**
-- Window: 2026-10-20 00:41:09+00:00 -> 2026-12-19 13:24:56+00:00
+- Cumulative candidates evaluated: **26,656**
+- Window: 2026-10-20 00:41:09+00:00 -> 2026-12-19 18:36:13+00:00
 
 ## Is the search actually working?
 
-- Train-vs-holdout rank correlation: **0.3819** (min 0.1793, max 0.612, over 189 runs)
+- Train-vs-holdout rank correlation: **0.3818** (min 0.1793, max 0.612, over 190 runs)
 - Verdict: **search is informative**
 
 > A correlation near 0 means the backtest ranking carries no information about future performance - the search is noise. Above 0.3 means the search genuinely finds something.
@@ -16,16 +16,16 @@
 
 | family | mean holdout CAGR | median | mean DD | mean DSR | max DSR | times basic | times gate |
 |---|---|---|---|---|---|---|---|
-| `sma_trend` | 19.5% | 20.0% | -17.1% | 0.168 | 0.226 | 2079 | 0 |
-| `sma_trend_vol_filter` | 16.8% | 17.0% | -9.7% | 0.156 | 0.607 | 6019 | 0 |
-| `sma_trend_efficiency` | 13.2% | 13.7% | -14.1% | 0.280 | 0.504 | 2932 | 0 |
-| `ema_trend` | 10.4% | 10.9% | -16.9% | 0.116 | 0.155 | 1105 | 0 |
-| `ema_trend_regime` | 10.8% | 10.7% | -10.9% | 0.080 | 0.243 | 1611 | 0 |
-| `sma_trend_slope` | 8.2% | 8.7% | -15.2% | 0.114 | 0.188 | 2060 | 0 |
-| `sma_trend_fast_slow` | 7.5% | 8.2% | -16.4% | 0.142 | 0.235 | 1955 | 0 |
-| `sma_trend_confirm` | 7.9% | 6.7% | -16.8% | 0.102 | 0.183 | 1362 | 0 |
-| `donchian_trend` | 4.4% | 4.0% | -3.7% | 0.296 | 0.429 | 507 | 0 |
-| `donchian_trend_vol_filter` | 3.0% | 2.7% | -2.5% | 0.067 | 0.311 | 392 | 0 |
+| `sma_trend` | 19.5% | 20.0% | -17.1% | 0.168 | 0.226 | 2090 | 0 |
+| `sma_trend_vol_filter` | 16.8% | 17.0% | -9.7% | 0.156 | 0.607 | 6046 | 0 |
+| `sma_trend_efficiency` | 13.2% | 13.8% | -14.1% | 0.280 | 0.504 | 2948 | 0 |
+| `ema_trend` | 10.3% | 10.9% | -16.9% | 0.116 | 0.155 | 1111 | 0 |
+| `ema_trend_regime` | 10.8% | 10.7% | -10.9% | 0.080 | 0.243 | 1619 | 0 |
+| `sma_trend_slope` | 8.2% | 8.7% | -15.2% | 0.114 | 0.188 | 2071 | 0 |
+| `sma_trend_fast_slow` | 7.5% | 8.2% | -16.4% | 0.142 | 0.235 | 1965 | 0 |
+| `sma_trend_confirm` | 7.9% | 6.8% | -16.8% | 0.102 | 0.183 | 1370 | 0 |
+| `donchian_trend` | 4.4% | 4.0% | -3.7% | 0.296 | 0.429 | 510 | 0 |
+| `donchian_trend_vol_filter` | 3.0% | 2.7% | -2.5% | 0.067 | 0.311 | 394 | 0 |
 | `aapl_scalp_reversion` | 0.1% | 0.0% | -0.0% | 0.000 | 0.002 | 0 | 0 |
 | `aapl_scalp_trend` | -5.0% | -2.7% | -4.0% | 0.037 | 0.215 | 3 | 0 |
 | `sma_trend_rsi_filter` | -5.2% | -5.7% | -16.8% | 0.036 | 0.097 | 3 | 0 |
@@ -34,24 +34,24 @@
 
 | strategy | runs | positive | mean holdout | worst holdout | mean DSR | assets+ |
 |---|---|---|---|---|---|---|
-| `sma_trend_vol_filter_period200_vol_lookback30_vol_max_pct4.0` | 189 | 189 | 31.3% | 24.7% | 0.487 | 8.9 |
-| `sma_trend_vol_filter_period200_vol_lookback30_vol_max_pct3.0` | 189 | 189 | 29.7% | 22.9% | 0.229 | 9.8 |
-| `sma_trend_vol_filter_period175_vol_lookback30_vol_max_pct4.0` | 189 | 189 | 28.6% | 21.2% | 0.496 | 9.4 |
-| `sma_trend_period200` | 189 | 189 | 27.6% | 20.5% | 0.173 | 9.2 |
-| `sma_trend_vol_filter_period225_vol_lookback30_vol_max_pct4.0` | 189 | 189 | 26.8% | 19.6% | 0.498 | 8.3 |
-| `sma_trend_vol_filter_period225_vol_lookback30_vol_max_pct3.0` | 189 | 189 | 25.5% | 18.1% | 0.138 | 8.4 |
-| `sma_trend_period50` | 189 | 189 | 25.4% | 10.8% | 0.200 | 8.2 |
-| `sma_trend_vol_filter_period100_vol_lookback30_vol_max_pct3.0` | 189 | 189 | 24.9% | 17.1% | 0.475 | 9.4 |
-| `sma_trend_period175` | 189 | 189 | 24.4% | 16.9% | 0.133 | 9.5 |
-| `sma_trend_vol_filter_period300_vol_lookback30_vol_max_pct3.0` | 189 | 189 | 23.7% | 15.2% | 0.041 | 6.0 |
+| `sma_trend_vol_filter_period200_vol_lookback30_vol_max_pct4.0` | 190 | 190 | 31.3% | 24.7% | 0.487 | 8.9 |
+| `sma_trend_vol_filter_period200_vol_lookback30_vol_max_pct3.0` | 190 | 190 | 29.7% | 22.9% | 0.229 | 9.8 |
+| `sma_trend_vol_filter_period175_vol_lookback30_vol_max_pct4.0` | 190 | 190 | 28.6% | 21.2% | 0.496 | 9.4 |
+| `sma_trend_period200` | 190 | 190 | 27.6% | 20.5% | 0.173 | 9.2 |
+| `sma_trend_vol_filter_period225_vol_lookback30_vol_max_pct4.0` | 190 | 190 | 26.8% | 19.6% | 0.498 | 8.3 |
+| `sma_trend_vol_filter_period225_vol_lookback30_vol_max_pct3.0` | 190 | 190 | 25.5% | 18.1% | 0.138 | 8.4 |
+| `sma_trend_period50` | 190 | 190 | 25.3% | 10.8% | 0.200 | 8.2 |
+| `sma_trend_vol_filter_period100_vol_lookback30_vol_max_pct3.0` | 190 | 190 | 24.9% | 17.1% | 0.474 | 9.4 |
+| `sma_trend_period175` | 190 | 190 | 24.4% | 16.9% | 0.133 | 9.5 |
+| `sma_trend_vol_filter_period300_vol_lookback30_vol_max_pct3.0` | 190 | 190 | 23.8% | 15.2% | 0.041 | 6.0 |
 
 ## Repeat overfits
 
 | strategy | times | mean train | mean holdout |
 |---|---|---|---|
-| `sma_trend_fast_slow_slow_period250_fast_period10` | 176 | 6.4% | -3.6% |
-| `sma_trend_slope_period150_slope_bars40` | 123 | 11.8% | -2.4% |
-| `sma_trend_fast_slow_slow_period150_fast_period10` | 115 | 4.8% | -1.8% |
+| `sma_trend_fast_slow_slow_period250_fast_period10` | 177 | 6.4% | -3.6% |
+| `sma_trend_slope_period150_slope_bars40` | 124 | 11.8% | -2.4% |
+| `sma_trend_fast_slow_slow_period150_fast_period10` | 116 | 4.8% | -1.8% |
 | `sma_trend_confirm_slow_period100_fast_period50` | 53 | 9.9% | -1.9% |
 | `sma_trend_efficiency_period250_er_n20_er_min0.3` | 44 | 6.8% | -1.1% |
 | `sma_trend_confirm_slow_period100_fast_period20` | 34 | 9.8% | -1.3% |
@@ -62,13 +62,13 @@
 
 ## What to try next
 
-- KEEP: `sma_trend_vol_filter_period200_vol_lookback30_vol_max_pct4.0` was positive in 189/189 runs (mean holdout 31.3%, worst 24.7%, mean DSR 0.487)
-- KEEP: `sma_trend_vol_filter_period200_vol_lookback30_vol_max_pct3.0` was positive in 189/189 runs (mean holdout 29.7%, worst 22.9%, mean DSR 0.229)
-- KEEP: `sma_trend_vol_filter_period175_vol_lookback30_vol_max_pct4.0` was positive in 189/189 runs (mean holdout 28.6%, worst 21.2%, mean DSR 0.496)
-- KEEP: `sma_trend_period200` was positive in 189/189 runs (mean holdout 27.6%, worst 20.5%, mean DSR 0.173)
-- KEEP: `sma_trend_vol_filter_period225_vol_lookback30_vol_max_pct4.0` was positive in 189/189 runs (mean holdout 26.8%, worst 19.6%, mean DSR 0.498)
+- KEEP: `sma_trend_vol_filter_period200_vol_lookback30_vol_max_pct4.0` was positive in 190/190 runs (mean holdout 31.3%, worst 24.7%, mean DSR 0.487)
+- KEEP: `sma_trend_vol_filter_period200_vol_lookback30_vol_max_pct3.0` was positive in 190/190 runs (mean holdout 29.7%, worst 22.9%, mean DSR 0.229)
+- KEEP: `sma_trend_vol_filter_period175_vol_lookback30_vol_max_pct4.0` was positive in 190/190 runs (mean holdout 28.6%, worst 21.2%, mean DSR 0.496)
+- KEEP: `sma_trend_period200` was positive in 190/190 runs (mean holdout 27.6%, worst 20.5%, mean DSR 0.173)
+- KEEP: `sma_trend_vol_filter_period225_vol_lookback30_vol_max_pct4.0` was positive in 190/190 runs (mean holdout 26.8%, worst 19.6%, mean DSR 0.498)
 - FAMILY `sma_trend` has the best median holdout CAGR (20.0%) - add more parameters to it
 - FAMILY `sma_trend_vol_filter` has the best median holdout CAGR (17.0%) - add more parameters to it
-- FAMILY `sma_trend_efficiency` has the best median holdout CAGR (13.7%) - add more parameters to it
+- FAMILY `sma_trend_efficiency` has the best median holdout CAGR (13.8%) - add more parameters to it
 - FAMILY `ema_trend` has the best median holdout CAGR (10.9%) - add more parameters to it
 
