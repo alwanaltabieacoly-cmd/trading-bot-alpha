@@ -40,3 +40,6 @@
 
 ## 2026-12-18
 - [pair-unreliable-sol-usdt] SOL/USDT verdict accuracy is 35% over 17 labels - exclude it from new entries until accuracy recovers. (evidence: SOL/USDT: 6/17 correct)
+
+## 2026-12-19
+- [pair-unreliable-sol-usdt] SOL/USDT verdict accuracy is 33% over 18 labels - exclude it from new entries until accuracy recovers. (evidence: SOL/USDT: 6/18 correct)
