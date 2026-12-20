@@ -1,6 +1,6 @@
 {
-  "asof": "2026-12-20T12:00:00+00:00",
-  "generated_at": "2026-12-20T12:40:13.426503+00:00",
+  "asof": "2026-12-20T16:00:00+00:00",
+  "generated_at": "2026-12-20T16:06:42.495781+00:00",
   "source": "llm",
   "pairs": {
     "BTC/USDT": {
@@ -90,10 +90,10 @@
   },
   "vibe_factors": {
     "source": "vibe-trading alpha_bench",
-    "artifact": "/home/runner/work/trading-bot-alpha/trading-bot-alpha/research/reports/vibe/2026-12-17_0155_academic_sp500.txt",
+    "artifact": "/home/runner/work/trading-bot-alpha/trading-bot-alpha/research/reports/vibe/2026-12-08_0717_academic_sp500.txt",
     "age_hours": 0.09,
-    "generated_at": "2026-12-20T12:34:45.769224+00:00",
-    "asof": "2026-12-17",
+    "generated_at": "2026-12-20T16:01:29.501621+00:00",
+    "asof": "2026-12-08",
     "zoo": "academic",
     "universe": "sp500",
     "period": "2024-2025",
@@ -103,7 +103,7 @@
       {
         "alpha": "academic_carhart_mom",
         "theme": "momentum",
-        "ic_mean": 0.028168,
+        "ic_mean": 0.028165,
         "ir": 0.1212,
         "ic_positive_ratio": 0.5863,
         "ic_count": 249
@@ -111,7 +111,7 @@
       {
         "alpha": "academic_strev",
         "theme": "reversal",
-        "ic_mean": 0.01119,
+        "ic_mean": 0.011189,
         "ir": 0.0586,
         "ic_positive_ratio": 0.5083,
         "ic_count": 480
@@ -135,7 +135,7 @@
       {
         "alpha": "academic_corr_rewire",
         "theme": "volatility",
-        "ic_mean": -0.000819,
+        "ic_mean": -0.000821,
         "ir": -0.0059,
         "ic_positive_ratio": 0.5028,
         "ic_count": 362
@@ -156,7 +156,7 @@
         {
           "alpha": "academic_carhart_mom",
           "theme": "momentum",
-          "ic_mean": 0.028168,
+          "ic_mean": 0.028165,
           "ir": 0.1212,
           "ic_positive_ratio": 0.5863,
           "ic_count": 249
@@ -164,7 +164,7 @@
         {
           "alpha": "academic_strev",
           "theme": "reversal",
-          "ic_mean": 0.01119,
+          "ic_mean": 0.011189,
           "ir": 0.0586,
           "ic_positive_ratio": 0.5083,
           "ic_count": 480
@@ -188,7 +188,7 @@
         {
           "alpha": "academic_corr_rewire",
           "theme": "volatility",
-          "ic_mean": -0.000819,
+          "ic_mean": -0.000821,
           "ir": -0.0059,
           "ic_positive_ratio": 0.5028,
           "ic_count": 362
@@ -213,6 +213,12 @@
         "micro_score": -0.1633
       },
       {
+        "pair": "ARB/USD",
+        "profit_score": 8.3608,
+        "momentum": 1.5631,
+        "micro_score": 1.0782
+      },
+      {
         "pair": "NVDA",
         "profit_score": 7.8455,
         "momentum": 3.649,
@@ -225,10 +231,22 @@
         "micro_score": 1.0652
       },
       {
-        "pair": "ALGO/USD",
-        "profit_score": 5.3291,
-        "momentum": 2.4787,
-        "micro_score": 0.1239
+        "pair": "LINK/USD",
+        "profit_score": 6.556,
+        "momentum": 0.7237,
+        "micro_score": 1.0362
+      },
+      {
+        "pair": "ADA/USD",
+        "profit_score": 6.2955,
+        "momentum": 0.6026,
+        "micro_score": 1.0301
+      },
+      {
+        "pair": "DOGE/USD",
+        "profit_score": 6.2583,
+        "momentum": 0.5852,
+        "micro_score": 1.0293
       },
       {
         "pair": "META",
@@ -241,24 +259,6 @@
         "profit_score": 4.918,
         "momentum": 2.2874,
         "micro_score": 0.1144
-      },
-      {
-        "pair": "EURUSD",
-        "profit_score": 4.4184,
-        "momentum": -0.503,
-        "micro_score": 1.4748
-      },
-      {
-        "pair": "XAGUSD",
-        "profit_score": 3.6289,
-        "momentum": -0.6377,
-        "micro_score": 0.9681
-      },
-      {
-        "pair": "GOOGL",
-        "profit_score": 3.4031,
-        "momentum": 1.5829,
-        "micro_score": 0.0791
       }
     ],
     "scan_ic": {
@@ -270,7 +270,7 @@
     "historical_lessons": "HISTORICAL LESSONS (from 55 labelled outcomes, deduped; accuracy 44%):accuracy 44%): (1) SOL/USDT verdict accuracy is 33% over 18 labels - exclude it from new entries until accuracy recovers. Do not contradict these without new labelled evidence."
   },
   "lessons": {
-    "generated_at": "2026-12-20T12:40:13.426095+00:00",
+    "generated_at": "2026-12-20T16:06:42.495463+00:00",
     "overall": {
       "n": 55,
       "hits": 24,
