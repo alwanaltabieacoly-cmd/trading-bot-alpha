@@ -1,6 +1,6 @@
 {
-  "asof": "2026-12-24T07:00:00+00:00",
-  "generated_at": "2026-12-24T07:14:42.881184+00:00",
+  "asof": "2026-12-24T11:00:00+00:00",
+  "generated_at": "2026-12-24T11:52:38.005595+00:00",
   "source": "llm",
   "pairs": {
     "BTC/USDT": {
@@ -43,7 +43,7 @@
       "action": "block",
       "size": 0.0,
       "confidence": 0.5,
-      "rationale": "synthesizer: blocked (critic=block)"
+      "rationale": "synthesizer: blocked (analyst=block, critic=block)"
     },
     "MSFT": {
       "action": "block",
@@ -61,7 +61,7 @@
       "action": "block",
       "size": 0.0,
       "confidence": 0.5,
-      "rationale": "synthesizer: blocked (critic=block)"
+      "rationale": "synthesizer: blocked (analyst=block, critic=block)"
     },
     "EURUSD": {
       "action": "block",
@@ -85,15 +85,15 @@
       "action": "block",
       "size": 0.0,
       "confidence": 0.5,
-      "rationale": "synthesizer: blocked (critic=block)"
+      "rationale": "synthesizer: blocked (analyst=block, critic=block)"
     }
   },
   "vibe_factors": {
     "source": "vibe-trading alpha_bench",
-    "artifact": "/home/runner/work/trading-bot-alpha/trading-bot-alpha/research/reports/vibe/2026-12-17_0155_academic_sp500.txt",
-    "age_hours": 0.06,
-    "generated_at": "2026-12-24T07:10:55.065166+00:00",
-    "asof": "2026-12-17",
+    "artifact": "/home/runner/work/trading-bot-alpha/trading-bot-alpha/research/reports/vibe/2026-11-14_0144_academic_sp500.txt",
+    "age_hours": 0.08,
+    "generated_at": "2026-12-24T11:47:49.697443+00:00",
+    "asof": "2026-11-14",
     "zoo": "academic",
     "universe": "sp500",
     "period": "2024-2025",
@@ -103,41 +103,41 @@
       {
         "alpha": "academic_carhart_mom",
         "theme": "momentum",
-        "ic_mean": 0.028168,
-        "ir": 0.1212,
-        "ic_positive_ratio": 0.5863,
+        "ic_mean": 0.02834,
+        "ir": 0.1216,
+        "ic_positive_ratio": 0.5944,
         "ic_count": 249
       },
       {
         "alpha": "academic_strev",
         "theme": "reversal",
-        "ic_mean": 0.01119,
-        "ir": 0.0586,
+        "ic_mean": 0.011409,
+        "ir": 0.0597,
         "ic_positive_ratio": 0.5083,
         "ic_count": 480
       },
       {
         "alpha": "academic_cma",
         "theme": "quality",
-        "ic_mean": 0.002082,
-        "ir": 0.0251,
-        "ic_positive_ratio": 0.5366,
+        "ic_mean": 0.002379,
+        "ir": 0.0286,
+        "ic_positive_ratio": 0.5393,
         "ic_count": 382
       },
       {
         "alpha": "academic_high52w",
         "theme": "momentum",
-        "ic_mean": -0.000174,
-        "ir": -0.0008,
-        "ic_positive_ratio": 0.544,
+        "ic_mean": 0.000247,
+        "ir": 0.0011,
+        "ic_positive_ratio": 0.54,
         "ic_count": 250
       },
       {
         "alpha": "academic_corr_rewire",
         "theme": "volatility",
-        "ic_mean": -0.000819,
-        "ir": -0.0059,
-        "ic_positive_ratio": 0.5028,
+        "ic_mean": -0.000445,
+        "ir": -0.0032,
+        "ic_positive_ratio": 0.5138,
         "ic_count": 362
       }
     ],
@@ -156,41 +156,41 @@
         {
           "alpha": "academic_carhart_mom",
           "theme": "momentum",
-          "ic_mean": 0.028168,
-          "ir": 0.1212,
-          "ic_positive_ratio": 0.5863,
+          "ic_mean": 0.02834,
+          "ir": 0.1216,
+          "ic_positive_ratio": 0.5944,
           "ic_count": 249
         },
         {
           "alpha": "academic_strev",
           "theme": "reversal",
-          "ic_mean": 0.01119,
-          "ir": 0.0586,
+          "ic_mean": 0.011409,
+          "ir": 0.0597,
           "ic_positive_ratio": 0.5083,
           "ic_count": 480
         },
         {
           "alpha": "academic_cma",
           "theme": "quality",
-          "ic_mean": 0.002082,
-          "ir": 0.0251,
-          "ic_positive_ratio": 0.5366,
+          "ic_mean": 0.002379,
+          "ir": 0.0286,
+          "ic_positive_ratio": 0.5393,
           "ic_count": 382
         },
         {
           "alpha": "academic_high52w",
           "theme": "momentum",
-          "ic_mean": -0.000174,
-          "ir": -0.0008,
-          "ic_positive_ratio": 0.544,
+          "ic_mean": 0.000247,
+          "ir": 0.0011,
+          "ic_positive_ratio": 0.54,
           "ic_count": 250
         },
         {
           "alpha": "academic_corr_rewire",
           "theme": "volatility",
-          "ic_mean": -0.000819,
-          "ir": -0.0059,
-          "ic_positive_ratio": 0.5028,
+          "ic_mean": -0.000445,
+          "ir": -0.0032,
+          "ic_positive_ratio": 0.5138,
           "ic_count": 362
         }
       ],
@@ -201,22 +201,28 @@
     },
     "asset_scan": [
       {
+        "pair": "ARB/USD",
+        "profit_score": 9.6313,
+        "momentum": 2.1541,
+        "micro_score": 1.1077
+      },
+      {
         "pair": "AVGO",
         "profit_score": 8.4746,
         "momentum": 5.1045,
         "micro_score": -0.2448
       },
       {
-        "pair": "META",
-        "profit_score": 6.8793,
-        "momentum": 4.3625,
-        "micro_score": -0.2819
+        "pair": "EURUSD",
+        "profit_score": 4.9846,
+        "momentum": -0.2397,
+        "micro_score": 1.488
       },
       {
-        "pair": "EURUSD",
-        "profit_score": 4.958,
-        "momentum": -0.2521,
-        "micro_score": 1.4874
+        "pair": "META",
+        "profit_score": 4.7946,
+        "momentum": 3.3929,
+        "micro_score": -0.3304
       },
       {
         "pair": "TSLA",
@@ -237,28 +243,22 @@
         "micro_score": 0.0836
       },
       {
-        "pair": "AMD",
-        "profit_score": 3.044,
-        "momentum": 1.4158,
-        "micro_score": 0.0708
+        "pair": "SAND/USD",
+        "profit_score": 3.3968,
+        "momentum": 1.5799,
+        "micro_score": 0.079
       },
       {
-        "pair": "OP/USD",
-        "profit_score": 2.633,
-        "momentum": 1.2247,
-        "micro_score": 0.0612
+        "pair": "NEAR/USD",
+        "profit_score": 3.2934,
+        "momentum": 1.5318,
+        "micro_score": 0.0766
       },
       {
-        "pair": "NVDA",
-        "profit_score": 2.6279,
-        "momentum": 1.2223,
-        "micro_score": 0.0611
-      },
-      {
-        "pair": "AMZN",
-        "profit_score": 2.5994,
-        "momentum": 2.3718,
-        "micro_score": -0.3814
+        "pair": "APT/USD",
+        "profit_score": 3.2899,
+        "momentum": 1.5302,
+        "micro_score": 0.0765
       }
     ],
     "scan_ic": {
@@ -270,7 +270,7 @@
     "historical_lessons": "HISTORICAL LESSONS (from 55 labelled outcomes, deduped; accuracy 44%):accuracy 44%): (1) SOL/USDT verdict accuracy is 33% over 18 labels - exclude it from new entries until accuracy recovers. Do not contradict these without new labelled evidence."
   },
   "lessons": {
-    "generated_at": "2026-12-24T07:14:42.880826+00:00",
+    "generated_at": "2026-12-24T11:52:38.005203+00:00",
     "overall": {
       "n": 55,
       "hits": 24,
