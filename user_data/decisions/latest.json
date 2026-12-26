@@ -1,6 +1,6 @@
 {
-  "asof": "2026-12-26T11:00:00+00:00",
-  "generated_at": "2026-12-26T11:52:59.231198+00:00",
+  "asof": "2026-12-26T12:00:00+00:00",
+  "generated_at": "2026-12-26T12:52:45.407297+00:00",
   "source": "llm",
   "pairs": {
     "BTC/USDT": {
@@ -92,7 +92,7 @@
     "source": "vibe-trading alpha_bench",
     "artifact": "/home/runner/work/trading-bot-alpha/trading-bot-alpha/research/reports/vibe/2026-12-26_0143_academic_sp500.txt",
     "age_hours": 0.08,
-    "generated_at": "2026-12-26T11:47:58.623473+00:00",
+    "generated_at": "2026-12-26T12:47:57.295478+00:00",
     "asof": "2026-12-26",
     "zoo": "academic",
     "universe": "sp500",
@@ -219,22 +219,16 @@
         "micro_score": -0.3082
       },
       {
-        "pair": "ALGO/USD",
-        "profit_score": 5.0396,
-        "momentum": -0.9118,
-        "micro_score": 1.4544
-      },
-      {
         "pair": "EURUSD",
         "profit_score": 4.8423,
         "momentum": -0.3059,
         "micro_score": 1.4847
       },
       {
-        "pair": "BCH/USD",
-        "profit_score": 4.734,
-        "momentum": -0.1237,
-        "micro_score": 0.9938
+        "pair": "ALGO/USD",
+        "profit_score": 4.8375,
+        "momentum": -1.0058,
+        "micro_score": 1.4497
       },
       {
         "pair": "GBPUSD",
@@ -259,18 +253,24 @@
         "profit_score": 3.6965,
         "momentum": 2.8821,
         "micro_score": -0.3559
+      },
+      {
+        "pair": "GOOGL",
+        "profit_score": 3.3001,
+        "momentum": 1.535,
+        "micro_score": 0.0767
       }
     ],
     "scan_ic": {
       "crypto": "no-evidence",
       "equity": "no-evidence",
-      "forex": "weak"
+      "forex": "no-evidence"
     },
     "scan_ic_note": "scan_ic is the measured information coefficient of the scan score. Use the score only as descriptive context; never treat a positive score as evidence of an edge unless the verdict is 'predictive'.",
     "historical_lessons": "HISTORICAL LESSONS (from 55 labelled outcomes, deduped; accuracy 44%):accuracy 44%): (1) SOL/USDT verdict accuracy is 33% over 18 labels - exclude it from new entries until accuracy recovers. Do not contradict these without new labelled evidence."
   },
   "lessons": {
-    "generated_at": "2026-12-26T11:52:59.230815+00:00",
+    "generated_at": "2026-12-26T12:52:45.406906+00:00",
     "overall": {
       "n": 55,
       "hits": 24,
