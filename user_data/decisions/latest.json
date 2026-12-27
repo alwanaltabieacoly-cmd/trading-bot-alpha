@@ -1,6 +1,6 @@
 {
-  "asof": "2026-12-27T06:00:00+00:00",
-  "generated_at": "2026-12-27T06:59:50.785922+00:00",
+  "asof": "2026-12-27T15:00:00+00:00",
+  "generated_at": "2026-12-27T15:39:40.552531+00:00",
   "source": "llm",
   "pairs": {
     "BTC/USDT": {
@@ -43,7 +43,7 @@
       "action": "block",
       "size": 0.0,
       "confidence": 0.5,
-      "rationale": "synthesizer: blocked (analyst=block, critic=block)"
+      "rationale": "synthesizer: blocked (critic=block)"
     },
     "MSFT": {
       "action": "block",
@@ -61,7 +61,7 @@
       "action": "block",
       "size": 0.0,
       "confidence": 0.5,
-      "rationale": "synthesizer: blocked (analyst=block, critic=block)"
+      "rationale": "synthesizer: blocked (critic=block)"
     },
     "EURUSD": {
       "action": "block",
@@ -85,14 +85,14 @@
       "action": "block",
       "size": 0.0,
       "confidence": 0.5,
-      "rationale": "synthesizer: blocked (analyst=block, critic=block)"
+      "rationale": "synthesizer: blocked (critic=block)"
     }
   },
   "vibe_factors": {
     "source": "vibe-trading alpha_bench",
     "artifact": "/home/runner/work/trading-bot-alpha/trading-bot-alpha/research/reports/vibe/2026-12-26_0143_academic_sp500.txt",
-    "age_hours": 0.06,
-    "generated_at": "2026-12-27T06:56:04.112903+00:00",
+    "age_hours": 0.09,
+    "generated_at": "2026-12-27T15:34:02.820431+00:00",
     "asof": "2026-12-26",
     "zoo": "academic",
     "universe": "sp500",
@@ -151,7 +151,7 @@
       "zoo": "academic",
       "universe": "sp500",
       "period": "2024-2025",
-      "age_hours": 0.03,
+      "age_hours": 0.04,
       "top": [
         {
           "alpha": "academic_carhart_mom",
@@ -219,6 +219,12 @@
         "micro_score": -0.3082
       },
       {
+        "pair": "BCH/USD",
+        "profit_score": 5.6788,
+        "momentum": 0.3157,
+        "micro_score": 1.0158
+      },
+      {
         "pair": "EURUSD",
         "profit_score": 4.8423,
         "momentum": -0.3059,
@@ -229,12 +235,6 @@
         "profit_score": 4.4652,
         "momentum": 3.2396,
         "micro_score": -0.338
-      },
-      {
-        "pair": "ALGO/USD",
-        "profit_score": 4.2432,
-        "momentum": -0.1194,
-        "micro_score": 0.994
       },
       {
         "pair": "TSLA",
@@ -270,7 +270,7 @@
     "historical_lessons": "HISTORICAL LESSONS (from 55 labelled outcomes, deduped; accuracy 44%):accuracy 44%): (1) SOL/USDT verdict accuracy is 33% over 18 labels - exclude it from new entries until accuracy recovers. Do not contradict these without new labelled evidence."
   },
   "lessons": {
-    "generated_at": "2026-12-27T06:59:50.785669+00:00",
+    "generated_at": "2026-12-27T15:39:40.552094+00:00",
     "overall": {
       "n": 55,
       "hits": 24,
