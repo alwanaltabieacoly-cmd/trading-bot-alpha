@@ -1,6 +1,6 @@
 {
-  "asof": "2026-12-30T03:00:00+00:00",
-  "generated_at": "2026-12-30T03:24:17.469832+00:00",
+  "asof": "2026-12-30T06:00:00+00:00",
+  "generated_at": "2026-12-30T06:40:48.398439+00:00",
   "source": "llm",
   "pairs": {
     "BTC/USDT": {
@@ -43,7 +43,7 @@
       "action": "block",
       "size": 0.0,
       "confidence": 0.5,
-      "rationale": "synthesizer: blocked (critic=block)"
+      "rationale": "synthesizer: blocked (analyst=block, critic=block)"
     },
     "MSFT": {
       "action": "block",
@@ -61,7 +61,7 @@
       "action": "block",
       "size": 0.0,
       "confidence": 0.5,
-      "rationale": "synthesizer: blocked (critic=block)"
+      "rationale": "synthesizer: blocked (analyst=block, critic=block)"
     },
     "EURUSD": {
       "action": "block",
@@ -85,14 +85,14 @@
       "action": "block",
       "size": 0.0,
       "confidence": 0.5,
-      "rationale": "synthesizer: blocked (critic=block)"
+      "rationale": "synthesizer: blocked (analyst=block, critic=block)"
     }
   },
   "vibe_factors": {
     "source": "vibe-trading alpha_bench",
     "artifact": "/home/runner/work/trading-bot-alpha/trading-bot-alpha/research/reports/vibe/2026-12-17_0155_academic_sp500.txt",
     "age_hours": 0.08,
-    "generated_at": "2026-12-30T03:19:13.914029+00:00",
+    "generated_at": "2026-12-30T06:36:13.528031+00:00",
     "asof": "2026-12-17",
     "zoo": "academic",
     "universe": "sp500",
@@ -202,63 +202,63 @@
     "asset_scan": [
       {
         "pair": "AMD",
-        "profit_score": 8.5465,
-        "momentum": 1.8821,
-        "micro_score": 1.0941
+        "profit_score": 6.7845,
+        "momentum": 1.0626,
+        "micro_score": 1.0531
+      },
+      {
+        "pair": "UNI/USD",
+        "profit_score": 6.7491,
+        "momentum": 0.8135,
+        "micro_score": 1.0407
       },
       {
         "pair": "NVDA",
-        "profit_score": 7.5221,
-        "momentum": 1.4056,
-        "micro_score": 1.0703
-      },
-      {
-        "pair": "AVGO",
-        "profit_score": 6.1238,
-        "momentum": 4.011,
-        "micro_score": -0.2994
-      },
-      {
-        "pair": "META",
-        "profit_score": 3.7633,
-        "momentum": 1.7504,
-        "micro_score": 0.0875
-      },
-      {
-        "pair": "NFLX",
-        "profit_score": 3.6556,
-        "momentum": 1.7003,
-        "micro_score": 0.085
-      },
-      {
-        "pair": "GOOGL",
-        "profit_score": 2.7581,
-        "momentum": 1.2829,
-        "micro_score": 0.0641
+        "profit_score": 5.5781,
+        "momentum": 0.5014,
+        "micro_score": 1.0251
       },
       {
         "pair": "GBPUSD",
-        "profit_score": 2.5338,
-        "momentum": -0.2169,
-        "micro_score": 0.9892
-      },
-      {
-        "pair": "FIL/USD",
-        "profit_score": 2.3644,
-        "momentum": 1.0997,
-        "micro_score": 0.055
+        "profit_score": 4.8822,
+        "momentum": -0.2873,
+        "micro_score": 1.4856
       },
       {
         "pair": "EURUSD",
-        "profit_score": 1.8683,
-        "momentum": -0.2938,
-        "micro_score": 0.4853
+        "profit_score": 4.6879,
+        "momentum": -0.3777,
+        "micro_score": 1.4811
       },
       {
-        "pair": "XAUUSD",
-        "profit_score": 1.6089,
-        "momentum": -0.4145,
-        "micro_score": 0.4793
+        "pair": "NEAR/USD",
+        "profit_score": 4.1241,
+        "momentum": 1.9182,
+        "micro_score": 0.0959
+      },
+      {
+        "pair": "FIL/USD",
+        "profit_score": 3.0303,
+        "momentum": 1.4094,
+        "micro_score": 0.0705
+      },
+      {
+        "pair": "META",
+        "profit_score": 2.9987,
+        "momentum": 1.3948,
+        "micro_score": 0.0697
+      },
+      {
+        "pair": "AVGO",
+        "profit_score": 2.9121,
+        "momentum": 2.5172,
+        "micro_score": -0.3741
+      },
+      {
+        "pair": "ALGO/USD",
+        "profit_score": 2.7198,
+        "momentum": 2.3115,
+        "micro_score": -0.3844
       }
     ],
     "scan_ic": {
@@ -270,7 +270,7 @@
     "historical_lessons": "HISTORICAL LESSONS (from 55 labelled outcomes, deduped; accuracy 44%):accuracy 44%): (1) SOL/USDT verdict accuracy is 33% over 18 labels - exclude it from new entries until accuracy recovers. Do not contradict these without new labelled evidence."
   },
   "lessons": {
-    "generated_at": "2026-12-30T03:24:17.469432+00:00",
+    "generated_at": "2026-12-30T06:40:48.398102+00:00",
     "overall": {
       "n": 55,
       "hits": 24,
