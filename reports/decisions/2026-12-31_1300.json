@@ -1,0 +1,1449 @@
+{
+  "asof": "2026-12-31T13:00:00+00:00",
+  "generated_at": "2026-12-31T13:03:32.619274+00:00",
+  "pairs": [
+    "BTC/USDT",
+    "ETH/USDT",
+    "SOL/USDT",
+    "BNB/USDT",
+    "XRP/USDT",
+    "ADA/USDT",
+    "AAPL",
+    "MSFT",
+    "NVDA",
+    "AMZN",
+    "EURUSD",
+    "XAUUSD",
+    "GBPUSD",
+    "USDJPY"
+  ],
+  "live_orderbook": false,
+  "use_llm": true,
+  "anonymize": false,
+  "inputs": {
+    "market": {
+      "asof": "2026-12-31T13:00:00+00:00",
+      "live_orderbook": false,
+      "pairs": {
+        "BTC/USDT": {
+          "timeframes": {
+            "1m": {
+              "available": false
+            },
+            "5m": {
+              "available": false
+            },
+            "15m": {
+              "available": false
+            },
+            "1h": {
+              "available": false
+            },
+            "4h": {
+              "available": true,
+              "close": 50953.6,
+              "ema50": 48774.111395,
+              "ema200": 51082.379398,
+              "ema50_slope": 0.951541,
+              "dist_to_high20_pct": -1.394125,
+              "dist_to_low20_pct": 6.985817,
+              "atr_pct_14": 1.586527,
+              "volume_z_48": -1.661722,
+              "regime": "bear"
+            },
+            "1d": {
+              "available": true,
+              "close": 50936.7,
+              "ema50": 54403.499304,
+              "ema200": 67109.257273,
+              "ema50_slope": -1.962781,
+              "dist_to_high20_pct": -1.42683,
+              "dist_to_low20_pct": 19.827657,
+              "atr_pct_14": 4.232536,
+              "volume_z_48": -1.918881,
+              "regime": "bear"
+            }
+          }
+        },
+        "ETH/USDT": {
+          "timeframes": {
+            "1m": {
+              "available": false
+            },
+            "5m": {
+              "available": false
+            },
+            "15m": {
+              "available": false
+            },
+            "1h": {
+              "available": false
+            },
+            "4h": {
+              "available": true,
+              "close": 1637.71,
+              "ema50": 1565.303919,
+              "ema200": 1585.50496,
+              "ema50_slope": 0.958503,
+              "dist_to_high20_pct": -1.210655,
+              "dist_to_low20_pct": 7.548793,
+              "atr_pct_14": 1.707567,
+              "volume_z_48": -1.636054,
+              "regime": "range"
+            },
+            "1d": {
+              "available": true,
+              "close": 1637.45,
+              "ema50": 1663.812656,
+              "ema200": 2022.160469,
+              "ema50_slope": -1.02927,
+              "dist_to_high20_pct": -1.226339,
+              "dist_to_low20_pct": 25.550137,
+              "atr_pct_14": 4.633468,
+              "volume_z_48": -1.321709,
+              "regime": "bear"
+            }
+          }
+        },
+        "SOL/USDT": {
+          "timeframes": {
+            "1m": {
+              "available": false
+            },
+            "5m": {
+              "available": false
+            },
+            "15m": {
+              "available": false
+            },
+            "1h": {
+              "available": false
+            },
+            "4h": {
+              "available": true,
+              "close": 62.17,
+              "ema50": 59.869446,
+              "ema200": 62.858681,
+              "ema50_slope": 0.500062,
+              "dist_to_high20_pct": -0.336646,
+              "dist_to_low20_pct": 6.528444,
+              "atr_pct_14": 1.85666,
+              "volume_z_48": -0.920208,
+              "regime": "bear"
+            },
+            "1d": {
+              "available": true,
+              "close": 62.17,
+              "ema50": 66.9347,
+              "ema200": 84.175993,
+              "ema50_slope": -2.11714,
+              "dist_to_high20_pct": -0.813657,
+              "dist_to_low20_pct": 17.412653,
+              "atr_pct_14": 4.561226,
+              "volume_z_48": -0.894012,
+              "regime": "bear"
+            }
+          }
+        },
+        "BNB/USDT": {
+          "timeframes": {
+            "1m": {
+              "available": false
+            },
+            "5m": {
+              "available": false
+            },
+            "15m": {
+              "available": false
+            },
+            "1h": {
+              "available": false
+            },
+            "4h": {
+              "available": true,
+              "close": 463.65,
+              "ema50": 458.918797,
+              "ema200": 482.94412,
+              "ema50_slope": 0.0524,
+              "dist_to_high20_pct": -1.951869,
+              "dist_to_low20_pct": 2.706953,
+              "atr_pct_14": 1.122306,
+              "volume_z_48": 1.296891,
+              "regime": "bear"
+            },
+            "1d": {
+              "available": true,
+              "close": 463.5,
+              "ema50": 511.87481,
+              "ema200": 616.655422,
+              "ema50_slope": -2.079206,
+              "dist_to_high20_pct": -2.591262,
+              "dist_to_low20_pct": 11.386139,
+              "atr_pct_14": 3.509323,
+              "volume_z_48": -0.82728,
+              "regime": "bear"
+            }
+          }
+        },
+        "XRP/USDT": {
+          "timeframes": {
+            "1m": {
+              "available": false
+            },
+            "5m": {
+              "available": false
+            },
+            "15m": {
+              "available": false
+            },
+            "1h": {
+              "available": false
+            },
+            "4h": {
+              "available": true,
+              "close": 0.758,
+              "ema50": 0.774068,
+              "ema200": 0.826225,
+              "ema50_slope": -0.598585,
+              "dist_to_high20_pct": -6.385081,
+              "dist_to_low20_pct": 2.460124,
+              "atr_pct_14": 1.479457,
+              "volume_z_48": 0.209291,
+              "regime": "bear"
+            },
+            "1d": {
+              "available": true,
+              "close": 0.7581,
+              "ema50": 0.879716,
+              "ema200": 1.150962,
+              "ema50_slope": -2.58995,
+              "dist_to_high20_pct": -8.98067,
+              "dist_to_low20_pct": 5.998322,
+              "atr_pct_14": 4.772269,
+              "volume_z_48": -0.694787,
+              "regime": "bear"
+            }
+          }
+        },
+        "ADA/USDT": {
+          "timeframes": {
+            "1m": {
+              "available": false
+            },
+            "5m": {
+              "available": false
+            },
+            "15m": {
+              "available": false
+            },
+            "1h": {
+              "available": false
+            },
+            "4h": {
+              "available": true,
+              "close": 0.130214,
+              "ema50": 0.126179,
+              "ema200": 0.133427,
+              "ema50_slope": 0.505583,
+              "dist_to_high20_pct": -0.915407,
+              "dist_to_low20_pct": 7.672717,
+              "atr_pct_14": 1.964184,
+              "volume_z_48": -1.115552,
+              "regime": "bear"
+            },
+            "1d": {
+              "available": false
+            }
+          }
+        },
+        "AAPL": {
+          "timeframes": {
+            "1m": {
+              "available": false
+            },
+            "5m": {
+              "available": false
+            },
+            "15m": {
+              "available": false
+            },
+            "1h": {
+              "available": false
+            },
+            "4h": {
+              "available": false
+            },
+            "1d": {
+              "available": true,
+              "close": 348.220001,
+              "ema50": 331.007387,
+              "ema200": 300.540002,
+              "ema50_slope": 0.857007,
+              "dist_to_high20_pct": -0.040184,
+              "dist_to_low20_pct": 6.878243,
+              "atr_pct_14": 1.747049,
+              "volume_z_48": 0.544014,
+              "regime": "bull"
+            }
+          }
+        },
+        "MSFT": {
+          "timeframes": {
+            "1m": {
+              "available": false
+            },
+            "5m": {
+              "available": false
+            },
+            "15m": {
+              "available": false
+            },
+            "1h": {
+              "available": false
+            },
+            "4h": {
+              "available": false
+            },
+            "1d": {
+              "available": true,
+              "close": 462.170013,
+              "ema50": 478.101827,
+              "ema200": 469.816433,
+              "ema50_slope": -0.698825,
+              "dist_to_high20_pct": -3.356193,
+              "dist_to_low20_pct": 10.390044,
+              "atr_pct_14": 2.415312,
+              "volume_z_48": -1.127172,
+              "regime": "range"
+            }
+          }
+        },
+        "NVDA": {
+          "timeframes": {
+            "1m": {
+              "available": false
+            },
+            "5m": {
+              "available": false
+            },
+            "15m": {
+              "available": false
+            },
+            "1h": {
+              "available": false
+            },
+            "4h": {
+              "available": false
+            },
+            "1d": {
+              "available": true,
+              "close": 136.669998,
+              "ema50": 158.813727,
+              "ema200": 187.849785,
+              "ema50_slope": -2.533339,
+              "dist_to_high20_pct": -10.923545,
+              "dist_to_low20_pct": 15.577165,
+              "atr_pct_14": 4.722009,
+              "volume_z_48": -0.754304,
+              "regime": "bear"
+            }
+          }
+        },
+        "AMZN": {
+          "timeframes": {
+            "1m": {
+              "available": false
+            },
+            "5m": {
+              "available": false
+            },
+            "15m": {
+              "available": false
+            },
+            "1h": {
+              "available": false
+            },
+            "4h": {
+              "available": false
+            },
+            "1d": {
+              "available": true,
+              "close": 271.839996,
+              "ema50": 260.234819,
+              "ema200": 251.411063,
+              "ema50_slope": 1.136307,
+              "dist_to_high20_pct": -1.3643,
+              "dist_to_low20_pct": 10.702068,
+              "atr_pct_14": 2.098923,
+              "volume_z_48": -0.985566,
+              "regime": "bull"
+            }
+          }
+        },
+        "EURUSD": {
+          "timeframes": {
+            "1m": {
+              "available": false
+            },
+            "5m": {
+              "available": false
+            },
+            "15m": {
+              "available": false
+            },
+            "1h": {
+              "available": false
+            },
+            "4h": {
+              "available": false
+            },
+            "1d": {
+              "available": true,
+              "close": 1.05921,
+              "ema50": 1.09162,
+              "ema200": 1.128588,
+              "ema50_slope": -0.532799,
+              "dist_to_high20_pct": -2.775122,
+              "dist_to_low20_pct": 0.285983,
+              "atr_pct_14": 0.63695,
+              "volume_z_48": null,
+              "regime": "bear"
+            }
+          }
+        },
+        "XAUUSD": {
+          "timeframes": {
+            "1m": {
+              "available": false
+            },
+            "5m": {
+              "available": false
+            },
+            "15m": {
+              "available": false
+            },
+            "1h": {
+              "available": false
+            },
+            "4h": {
+              "available": false
+            },
+            "1d": {
+              "available": true,
+              "close": 3567.0,
+              "ema50": 3797.747556,
+              "ema200": 4146.703327,
+              "ema50_slope": -1.247359,
+              "dist_to_high20_pct": -8.095433,
+              "dist_to_low20_pct": null,
+              "atr_pct_14": 9.157355,
+              "volume_z_48": -2.599988,
+              "regime": "bear"
+            }
+          }
+        },
+        "GBPUSD": {
+          "timeframes": {
+            "1m": {
+              "available": false
+            },
+            "5m": {
+              "available": false
+            },
+            "15m": {
+              "available": false
+            },
+            "1h": {
+              "available": false
+            },
+            "4h": {
+              "available": false
+            },
+            "1d": {
+              "available": true,
+              "close": 1.271456,
+              "ema50": 1.302708,
+              "ema200": 1.325969,
+              "ema50_slope": -0.466791,
+              "dist_to_high20_pct": -2.657338,
+              "dist_to_low20_pct": 0.408138,
+              "atr_pct_14": 0.632282,
+              "volume_z_48": null,
+              "regime": "bear"
+            }
+          }
+        },
+        "USDJPY": {
+          "timeframes": {
+            "1m": {
+              "available": false
+            },
+            "5m": {
+              "available": false
+            },
+            "15m": {
+              "available": false
+            },
+            "1h": {
+              "available": false
+            },
+            "4h": {
+              "available": false
+            },
+            "1d": {
+              "available": true,
+              "close": 162.557007,
+              "ema50": 160.342682,
+              "ema200": 159.043006,
+              "ema50_slope": 0.276153,
+              "dist_to_high20_pct": -0.212392,
+              "dist_to_low20_pct": 1.50487,
+              "atr_pct_14": 0.436112,
+              "volume_z_48": null,
+              "regime": "bull"
+            }
+          }
+        }
+      }
+    },
+    "news": {
+      "asof": "2026-12-31T13:00:00+00:00",
+      "fng": {
+        "value": 19,
+        "classification": "Extreme Fear",
+        "date": "2026-12-31",
+        "source": "sqlite"
+      },
+      "fng_7d_change": 6,
+      "gdelt": {
+        "bitcoin": {
+          "tone_24h": null,
+          "tone_7d": -1.132752,
+          "n_24h": 0,
+          "n_7d": 85
+        },
+        "ethereum": {
+          "tone_24h": null,
+          "tone_7d": null,
+          "n_24h": 0,
+          "n_7d": 0
+        }
+      },
+      "reddit": null
+    },
+    "session": {
+      "asof": "2026-12-31T13:00:00+00:00",
+      "current_weekday": "Thursday",
+      "current_session": [
+        "london",
+        "ny"
+      ],
+      "pairs": {
+        "BTC/USDT": {
+          "available": false
+        },
+        "ETH/USDT": {
+          "available": false
+        },
+        "SOL/USDT": {
+          "available": false
+        },
+        "BNB/USDT": {
+          "available": false
+        },
+        "XRP/USDT": {
+          "available": false
+        },
+        "ADA/USDT": {
+          "available": false
+        },
+        "AAPL": {
+          "available": false
+        },
+        "MSFT": {
+          "available": false
+        },
+        "NVDA": {
+          "available": false
+        },
+        "AMZN": {
+          "available": false
+        },
+        "EURUSD": {
+          "available": false
+        },
+        "XAUUSD": {
+          "available": false
+        },
+        "GBPUSD": {
+          "available": false
+        },
+        "USDJPY": {
+          "available": false
+        }
+      }
+    },
+    "risk": {
+      "asof": "2026-12-31T13:00:00+00:00",
+      "btc": {
+        "available": true,
+        "close": 50936.7,
+        "ema200": 67109.257273,
+        "below_ema200": true
+      },
+      "account": null,
+      "drawdown": null,
+      "size_cap": 0.5,
+      "reasons": [
+        "BTC below EMA200"
+      ]
+    }
+  },
+  "prompts": [
+    "You are a risk veto layer for a crypto spot trading bot (Bybit, USDT pairs). Every number below is precomputed by deterministic Python agents; your job is only to interpret them. You may only ALLOW or BLOCK entries per pair and optionally shrink the position size. You can never place, modify or close orders. When in doubt, block. If an EVIDENCE block is present, your rationale must cite at least one alpha factor or asset-scan number from it verbatim; never invent a number that is not in DATA or EVIDENCE. Respond with ONLY one JSON object and nothing else, no prose and no code fences, using exactly this schema: {\"pairs\": {\"<PAIR>\": {\"action\": \"allow\" or \"block\", \"size\": <0.0-1.0>, \"confidence\": <0.0-1.0>, \"rationale\": \"<short text>\"}}, \"followups\": [\"<question>\", \"...\"]}. Include one entry for every requested pair. size is a fraction of the normal stake. followups may be an empty list if no further data is needed.\nDATA: {\"asof\": \"2026-12-31T13:00:00+00:00\", \"pairs\": [\"BTC/USDT\", \"ETH/USDT\", \"SOL/USDT\", \"BNB/USDT\", \"XRP/USDT\", \"ADA/USDT\", \"AAPL\", \"MSFT\", \"NVDA\", \"AMZN\", \"EURUSD\", \"XAUUSD\", \"GBPUSD\", \"USDJPY\"], \"market\": {\"asof\": \"2026-12-31T13:00:00+00:00\", \"live_orderbook\": false, \"pairs\": {\"BTC/USDT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": true, \"close\": 50953.6, \"ema50\": 48774.111395, \"ema200\": 51082.379398, \"ema50_slope\": 0.951541, \"dist_to_high20_pct\": -1.394125, \"dist_to_low20_pct\": 6.985817, \"atr_pct_14\": 1.586527, \"volume_z_48\": -1.661722, \"regime\": \"bear\"}, \"1d\": {\"available\": true, \"close\": 50936.7, \"ema50\": 54403.499304, \"ema200\": 67109.257273, \"ema50_slope\": -1.962781, \"dist_to_high20_pct\": -1.42683, \"dist_to_low20_pct\": 19.827657, \"atr_pct_14\": 4.232536, \"volume_z_48\": -1.918881, \"regime\": \"bear\"}}}, \"ETH/USDT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": true, \"close\": 1637.71, \"ema50\": 1565.303919, \"ema200\": 1585.50496, \"ema50_slope\": 0.958503, \"dist_to_high20_pct\": -1.210655, \"dist_to_low20_pct\": 7.548793, \"atr_pct_14\": 1.707567, \"volume_z_48\": -1.636054, \"regime\": \"range\"}, \"1d\": {\"available\": true, \"close\": 1637.45, \"ema50\": 1663.812656, \"ema200\": 2022.160469, \"ema50_slope\": -1.02927, \"dist_to_high20_pct\": -1.226339, \"dist_to_low20_pct\": 25.550137, \"atr_pct_14\": 4.633468, \"volume_z_48\": -1.321709, \"regime\": \"bear\"}}}, \"SOL/USDT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": true, \"close\": 62.17, \"ema50\": 59.869446, \"ema200\": 62.858681, \"ema50_slope\": 0.500062, \"dist_to_high20_pct\": -0.336646, \"dist_to_low20_pct\": 6.528444, \"atr_pct_14\": 1.85666, \"volume_z_48\": -0.920208, \"regime\": \"bear\"}, \"1d\": {\"available\": true, \"close\": 62.17, \"ema50\": 66.9347, \"ema200\": 84.175993, \"ema50_slope\": -2.11714, \"dist_to_high20_pct\": -0.813657, \"dist_to_low20_pct\": 17.412653, \"atr_pct_14\": 4.561226, \"volume_z_48\": -0.894012, \"regime\": \"bear\"}}}, \"BNB/USDT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": true, \"close\": 463.65, \"ema50\": 458.918797, \"ema200\": 482.94412, \"ema50_slope\": 0.0524, \"dist_to_high20_pct\": -1.951869, \"dist_to_low20_pct\": 2.706953, \"atr_pct_14\": 1.122306, \"volume_z_48\": 1.296891, \"regime\": \"bear\"}, \"1d\": {\"available\": true, \"close\": 463.5, \"ema50\": 511.87481, \"ema200\": 616.655422, \"ema50_slope\": -2.079206, \"dist_to_high20_pct\": -2.591262, \"dist_to_low20_pct\": 11.386139, \"atr_pct_14\": 3.509323, \"volume_z_48\": -0.82728, \"regime\": \"bear\"}}}, \"XRP/USDT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": true, \"close\": 0.758, \"ema50\": 0.774068, \"ema200\": 0.826225, \"ema50_slope\": -0.598585, \"dist_to_high20_pct\": -6.385081, \"dist_to_low20_pct\": 2.460124, \"atr_pct_14\": 1.479457, \"volume_z_48\": 0.209291, \"regime\": \"bear\"}, \"1d\": {\"available\": true, \"close\": 0.7581, \"ema50\": 0.879716, \"ema200\": 1.150962, \"ema50_slope\": -2.58995, \"dist_to_high20_pct\": -8.98067, \"dist_to_low20_pct\": 5.998322, \"atr_pct_14\": 4.772269, \"volume_z_48\": -0.694787, \"regime\": \"bear\"}}}, \"ADA/USDT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": true, \"close\": 0.130214, \"ema50\": 0.126179, \"ema200\": 0.133427, \"ema50_slope\": 0.505583, \"dist_to_high20_pct\": -0.915407, \"dist_to_low20_pct\": 7.672717, \"atr_pct_14\": 1.964184, \"volume_z_48\": -1.115552, \"regime\": \"bear\"}, \"1d\": {\"available\": false}}}, \"AAPL\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 348.220001, \"ema50\": 331.007387, \"ema200\": 300.540002, \"ema50_slope\": 0.857007, \"dist_to_high20_pct\": -0.040184, \"dist_to_low20_pct\": 6.878243, \"atr_pct_14\": 1.747049, \"volume_z_48\": 0.544014, \"regime\": \"bull\"}}}, \"MSFT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 462.170013, \"ema50\": 478.101827, \"ema200\": 469.816433, \"ema50_slope\": -0.698825, \"dist_to_high20_pct\": -3.356193, \"dist_to_low20_pct\": 10.390044, \"atr_pct_14\": 2.415312, \"volume_z_48\": -1.127172, \"regime\": \"range\"}}}, \"NVDA\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 136.669998, \"ema50\": 158.813727, \"ema200\": 187.849785, \"ema50_slope\": -2.533339, \"dist_to_high20_pct\": -10.923545, \"dist_to_low20_pct\": 15.577165, \"atr_pct_14\": 4.722009, \"volume_z_48\": -0.754304, \"regime\": \"bear\"}}}, \"AMZN\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 271.839996, \"ema50\": 260.234819, \"ema200\": 251.411063, \"ema50_slope\": 1.136307, \"dist_to_high20_pct\": -1.3643, \"dist_to_low20_pct\": 10.702068, \"atr_pct_14\": 2.098923, \"volume_z_48\": -0.985566, \"regime\": \"bull\"}}}, \"EURUSD\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 1.05921, \"ema50\": 1.09162, \"ema200\": 1.128588, \"ema50_slope\": -0.532799, \"dist_to_high20_pct\": -2.775122, \"dist_to_low20_pct\": 0.285983, \"atr_pct_14\": 0.63695, \"volume_z_48\": null, \"regime\": \"bear\"}}}, \"XAUUSD\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 3567.0, \"ema50\": 3797.747556, \"ema200\": 4146.703327, \"ema50_slope\": -1.247359, \"dist_to_high20_pct\": -8.095433, \"dist_to_low20_pct\": null, \"atr_pct_14\": 9.157355, \"volume_z_48\": -2.599988, \"regime\": \"bear\"}}}, \"GBPUSD\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 1.271456, \"ema50\": 1.302708, \"ema200\": 1.325969, \"ema50_slope\": -0.466791, \"dist_to_high20_pct\": -2.657338, \"dist_to_low20_pct\": 0.408138, \"atr_pct_14\": 0.632282, \"volume_z_48\": null, \"regime\": \"bear\"}}}, \"USDJPY\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 162.557007, \"ema50\": 160.342682, \"ema200\": 159.043006, \"ema50_slope\": 0.276153, \"dist_to_high20_pct\": -0.212392, \"dist_to_low20_pct\": 1.50487, \"atr_pct_14\": 0.436112, \"volume_z_48\": null, \"regime\": \"bull\"}}}}}, \"news\": {\"asof\": \"2026-12-31T13:00:00+00:00\", \"fng\": {\"value\": 19, \"classification\": \"Extreme Fear\", \"date\": \"2026-12-31\", \"source\": \"sqlite\"}, \"fng_7d_change\": 6, \"gdelt\": {\"bitcoin\": {\"tone_24h\": null, \"tone_7d\": -1.132752, \"n_24h\": 0, \"n_7d\": 85}, \"ethereum\": {\"tone_24h\": null, \"tone_7d\": null, \"n_24h\": 0, \"n_7d\": 0}}, \"reddit\": null}, \"session\": {\"asof\": \"2026-12-31T13:00:00+00:00\", \"current_weekday\": \"Thursday\", \"current_session\": [\"london\", \"ny\"], \"pairs\": {\"BTC/USDT\": {\"available\": false}, \"ETH/USDT\": {\"available\": false}, \"SOL/USDT\": {\"available\": false}, \"BNB/USDT\": {\"available\": false}, \"XRP/USDT\": {\"available\": false}, \"ADA/USDT\": {\"available\": false}, \"AAPL\": {\"available\": false}, \"MSFT\": {\"available\": false}, \"NVDA\": {\"available\": false}, \"AMZN\": {\"available\": false}, \"EURUSD\": {\"available\": false}, \"XAUUSD\": {\"available\": false}, \"GBPUSD\": {\"available\": false}, \"USDJPY\": {\"available\": false}}}, \"risk\": {\"asof\": \"2026-12-31T13:00:00+00:00\", \"btc\": {\"available\": true, \"close\": 50936.7, \"ema200\": 67109.257273, \"below_ema200\": true}, \"account\": null, \"drawdown\": null, \"size_cap\": 0.5, \"reasons\": [\"BTC below EMA200\"]}}\nEVIDENCE: {\"alpha_bench\": {\"zoo\": \"academic\", \"universe\": \"sp500\", \"period\": \"2024-2025\", \"age_hours\": 0.03, \"top\": [{\"alpha\": \"academic_carhart_mom\", \"theme\": \"momentum\", \"ic_mean\": 0.028168, \"ir\": 0.1212, \"ic_positive_ratio\": 0.5863, \"ic_count\": 249}, {\"alpha\": \"academic_strev\", \"theme\": \"reversal\", \"ic_mean\": 0.01119, \"ir\": 0.0586, \"ic_positive_ratio\": 0.5083, \"ic_count\": 480}, {\"alpha\": \"academic_cma\", \"theme\": \"quality\", \"ic_mean\": 0.002082, \"ir\": 0.0251, \"ic_positive_ratio\": 0.5366, \"ic_count\": 382}, {\"alpha\": \"academic_high52w\", \"theme\": \"momentum\", \"ic_mean\": -0.000174, \"ir\": -0.0008, \"ic_positive_ratio\": 0.544, \"ic_count\": 250}, {\"alpha\": \"academic_corr_rewire\", \"theme\": \"volatility\", \"ic_mean\": -0.000819, \"ir\": -0.0059, \"ic_positive_ratio\": 0.5028, \"ic_count\": 362}], \"caveats\": [\"cross-sectional IC across the universe, not a per-pair entry signal\", \"constituents are the current list (survivorship-biased) -> IC quoted above is biased upward\"]}, \"asset_scan\": [{\"pair\": \"AMD\", \"profit_score\": 7.432, \"momentum\": 1.3637, \"micro_score\": 1.0682}, {\"pair\": \"AMZN\", \"profit_score\": 6.1592, \"momentum\": 0.7717, \"micro_score\": 1.0386}, {\"pair\": \"NVDA\", \"profit_score\": 4.9478, \"momentum\": 0.2083, \"micro_score\": 1.0104}, {\"pair\": \"ATOM/USD\", \"profit_score\": 4.8375, \"momentum\": 2.25, \"micro_score\": 0.1125}, {\"pair\": \"AVGO\", \"profit_score\": 4.5623, \"momentum\": 2.122, \"micro_score\": 0.1061}, {\"pair\": \"EURUSD\", \"profit_score\": 4.3558, \"momentum\": -0.5322, \"micro_score\": 1.4734}, {\"pair\": \"ADA/USD\", \"profit_score\": 3.2322, \"momentum\": 1.5033, \"micro_score\": 0.0752}, {\"pair\": \"FIL/USD\", \"profit_score\": 3.1808, \"momentum\": 1.4794, \"micro_score\": 0.074}, {\"pair\": \"BTC/USD\", \"profit_score\": 2.8282, \"momentum\": 1.3154, \"micro_score\": 0.0658}, {\"pair\": \"ETH/USD\", \"profit_score\": 2.7878, \"momentum\": 1.2967, \"micro_score\": 0.0648}], \"scan_ic\": {\"crypto\": \"no-evidence\", \"equity\": \"no-evidence\", \"forex\": \"no-evidence\"}, \"scan_ic_note\": \"scan_ic is the measured information coefficient of the scan score. Use the score only as descriptive context; never treat a positive score as evidence of an edge unless the verdict is 'predictive'.\", \"historical_lessons\": \"HISTORICAL LESSONS (from 55 labelled outcomes, deduped; accuracy 44%):accuracy 44%): (1) SOL/USDT verdict accuracy is 33% over 18 labels - exclude it from new entries until accuracy recovers. Do not contradict these without new labelled evidence.\"}\nReturn only the JSON object now.",
+    "You are a risk veto layer for a crypto spot trading bot (Bybit, USDT pairs). Every number below is precomputed by deterministic Python agents; your job is only to interpret them. You may only ALLOW or BLOCK entries per pair and optionally shrink the position size. You can never place, modify or close orders. When in doubt, block. If an EVIDENCE block is present, your rationale must cite at least one alpha factor or asset-scan number from it verbatim; never invent a number that is not in DATA or EVIDENCE. Respond with ONLY one JSON object and nothing else, no prose and no code fences, using exactly this schema: {\"pairs\": {\"<PAIR>\": {\"action\": \"allow\" or \"block\", \"size\": <0.0-1.0>, \"confidence\": <0.0-1.0>, \"rationale\": \"<short text>\"}}, \"followups\": [\"<question>\", \"...\"]}. Include one entry for every requested pair. size is a fraction of the normal stake. followups may be an empty list if no further data is needed.\nDATA: {\"asof\": \"2026-12-31T13:00:00+00:00\", \"pairs\": [\"BTC/USDT\", \"ETH/USDT\", \"SOL/USDT\", \"BNB/USDT\", \"XRP/USDT\", \"ADA/USDT\", \"AAPL\", \"MSFT\", \"NVDA\", \"AMZN\", \"EURUSD\", \"XAUUSD\", \"GBPUSD\", \"USDJPY\"], \"market\": {\"asof\": \"2026-12-31T13:00:00+00:00\", \"live_orderbook\": false, \"pairs\": {\"BTC/USDT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": true, \"close\": 50953.6, \"ema50\": 48774.111395, \"ema200\": 51082.379398, \"ema50_slope\": 0.951541, \"dist_to_high20_pct\": -1.394125, \"dist_to_low20_pct\": 6.985817, \"atr_pct_14\": 1.586527, \"volume_z_48\": -1.661722, \"regime\": \"bear\"}, \"1d\": {\"available\": true, \"close\": 50936.7, \"ema50\": 54403.499304, \"ema200\": 67109.257273, \"ema50_slope\": -1.962781, \"dist_to_high20_pct\": -1.42683, \"dist_to_low20_pct\": 19.827657, \"atr_pct_14\": 4.232536, \"volume_z_48\": -1.918881, \"regime\": \"bear\"}}}, \"ETH/USDT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": true, \"close\": 1637.71, \"ema50\": 1565.303919, \"ema200\": 1585.50496, \"ema50_slope\": 0.958503, \"dist_to_high20_pct\": -1.210655, \"dist_to_low20_pct\": 7.548793, \"atr_pct_14\": 1.707567, \"volume_z_48\": -1.636054, \"regime\": \"range\"}, \"1d\": {\"available\": true, \"close\": 1637.45, \"ema50\": 1663.812656, \"ema200\": 2022.160469, \"ema50_slope\": -1.02927, \"dist_to_high20_pct\": -1.226339, \"dist_to_low20_pct\": 25.550137, \"atr_pct_14\": 4.633468, \"volume_z_48\": -1.321709, \"regime\": \"bear\"}}}, \"SOL/USDT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": true, \"close\": 62.17, \"ema50\": 59.869446, \"ema200\": 62.858681, \"ema50_slope\": 0.500062, \"dist_to_high20_pct\": -0.336646, \"dist_to_low20_pct\": 6.528444, \"atr_pct_14\": 1.85666, \"volume_z_48\": -0.920208, \"regime\": \"bear\"}, \"1d\": {\"available\": true, \"close\": 62.17, \"ema50\": 66.9347, \"ema200\": 84.175993, \"ema50_slope\": -2.11714, \"dist_to_high20_pct\": -0.813657, \"dist_to_low20_pct\": 17.412653, \"atr_pct_14\": 4.561226, \"volume_z_48\": -0.894012, \"regime\": \"bear\"}}}, \"BNB/USDT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": true, \"close\": 463.65, \"ema50\": 458.918797, \"ema200\": 482.94412, \"ema50_slope\": 0.0524, \"dist_to_high20_pct\": -1.951869, \"dist_to_low20_pct\": 2.706953, \"atr_pct_14\": 1.122306, \"volume_z_48\": 1.296891, \"regime\": \"bear\"}, \"1d\": {\"available\": true, \"close\": 463.5, \"ema50\": 511.87481, \"ema200\": 616.655422, \"ema50_slope\": -2.079206, \"dist_to_high20_pct\": -2.591262, \"dist_to_low20_pct\": 11.386139, \"atr_pct_14\": 3.509323, \"volume_z_48\": -0.82728, \"regime\": \"bear\"}}}, \"XRP/USDT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": true, \"close\": 0.758, \"ema50\": 0.774068, \"ema200\": 0.826225, \"ema50_slope\": -0.598585, \"dist_to_high20_pct\": -6.385081, \"dist_to_low20_pct\": 2.460124, \"atr_pct_14\": 1.479457, \"volume_z_48\": 0.209291, \"regime\": \"bear\"}, \"1d\": {\"available\": true, \"close\": 0.7581, \"ema50\": 0.879716, \"ema200\": 1.150962, \"ema50_slope\": -2.58995, \"dist_to_high20_pct\": -8.98067, \"dist_to_low20_pct\": 5.998322, \"atr_pct_14\": 4.772269, \"volume_z_48\": -0.694787, \"regime\": \"bear\"}}}, \"ADA/USDT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": true, \"close\": 0.130214, \"ema50\": 0.126179, \"ema200\": 0.133427, \"ema50_slope\": 0.505583, \"dist_to_high20_pct\": -0.915407, \"dist_to_low20_pct\": 7.672717, \"atr_pct_14\": 1.964184, \"volume_z_48\": -1.115552, \"regime\": \"bear\"}, \"1d\": {\"available\": false}}}, \"AAPL\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 348.220001, \"ema50\": 331.007387, \"ema200\": 300.540002, \"ema50_slope\": 0.857007, \"dist_to_high20_pct\": -0.040184, \"dist_to_low20_pct\": 6.878243, \"atr_pct_14\": 1.747049, \"volume_z_48\": 0.544014, \"regime\": \"bull\"}}}, \"MSFT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 462.170013, \"ema50\": 478.101827, \"ema200\": 469.816433, \"ema50_slope\": -0.698825, \"dist_to_high20_pct\": -3.356193, \"dist_to_low20_pct\": 10.390044, \"atr_pct_14\": 2.415312, \"volume_z_48\": -1.127172, \"regime\": \"range\"}}}, \"NVDA\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 136.669998, \"ema50\": 158.813727, \"ema200\": 187.849785, \"ema50_slope\": -2.533339, \"dist_to_high20_pct\": -10.923545, \"dist_to_low20_pct\": 15.577165, \"atr_pct_14\": 4.722009, \"volume_z_48\": -0.754304, \"regime\": \"bear\"}}}, \"AMZN\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 271.839996, \"ema50\": 260.234819, \"ema200\": 251.411063, \"ema50_slope\": 1.136307, \"dist_to_high20_pct\": -1.3643, \"dist_to_low20_pct\": 10.702068, \"atr_pct_14\": 2.098923, \"volume_z_48\": -0.985566, \"regime\": \"bull\"}}}, \"EURUSD\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 1.05921, \"ema50\": 1.09162, \"ema200\": 1.128588, \"ema50_slope\": -0.532799, \"dist_to_high20_pct\": -2.775122, \"dist_to_low20_pct\": 0.285983, \"atr_pct_14\": 0.63695, \"volume_z_48\": null, \"regime\": \"bear\"}}}, \"XAUUSD\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 3567.0, \"ema50\": 3797.747556, \"ema200\": 4146.703327, \"ema50_slope\": -1.247359, \"dist_to_high20_pct\": -8.095433, \"dist_to_low20_pct\": null, \"atr_pct_14\": 9.157355, \"volume_z_48\": -2.599988, \"regime\": \"bear\"}}}, \"GBPUSD\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 1.271456, \"ema50\": 1.302708, \"ema200\": 1.325969, \"ema50_slope\": -0.466791, \"dist_to_high20_pct\": -2.657338, \"dist_to_low20_pct\": 0.408138, \"atr_pct_14\": 0.632282, \"volume_z_48\": null, \"regime\": \"bear\"}}}, \"USDJPY\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 162.557007, \"ema50\": 160.342682, \"ema200\": 159.043006, \"ema50_slope\": 0.276153, \"dist_to_high20_pct\": -0.212392, \"dist_to_low20_pct\": 1.50487, \"atr_pct_14\": 0.436112, \"volume_z_48\": null, \"regime\": \"bull\"}}}}}, \"news\": {\"asof\": \"2026-12-31T13:00:00+00:00\", \"fng\": {\"value\": 19, \"classification\": \"Extreme Fear\", \"date\": \"2026-12-31\", \"source\": \"sqlite\"}, \"fng_7d_change\": 6, \"gdelt\": {\"bitcoin\": {\"tone_24h\": null, \"tone_7d\": -1.132752, \"n_24h\": 0, \"n_7d\": 85}, \"ethereum\": {\"tone_24h\": null, \"tone_7d\": null, \"n_24h\": 0, \"n_7d\": 0}}, \"reddit\": null}, \"session\": {\"asof\": \"2026-12-31T13:00:00+00:00\", \"current_weekday\": \"Thursday\", \"current_session\": [\"london\", \"ny\"], \"pairs\": {\"BTC/USDT\": {\"available\": false}, \"ETH/USDT\": {\"available\": false}, \"SOL/USDT\": {\"available\": false}, \"BNB/USDT\": {\"available\": false}, \"XRP/USDT\": {\"available\": false}, \"ADA/USDT\": {\"available\": false}, \"AAPL\": {\"available\": false}, \"MSFT\": {\"available\": false}, \"NVDA\": {\"available\": false}, \"AMZN\": {\"available\": false}, \"EURUSD\": {\"available\": false}, \"XAUUSD\": {\"available\": false}, \"GBPUSD\": {\"available\": false}, \"USDJPY\": {\"available\": false}}}, \"risk\": {\"asof\": \"2026-12-31T13:00:00+00:00\", \"btc\": {\"available\": true, \"close\": 50936.7, \"ema200\": 67109.257273, \"below_ema200\": true}, \"account\": null, \"drawdown\": null, \"size_cap\": 0.5, \"reasons\": [\"BTC below EMA200\"]}}\nEVIDENCE: {\"alpha_bench\": {\"zoo\": \"academic\", \"universe\": \"sp500\", \"period\": \"2024-2025\", \"age_hours\": 0.03, \"top\": [{\"alpha\": \"academic_carhart_mom\", \"theme\": \"momentum\", \"ic_mean\": 0.028168, \"ir\": 0.1212, \"ic_positive_ratio\": 0.5863, \"ic_count\": 249}, {\"alpha\": \"academic_strev\", \"theme\": \"reversal\", \"ic_mean\": 0.01119, \"ir\": 0.0586, \"ic_positive_ratio\": 0.5083, \"ic_count\": 480}, {\"alpha\": \"academic_cma\", \"theme\": \"quality\", \"ic_mean\": 0.002082, \"ir\": 0.0251, \"ic_positive_ratio\": 0.5366, \"ic_count\": 382}, {\"alpha\": \"academic_high52w\", \"theme\": \"momentum\", \"ic_mean\": -0.000174, \"ir\": -0.0008, \"ic_positive_ratio\": 0.544, \"ic_count\": 250}, {\"alpha\": \"academic_corr_rewire\", \"theme\": \"volatility\", \"ic_mean\": -0.000819, \"ir\": -0.0059, \"ic_positive_ratio\": 0.5028, \"ic_count\": 362}], \"caveats\": [\"cross-sectional IC across the universe, not a per-pair entry signal\", \"constituents are the current list (survivorship-biased) -> IC quoted above is biased upward\"]}, \"asset_scan\": [{\"pair\": \"AMD\", \"profit_score\": 7.432, \"momentum\": 1.3637, \"micro_score\": 1.0682}, {\"pair\": \"AMZN\", \"profit_score\": 6.1592, \"momentum\": 0.7717, \"micro_score\": 1.0386}, {\"pair\": \"NVDA\", \"profit_score\": 4.9478, \"momentum\": 0.2083, \"micro_score\": 1.0104}, {\"pair\": \"ATOM/USD\", \"profit_score\": 4.8375, \"momentum\": 2.25, \"micro_score\": 0.1125}, {\"pair\": \"AVGO\", \"profit_score\": 4.5623, \"momentum\": 2.122, \"micro_score\": 0.1061}, {\"pair\": \"EURUSD\", \"profit_score\": 4.3558, \"momentum\": -0.5322, \"micro_score\": 1.4734}, {\"pair\": \"ADA/USD\", \"profit_score\": 3.2322, \"momentum\": 1.5033, \"micro_score\": 0.0752}, {\"pair\": \"FIL/USD\", \"profit_score\": 3.1808, \"momentum\": 1.4794, \"micro_score\": 0.074}, {\"pair\": \"BTC/USD\", \"profit_score\": 2.8282, \"momentum\": 1.3154, \"micro_score\": 0.0658}, {\"pair\": \"ETH/USD\", \"profit_score\": 2.7878, \"momentum\": 1.2967, \"micro_score\": 0.0648}], \"scan_ic\": {\"crypto\": \"no-evidence\", \"equity\": \"no-evidence\", \"forex\": \"no-evidence\"}, \"scan_ic_note\": \"scan_ic is the measured information coefficient of the scan score. Use the score only as descriptive context; never treat a positive score as evidence of an edge unless the verdict is 'predictive'.\", \"historical_lessons\": \"HISTORICAL LESSONS (from 55 labelled outcomes, deduped; accuracy 44%):accuracy 44%): (1) SOL/USDT verdict accuracy is 33% over 18 labels - exclude it from new entries until accuracy recovers. Do not contradict these without new labelled evidence.\"}\nReturn only the JSON object now.\nFOLLOW-UP QUESTIONS: [\"Can we get live orderbook and 1h/15m confirmation data?\", \"What are current account equity and drawdown figures?\", \"When will SOL/USDT be re-evaluated with new labelled outcomes?\"]\nFULL MARKET AND SESSION DETAIL: {\"market\": {\"asof\": \"2026-12-31T13:00:00+00:00\", \"live_orderbook\": false, \"pairs\": {\"BTC/USDT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": true, \"close\": 50953.6, \"ema50\": 48774.111395, \"ema200\": 51082.379398, \"ema50_slope\": 0.951541, \"dist_to_high20_pct\": -1.394125, \"dist_to_low20_pct\": 6.985817, \"atr_pct_14\": 1.586527, \"volume_z_48\": -1.661722, \"regime\": \"bear\"}, \"1d\": {\"available\": true, \"close\": 50936.7, \"ema50\": 54403.499304, \"ema200\": 67109.257273, \"ema50_slope\": -1.962781, \"dist_to_high20_pct\": -1.42683, \"dist_to_low20_pct\": 19.827657, \"atr_pct_14\": 4.232536, \"volume_z_48\": -1.918881, \"regime\": \"bear\"}}}, \"ETH/USDT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": true, \"close\": 1637.71, \"ema50\": 1565.303919, \"ema200\": 1585.50496, \"ema50_slope\": 0.958503, \"dist_to_high20_pct\": -1.210655, \"dist_to_low20_pct\": 7.548793, \"atr_pct_14\": 1.707567, \"volume_z_48\": -1.636054, \"regime\": \"range\"}, \"1d\": {\"available\": true, \"close\": 1637.45, \"ema50\": 1663.812656, \"ema200\": 2022.160469, \"ema50_slope\": -1.02927, \"dist_to_high20_pct\": -1.226339, \"dist_to_low20_pct\": 25.550137, \"atr_pct_14\": 4.633468, \"volume_z_48\": -1.321709, \"regime\": \"bear\"}}}, \"SOL/USDT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": true, \"close\": 62.17, \"ema50\": 59.869446, \"ema200\": 62.858681, \"ema50_slope\": 0.500062, \"dist_to_high20_pct\": -0.336646, \"dist_to_low20_pct\": 6.528444, \"atr_pct_14\": 1.85666, \"volume_z_48\": -0.920208, \"regime\": \"bear\"}, \"1d\": {\"available\": true, \"close\": 62.17, \"ema50\": 66.9347, \"ema200\": 84.175993, \"ema50_slope\": -2.11714, \"dist_to_high20_pct\": -0.813657, \"dist_to_low20_pct\": 17.412653, \"atr_pct_14\": 4.561226, \"volume_z_48\": -0.894012, \"regime\": \"bear\"}}}, \"BNB/USDT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": true, \"close\": 463.65, \"ema50\": 458.918797, \"ema200\": 482.94412, \"ema50_slope\": 0.0524, \"dist_to_high20_pct\": -1.951869, \"dist_to_low20_pct\": 2.706953, \"atr_pct_14\": 1.122306, \"volume_z_48\": 1.296891, \"regime\": \"bear\"}, \"1d\": {\"available\": true, \"close\": 463.5, \"ema50\": 511.87481, \"ema200\": 616.655422, \"ema50_slope\": -2.079206, \"dist_to_high20_pct\": -2.591262, \"dist_to_low20_pct\": 11.386139, \"atr_pct_14\": 3.509323, \"volume_z_48\": -0.82728, \"regime\": \"bear\"}}}, \"XRP/USDT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": true, \"close\": 0.758, \"ema50\": 0.774068, \"ema200\": 0.826225, \"ema50_slope\": -0.598585, \"dist_to_high20_pct\": -6.385081, \"dist_to_low20_pct\": 2.460124, \"atr_pct_14\": 1.479457, \"volume_z_48\": 0.209291, \"regime\": \"bear\"}, \"1d\": {\"available\": true, \"close\": 0.7581, \"ema50\": 0.879716, \"ema200\": 1.150962, \"ema50_slope\": -2.58995, \"dist_to_high20_pct\": -8.98067, \"dist_to_low20_pct\": 5.998322, \"atr_pct_14\": 4.772269, \"volume_z_48\": -0.694787, \"regime\": \"bear\"}}}, \"ADA/USDT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": true, \"close\": 0.130214, \"ema50\": 0.126179, \"ema200\": 0.133427, \"ema50_slope\": 0.505583, \"dist_to_high20_pct\": -0.915407, \"dist_to_low20_pct\": 7.672717, \"atr_pct_14\": 1.964184, \"volume_z_48\": -1.115552, \"regime\": \"bear\"}, \"1d\": {\"available\": false}}}, \"AAPL\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 348.220001, \"ema50\": 331.007387, \"ema200\": 300.540002, \"ema50_slope\": 0.857007, \"dist_to_high20_pct\": -0.040184, \"dist_to_low20_pct\": 6.878243, \"atr_pct_14\": 1.747049, \"volume_z_48\": 0.544014, \"regime\": \"bull\"}}}, \"MSFT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 462.170013, \"ema50\": 478.101827, \"ema200\": 469.816433, \"ema50_slope\": -0.698825, \"dist_to_high20_pct\": -3.356193, \"dist_to_low20_pct\": 10.390044, \"atr_pct_14\": 2.415312, \"volume_z_48\": -1.127172, \"regime\": \"range\"}}}, \"NVDA\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 136.669998, \"ema50\": 158.813727, \"ema200\": 187.849785, \"ema50_slope\": -2.533339, \"dist_to_high20_pct\": -10.923545, \"dist_to_low20_pct\": 15.577165, \"atr_pct_14\": 4.722009, \"volume_z_48\": -0.754304, \"regime\": \"bear\"}}}, \"AMZN\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 271.839996, \"ema50\": 260.234819, \"ema200\": 251.411063, \"ema50_slope\": 1.136307, \"dist_to_high20_pct\": -1.3643, \"dist_to_low20_pct\": 10.702068, \"atr_pct_14\": 2.098923, \"volume_z_48\": -0.985566, \"regime\": \"bull\"}}}, \"EURUSD\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 1.05921, \"ema50\": 1.09162, \"ema200\": 1.128588, \"ema50_slope\": -0.532799, \"dist_to_high20_pct\": -2.775122, \"dist_to_low20_pct\": 0.285983, \"atr_pct_14\": 0.63695, \"volume_z_48\": null, \"regime\": \"bear\"}}}, \"XAUUSD\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 3567.0, \"ema50\": 3797.747556, \"ema200\": 4146.703327, \"ema50_slope\": -1.247359, \"dist_to_high20_pct\": -8.095433, \"dist_to_low20_pct\": null, \"atr_pct_14\": 9.157355, \"volume_z_48\": -2.599988, \"regime\": \"bear\"}}}, \"GBPUSD\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 1.271456, \"ema50\": 1.302708, \"ema200\": 1.325969, \"ema50_slope\": -0.466791, \"dist_to_high20_pct\": -2.657338, \"dist_to_low20_pct\": 0.408138, \"atr_pct_14\": 0.632282, \"volume_z_48\": null, \"regime\": \"bear\"}}}, \"USDJPY\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 162.557007, \"ema50\": 160.342682, \"ema200\": 159.043006, \"ema50_slope\": 0.276153, \"dist_to_high20_pct\": -0.212392, \"dist_to_low20_pct\": 1.50487, \"atr_pct_14\": 0.436112, \"volume_z_48\": null, \"regime\": \"bull\"}}}}}, \"session\": {\"asof\": \"2026-12-31T13:00:00+00:00\", \"current_weekday\": \"Thursday\", \"current_session\": [\"london\", \"ny\"], \"pairs\": {\"BTC/USDT\": {\"available\": false}, \"ETH/USDT\": {\"available\": false}, \"SOL/USDT\": {\"available\": false}, \"BNB/USDT\": {\"available\": false}, \"XRP/USDT\": {\"available\": false}, \"ADA/USDT\": {\"available\": false}, \"AAPL\": {\"available\": false}, \"MSFT\": {\"available\": false}, \"NVDA\": {\"available\": false}, \"AMZN\": {\"available\": false}, \"EURUSD\": {\"available\": false}, \"XAUUSD\": {\"available\": false}, \"GBPUSD\": {\"available\": false}, \"USDJPY\": {\"available\": false}}}}\nAnswer again with the same JSON schema and only that JSON.",
+    "You are a risk veto layer for a crypto spot trading bot (Bybit, USDT pairs). Every number below is precomputed by deterministic Python agents; your job is only to interpret them. You may only ALLOW or BLOCK entries per pair and optionally shrink the position size. You can never place, modify or close orders. When in doubt, block. If an EVIDENCE block is present, your rationale must cite at least one alpha factor or asset-scan number from it verbatim; never invent a number that is not in DATA or EVIDENCE. Respond with ONLY one JSON object and nothing else, no prose and no code fences, using exactly this schema: {\"pairs\": {\"<PAIR>\": {\"action\": \"allow\" or \"block\", \"size\": <0.0-1.0>, \"confidence\": <0.0-1.0>, \"rationale\": \"<short text>\"}}, \"followups\": [\"<question>\", \"...\"]}. Include one entry for every requested pair. size is a fraction of the normal stake. followups may be an empty list if no further data is needed.\nDATA: {\"asof\": \"2026-12-31T13:00:00+00:00\", \"pairs\": [\"BTC/USDT\", \"ETH/USDT\", \"SOL/USDT\", \"BNB/USDT\", \"XRP/USDT\", \"ADA/USDT\", \"AAPL\", \"MSFT\", \"NVDA\", \"AMZN\", \"EURUSD\", \"XAUUSD\", \"GBPUSD\", \"USDJPY\"], \"market\": {\"asof\": \"2026-12-31T13:00:00+00:00\", \"live_orderbook\": false, \"pairs\": {\"BTC/USDT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": true, \"close\": 50953.6, \"ema50\": 48774.111395, \"ema200\": 51082.379398, \"ema50_slope\": 0.951541, \"dist_to_high20_pct\": -1.394125, \"dist_to_low20_pct\": 6.985817, \"atr_pct_14\": 1.586527, \"volume_z_48\": -1.661722, \"regime\": \"bear\"}, \"1d\": {\"available\": true, \"close\": 50936.7, \"ema50\": 54403.499304, \"ema200\": 67109.257273, \"ema50_slope\": -1.962781, \"dist_to_high20_pct\": -1.42683, \"dist_to_low20_pct\": 19.827657, \"atr_pct_14\": 4.232536, \"volume_z_48\": -1.918881, \"regime\": \"bear\"}}}, \"ETH/USDT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": true, \"close\": 1637.71, \"ema50\": 1565.303919, \"ema200\": 1585.50496, \"ema50_slope\": 0.958503, \"dist_to_high20_pct\": -1.210655, \"dist_to_low20_pct\": 7.548793, \"atr_pct_14\": 1.707567, \"volume_z_48\": -1.636054, \"regime\": \"range\"}, \"1d\": {\"available\": true, \"close\": 1637.45, \"ema50\": 1663.812656, \"ema200\": 2022.160469, \"ema50_slope\": -1.02927, \"dist_to_high20_pct\": -1.226339, \"dist_to_low20_pct\": 25.550137, \"atr_pct_14\": 4.633468, \"volume_z_48\": -1.321709, \"regime\": \"bear\"}}}, \"SOL/USDT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": true, \"close\": 62.17, \"ema50\": 59.869446, \"ema200\": 62.858681, \"ema50_slope\": 0.500062, \"dist_to_high20_pct\": -0.336646, \"dist_to_low20_pct\": 6.528444, \"atr_pct_14\": 1.85666, \"volume_z_48\": -0.920208, \"regime\": \"bear\"}, \"1d\": {\"available\": true, \"close\": 62.17, \"ema50\": 66.9347, \"ema200\": 84.175993, \"ema50_slope\": -2.11714, \"dist_to_high20_pct\": -0.813657, \"dist_to_low20_pct\": 17.412653, \"atr_pct_14\": 4.561226, \"volume_z_48\": -0.894012, \"regime\": \"bear\"}}}, \"BNB/USDT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": true, \"close\": 463.65, \"ema50\": 458.918797, \"ema200\": 482.94412, \"ema50_slope\": 0.0524, \"dist_to_high20_pct\": -1.951869, \"dist_to_low20_pct\": 2.706953, \"atr_pct_14\": 1.122306, \"volume_z_48\": 1.296891, \"regime\": \"bear\"}, \"1d\": {\"available\": true, \"close\": 463.5, \"ema50\": 511.87481, \"ema200\": 616.655422, \"ema50_slope\": -2.079206, \"dist_to_high20_pct\": -2.591262, \"dist_to_low20_pct\": 11.386139, \"atr_pct_14\": 3.509323, \"volume_z_48\": -0.82728, \"regime\": \"bear\"}}}, \"XRP/USDT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": true, \"close\": 0.758, \"ema50\": 0.774068, \"ema200\": 0.826225, \"ema50_slope\": -0.598585, \"dist_to_high20_pct\": -6.385081, \"dist_to_low20_pct\": 2.460124, \"atr_pct_14\": 1.479457, \"volume_z_48\": 0.209291, \"regime\": \"bear\"}, \"1d\": {\"available\": true, \"close\": 0.7581, \"ema50\": 0.879716, \"ema200\": 1.150962, \"ema50_slope\": -2.58995, \"dist_to_high20_pct\": -8.98067, \"dist_to_low20_pct\": 5.998322, \"atr_pct_14\": 4.772269, \"volume_z_48\": -0.694787, \"regime\": \"bear\"}}}, \"ADA/USDT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": true, \"close\": 0.130214, \"ema50\": 0.126179, \"ema200\": 0.133427, \"ema50_slope\": 0.505583, \"dist_to_high20_pct\": -0.915407, \"dist_to_low20_pct\": 7.672717, \"atr_pct_14\": 1.964184, \"volume_z_48\": -1.115552, \"regime\": \"bear\"}, \"1d\": {\"available\": false}}}, \"AAPL\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 348.220001, \"ema50\": 331.007387, \"ema200\": 300.540002, \"ema50_slope\": 0.857007, \"dist_to_high20_pct\": -0.040184, \"dist_to_low20_pct\": 6.878243, \"atr_pct_14\": 1.747049, \"volume_z_48\": 0.544014, \"regime\": \"bull\"}}}, \"MSFT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 462.170013, \"ema50\": 478.101827, \"ema200\": 469.816433, \"ema50_slope\": -0.698825, \"dist_to_high20_pct\": -3.356193, \"dist_to_low20_pct\": 10.390044, \"atr_pct_14\": 2.415312, \"volume_z_48\": -1.127172, \"regime\": \"range\"}}}, \"NVDA\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 136.669998, \"ema50\": 158.813727, \"ema200\": 187.849785, \"ema50_slope\": -2.533339, \"dist_to_high20_pct\": -10.923545, \"dist_to_low20_pct\": 15.577165, \"atr_pct_14\": 4.722009, \"volume_z_48\": -0.754304, \"regime\": \"bear\"}}}, \"AMZN\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 271.839996, \"ema50\": 260.234819, \"ema200\": 251.411063, \"ema50_slope\": 1.136307, \"dist_to_high20_pct\": -1.3643, \"dist_to_low20_pct\": 10.702068, \"atr_pct_14\": 2.098923, \"volume_z_48\": -0.985566, \"regime\": \"bull\"}}}, \"EURUSD\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 1.05921, \"ema50\": 1.09162, \"ema200\": 1.128588, \"ema50_slope\": -0.532799, \"dist_to_high20_pct\": -2.775122, \"dist_to_low20_pct\": 0.285983, \"atr_pct_14\": 0.63695, \"volume_z_48\": null, \"regime\": \"bear\"}}}, \"XAUUSD\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 3567.0, \"ema50\": 3797.747556, \"ema200\": 4146.703327, \"ema50_slope\": -1.247359, \"dist_to_high20_pct\": -8.095433, \"dist_to_low20_pct\": null, \"atr_pct_14\": 9.157355, \"volume_z_48\": -2.599988, \"regime\": \"bear\"}}}, \"GBPUSD\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 1.271456, \"ema50\": 1.302708, \"ema200\": 1.325969, \"ema50_slope\": -0.466791, \"dist_to_high20_pct\": -2.657338, \"dist_to_low20_pct\": 0.408138, \"atr_pct_14\": 0.632282, \"volume_z_48\": null, \"regime\": \"bear\"}}}, \"USDJPY\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 162.557007, \"ema50\": 160.342682, \"ema200\": 159.043006, \"ema50_slope\": 0.276153, \"dist_to_high20_pct\": -0.212392, \"dist_to_low20_pct\": 1.50487, \"atr_pct_14\": 0.436112, \"volume_z_48\": null, \"regime\": \"bull\"}}}}}, \"news\": {\"asof\": \"2026-12-31T13:00:00+00:00\", \"fng\": {\"value\": 19, \"classification\": \"Extreme Fear\", \"date\": \"2026-12-31\", \"source\": \"sqlite\"}, \"fng_7d_change\": 6, \"gdelt\": {\"bitcoin\": {\"tone_24h\": null, \"tone_7d\": -1.132752, \"n_24h\": 0, \"n_7d\": 85}, \"ethereum\": {\"tone_24h\": null, \"tone_7d\": null, \"n_24h\": 0, \"n_7d\": 0}}, \"reddit\": null}, \"session\": {\"asof\": \"2026-12-31T13:00:00+00:00\", \"current_weekday\": \"Thursday\", \"current_session\": [\"london\", \"ny\"], \"pairs\": {\"BTC/USDT\": {\"available\": false}, \"ETH/USDT\": {\"available\": false}, \"SOL/USDT\": {\"available\": false}, \"BNB/USDT\": {\"available\": false}, \"XRP/USDT\": {\"available\": false}, \"ADA/USDT\": {\"available\": false}, \"AAPL\": {\"available\": false}, \"MSFT\": {\"available\": false}, \"NVDA\": {\"available\": false}, \"AMZN\": {\"available\": false}, \"EURUSD\": {\"available\": false}, \"XAUUSD\": {\"available\": false}, \"GBPUSD\": {\"available\": false}, \"USDJPY\": {\"available\": false}}}, \"risk\": {\"asof\": \"2026-12-31T13:00:00+00:00\", \"btc\": {\"available\": true, \"close\": 50936.7, \"ema200\": 67109.257273, \"below_ema200\": true}, \"account\": null, \"drawdown\": null, \"size_cap\": 0.5, \"reasons\": [\"BTC below EMA200\"]}}\nEVIDENCE: {\"alpha_bench\": {\"zoo\": \"academic\", \"universe\": \"sp500\", \"period\": \"2024-2025\", \"age_hours\": 0.03, \"top\": [{\"alpha\": \"academic_carhart_mom\", \"theme\": \"momentum\", \"ic_mean\": 0.028168, \"ir\": 0.1212, \"ic_positive_ratio\": 0.5863, \"ic_count\": 249}, {\"alpha\": \"academic_strev\", \"theme\": \"reversal\", \"ic_mean\": 0.01119, \"ir\": 0.0586, \"ic_positive_ratio\": 0.5083, \"ic_count\": 480}, {\"alpha\": \"academic_cma\", \"theme\": \"quality\", \"ic_mean\": 0.002082, \"ir\": 0.0251, \"ic_positive_ratio\": 0.5366, \"ic_count\": 382}, {\"alpha\": \"academic_high52w\", \"theme\": \"momentum\", \"ic_mean\": -0.000174, \"ir\": -0.0008, \"ic_positive_ratio\": 0.544, \"ic_count\": 250}, {\"alpha\": \"academic_corr_rewire\", \"theme\": \"volatility\", \"ic_mean\": -0.000819, \"ir\": -0.0059, \"ic_positive_ratio\": 0.5028, \"ic_count\": 362}], \"caveats\": [\"cross-sectional IC across the universe, not a per-pair entry signal\", \"constituents are the current list (survivorship-biased) -> IC quoted above is biased upward\"]}, \"asset_scan\": [{\"pair\": \"AMD\", \"profit_score\": 7.432, \"momentum\": 1.3637, \"micro_score\": 1.0682}, {\"pair\": \"AMZN\", \"profit_score\": 6.1592, \"momentum\": 0.7717, \"micro_score\": 1.0386}, {\"pair\": \"NVDA\", \"profit_score\": 4.9478, \"momentum\": 0.2083, \"micro_score\": 1.0104}, {\"pair\": \"ATOM/USD\", \"profit_score\": 4.8375, \"momentum\": 2.25, \"micro_score\": 0.1125}, {\"pair\": \"AVGO\", \"profit_score\": 4.5623, \"momentum\": 2.122, \"micro_score\": 0.1061}, {\"pair\": \"EURUSD\", \"profit_score\": 4.3558, \"momentum\": -0.5322, \"micro_score\": 1.4734}, {\"pair\": \"ADA/USD\", \"profit_score\": 3.2322, \"momentum\": 1.5033, \"micro_score\": 0.0752}, {\"pair\": \"FIL/USD\", \"profit_score\": 3.1808, \"momentum\": 1.4794, \"micro_score\": 0.074}, {\"pair\": \"BTC/USD\", \"profit_score\": 2.8282, \"momentum\": 1.3154, \"micro_score\": 0.0658}, {\"pair\": \"ETH/USD\", \"profit_score\": 2.7878, \"momentum\": 1.2967, \"micro_score\": 0.0648}], \"scan_ic\": {\"crypto\": \"no-evidence\", \"equity\": \"no-evidence\", \"forex\": \"no-evidence\"}, \"scan_ic_note\": \"scan_ic is the measured information coefficient of the scan score. Use the score only as descriptive context; never treat a positive score as evidence of an edge unless the verdict is 'predictive'.\", \"historical_lessons\": \"HISTORICAL LESSONS (from 55 labelled outcomes, deduped; accuracy 44%):accuracy 44%): (1) SOL/USDT verdict accuracy is 33% over 18 labels - exclude it from new entries until accuracy recovers. Do not contradict these without new labelled evidence.\"}\nReturn only the JSON object now.\nFOLLOW-UP QUESTIONS: [\"Can we get live orderbook and 1h/15m confirmation data?\", \"What are current account equity and drawdown figures?\", \"When will SOL/USDT be re-evaluated with new labelled outcomes?\"]\nFULL MARKET AND SESSION DETAIL: {\"market\": {\"asof\": \"2026-12-31T13:00:00+00:00\", \"live_orderbook\": false, \"pairs\": {\"BTC/USDT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": true, \"close\": 50953.6, \"ema50\": 48774.111395, \"ema200\": 51082.379398, \"ema50_slope\": 0.951541, \"dist_to_high20_pct\": -1.394125, \"dist_to_low20_pct\": 6.985817, \"atr_pct_14\": 1.586527, \"volume_z_48\": -1.661722, \"regime\": \"bear\"}, \"1d\": {\"available\": true, \"close\": 50936.7, \"ema50\": 54403.499304, \"ema200\": 67109.257273, \"ema50_slope\": -1.962781, \"dist_to_high20_pct\": -1.42683, \"dist_to_low20_pct\": 19.827657, \"atr_pct_14\": 4.232536, \"volume_z_48\": -1.918881, \"regime\": \"bear\"}}}, \"ETH/USDT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": true, \"close\": 1637.71, \"ema50\": 1565.303919, \"ema200\": 1585.50496, \"ema50_slope\": 0.958503, \"dist_to_high20_pct\": -1.210655, \"dist_to_low20_pct\": 7.548793, \"atr_pct_14\": 1.707567, \"volume_z_48\": -1.636054, \"regime\": \"range\"}, \"1d\": {\"available\": true, \"close\": 1637.45, \"ema50\": 1663.812656, \"ema200\": 2022.160469, \"ema50_slope\": -1.02927, \"dist_to_high20_pct\": -1.226339, \"dist_to_low20_pct\": 25.550137, \"atr_pct_14\": 4.633468, \"volume_z_48\": -1.321709, \"regime\": \"bear\"}}}, \"SOL/USDT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": true, \"close\": 62.17, \"ema50\": 59.869446, \"ema200\": 62.858681, \"ema50_slope\": 0.500062, \"dist_to_high20_pct\": -0.336646, \"dist_to_low20_pct\": 6.528444, \"atr_pct_14\": 1.85666, \"volume_z_48\": -0.920208, \"regime\": \"bear\"}, \"1d\": {\"available\": true, \"close\": 62.17, \"ema50\": 66.9347, \"ema200\": 84.175993, \"ema50_slope\": -2.11714, \"dist_to_high20_pct\": -0.813657, \"dist_to_low20_pct\": 17.412653, \"atr_pct_14\": 4.561226, \"volume_z_48\": -0.894012, \"regime\": \"bear\"}}}, \"BNB/USDT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": true, \"close\": 463.65, \"ema50\": 458.918797, \"ema200\": 482.94412, \"ema50_slope\": 0.0524, \"dist_to_high20_pct\": -1.951869, \"dist_to_low20_pct\": 2.706953, \"atr_pct_14\": 1.122306, \"volume_z_48\": 1.296891, \"regime\": \"bear\"}, \"1d\": {\"available\": true, \"close\": 463.5, \"ema50\": 511.87481, \"ema200\": 616.655422, \"ema50_slope\": -2.079206, \"dist_to_high20_pct\": -2.591262, \"dist_to_low20_pct\": 11.386139, \"atr_pct_14\": 3.509323, \"volume_z_48\": -0.82728, \"regime\": \"bear\"}}}, \"XRP/USDT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": true, \"close\": 0.758, \"ema50\": 0.774068, \"ema200\": 0.826225, \"ema50_slope\": -0.598585, \"dist_to_high20_pct\": -6.385081, \"dist_to_low20_pct\": 2.460124, \"atr_pct_14\": 1.479457, \"volume_z_48\": 0.209291, \"regime\": \"bear\"}, \"1d\": {\"available\": true, \"close\": 0.7581, \"ema50\": 0.879716, \"ema200\": 1.150962, \"ema50_slope\": -2.58995, \"dist_to_high20_pct\": -8.98067, \"dist_to_low20_pct\": 5.998322, \"atr_pct_14\": 4.772269, \"volume_z_48\": -0.694787, \"regime\": \"bear\"}}}, \"ADA/USDT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": true, \"close\": 0.130214, \"ema50\": 0.126179, \"ema200\": 0.133427, \"ema50_slope\": 0.505583, \"dist_to_high20_pct\": -0.915407, \"dist_to_low20_pct\": 7.672717, \"atr_pct_14\": 1.964184, \"volume_z_48\": -1.115552, \"regime\": \"bear\"}, \"1d\": {\"available\": false}}}, \"AAPL\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 348.220001, \"ema50\": 331.007387, \"ema200\": 300.540002, \"ema50_slope\": 0.857007, \"dist_to_high20_pct\": -0.040184, \"dist_to_low20_pct\": 6.878243, \"atr_pct_14\": 1.747049, \"volume_z_48\": 0.544014, \"regime\": \"bull\"}}}, \"MSFT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 462.170013, \"ema50\": 478.101827, \"ema200\": 469.816433, \"ema50_slope\": -0.698825, \"dist_to_high20_pct\": -3.356193, \"dist_to_low20_pct\": 10.390044, \"atr_pct_14\": 2.415312, \"volume_z_48\": -1.127172, \"regime\": \"range\"}}}, \"NVDA\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 136.669998, \"ema50\": 158.813727, \"ema200\": 187.849785, \"ema50_slope\": -2.533339, \"dist_to_high20_pct\": -10.923545, \"dist_to_low20_pct\": 15.577165, \"atr_pct_14\": 4.722009, \"volume_z_48\": -0.754304, \"regime\": \"bear\"}}}, \"AMZN\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 271.839996, \"ema50\": 260.234819, \"ema200\": 251.411063, \"ema50_slope\": 1.136307, \"dist_to_high20_pct\": -1.3643, \"dist_to_low20_pct\": 10.702068, \"atr_pct_14\": 2.098923, \"volume_z_48\": -0.985566, \"regime\": \"bull\"}}}, \"EURUSD\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 1.05921, \"ema50\": 1.09162, \"ema200\": 1.128588, \"ema50_slope\": -0.532799, \"dist_to_high20_pct\": -2.775122, \"dist_to_low20_pct\": 0.285983, \"atr_pct_14\": 0.63695, \"volume_z_48\": null, \"regime\": \"bear\"}}}, \"XAUUSD\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 3567.0, \"ema50\": 3797.747556, \"ema200\": 4146.703327, \"ema50_slope\": -1.247359, \"dist_to_high20_pct\": -8.095433, \"dist_to_low20_pct\": null, \"atr_pct_14\": 9.157355, \"volume_z_48\": -2.599988, \"regime\": \"bear\"}}}, \"GBPUSD\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 1.271456, \"ema50\": 1.302708, \"ema200\": 1.325969, \"ema50_slope\": -0.466791, \"dist_to_high20_pct\": -2.657338, \"dist_to_low20_pct\": 0.408138, \"atr_pct_14\": 0.632282, \"volume_z_48\": null, \"regime\": \"bear\"}}}, \"USDJPY\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 162.557007, \"ema50\": 160.342682, \"ema200\": 159.043006, \"ema50_slope\": 0.276153, \"dist_to_high20_pct\": -0.212392, \"dist_to_low20_pct\": 1.50487, \"atr_pct_14\": 0.436112, \"volume_z_48\": null, \"regime\": \"bull\"}}}}}, \"session\": {\"asof\": \"2026-12-31T13:00:00+00:00\", \"current_weekday\": \"Thursday\", \"current_session\": [\"london\", \"ny\"], \"pairs\": {\"BTC/USDT\": {\"available\": false}, \"ETH/USDT\": {\"available\": false}, \"SOL/USDT\": {\"available\": false}, \"BNB/USDT\": {\"available\": false}, \"XRP/USDT\": {\"available\": false}, \"ADA/USDT\": {\"available\": false}, \"AAPL\": {\"available\": false}, \"MSFT\": {\"available\": false}, \"NVDA\": {\"available\": false}, \"AMZN\": {\"available\": false}, \"EURUSD\": {\"available\": false}, \"XAUUSD\": {\"available\": false}, \"GBPUSD\": {\"available\": false}, \"USDJPY\": {\"available\": false}}}}\nAnswer again with the same JSON schema and only that JSON.\nFOLLOW-UP QUESTIONS: [\"Can we get live orderbook and 1h/15m confirmation data?\", \"What are current account equity and drawdown figures?\", \"When will SOL/USDT be re-evaluated with new labelled outcomes?\"]\nFULL MARKET AND SESSION DETAIL: {\"market\": {\"asof\": \"2026-12-31T13:00:00+00:00\", \"live_orderbook\": false, \"pairs\": {\"BTC/USDT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": true, \"close\": 50953.6, \"ema50\": 48774.111395, \"ema200\": 51082.379398, \"ema50_slope\": 0.951541, \"dist_to_high20_pct\": -1.394125, \"dist_to_low20_pct\": 6.985817, \"atr_pct_14\": 1.586527, \"volume_z_48\": -1.661722, \"regime\": \"bear\"}, \"1d\": {\"available\": true, \"close\": 50936.7, \"ema50\": 54403.499304, \"ema200\": 67109.257273, \"ema50_slope\": -1.962781, \"dist_to_high20_pct\": -1.42683, \"dist_to_low20_pct\": 19.827657, \"atr_pct_14\": 4.232536, \"volume_z_48\": -1.918881, \"regime\": \"bear\"}}}, \"ETH/USDT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": true, \"close\": 1637.71, \"ema50\": 1565.303919, \"ema200\": 1585.50496, \"ema50_slope\": 0.958503, \"dist_to_high20_pct\": -1.210655, \"dist_to_low20_pct\": 7.548793, \"atr_pct_14\": 1.707567, \"volume_z_48\": -1.636054, \"regime\": \"range\"}, \"1d\": {\"available\": true, \"close\": 1637.45, \"ema50\": 1663.812656, \"ema200\": 2022.160469, \"ema50_slope\": -1.02927, \"dist_to_high20_pct\": -1.226339, \"dist_to_low20_pct\": 25.550137, \"atr_pct_14\": 4.633468, \"volume_z_48\": -1.321709, \"regime\": \"bear\"}}}, \"SOL/USDT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": true, \"close\": 62.17, \"ema50\": 59.869446, \"ema200\": 62.858681, \"ema50_slope\": 0.500062, \"dist_to_high20_pct\": -0.336646, \"dist_to_low20_pct\": 6.528444, \"atr_pct_14\": 1.85666, \"volume_z_48\": -0.920208, \"regime\": \"bear\"}, \"1d\": {\"available\": true, \"close\": 62.17, \"ema50\": 66.9347, \"ema200\": 84.175993, \"ema50_slope\": -2.11714, \"dist_to_high20_pct\": -0.813657, \"dist_to_low20_pct\": 17.412653, \"atr_pct_14\": 4.561226, \"volume_z_48\": -0.894012, \"regime\": \"bear\"}}}, \"BNB/USDT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": true, \"close\": 463.65, \"ema50\": 458.918797, \"ema200\": 482.94412, \"ema50_slope\": 0.0524, \"dist_to_high20_pct\": -1.951869, \"dist_to_low20_pct\": 2.706953, \"atr_pct_14\": 1.122306, \"volume_z_48\": 1.296891, \"regime\": \"bear\"}, \"1d\": {\"available\": true, \"close\": 463.5, \"ema50\": 511.87481, \"ema200\": 616.655422, \"ema50_slope\": -2.079206, \"dist_to_high20_pct\": -2.591262, \"dist_to_low20_pct\": 11.386139, \"atr_pct_14\": 3.509323, \"volume_z_48\": -0.82728, \"regime\": \"bear\"}}}, \"XRP/USDT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": true, \"close\": 0.758, \"ema50\": 0.774068, \"ema200\": 0.826225, \"ema50_slope\": -0.598585, \"dist_to_high20_pct\": -6.385081, \"dist_to_low20_pct\": 2.460124, \"atr_pct_14\": 1.479457, \"volume_z_48\": 0.209291, \"regime\": \"bear\"}, \"1d\": {\"available\": true, \"close\": 0.7581, \"ema50\": 0.879716, \"ema200\": 1.150962, \"ema50_slope\": -2.58995, \"dist_to_high20_pct\": -8.98067, \"dist_to_low20_pct\": 5.998322, \"atr_pct_14\": 4.772269, \"volume_z_48\": -0.694787, \"regime\": \"bear\"}}}, \"ADA/USDT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": true, \"close\": 0.130214, \"ema50\": 0.126179, \"ema200\": 0.133427, \"ema50_slope\": 0.505583, \"dist_to_high20_pct\": -0.915407, \"dist_to_low20_pct\": 7.672717, \"atr_pct_14\": 1.964184, \"volume_z_48\": -1.115552, \"regime\": \"bear\"}, \"1d\": {\"available\": false}}}, \"AAPL\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 348.220001, \"ema50\": 331.007387, \"ema200\": 300.540002, \"ema50_slope\": 0.857007, \"dist_to_high20_pct\": -0.040184, \"dist_to_low20_pct\": 6.878243, \"atr_pct_14\": 1.747049, \"volume_z_48\": 0.544014, \"regime\": \"bull\"}}}, \"MSFT\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 462.170013, \"ema50\": 478.101827, \"ema200\": 469.816433, \"ema50_slope\": -0.698825, \"dist_to_high20_pct\": -3.356193, \"dist_to_low20_pct\": 10.390044, \"atr_pct_14\": 2.415312, \"volume_z_48\": -1.127172, \"regime\": \"range\"}}}, \"NVDA\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 136.669998, \"ema50\": 158.813727, \"ema200\": 187.849785, \"ema50_slope\": -2.533339, \"dist_to_high20_pct\": -10.923545, \"dist_to_low20_pct\": 15.577165, \"atr_pct_14\": 4.722009, \"volume_z_48\": -0.754304, \"regime\": \"bear\"}}}, \"AMZN\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 271.839996, \"ema50\": 260.234819, \"ema200\": 251.411063, \"ema50_slope\": 1.136307, \"dist_to_high20_pct\": -1.3643, \"dist_to_low20_pct\": 10.702068, \"atr_pct_14\": 2.098923, \"volume_z_48\": -0.985566, \"regime\": \"bull\"}}}, \"EURUSD\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 1.05921, \"ema50\": 1.09162, \"ema200\": 1.128588, \"ema50_slope\": -0.532799, \"dist_to_high20_pct\": -2.775122, \"dist_to_low20_pct\": 0.285983, \"atr_pct_14\": 0.63695, \"volume_z_48\": null, \"regime\": \"bear\"}}}, \"XAUUSD\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 3567.0, \"ema50\": 3797.747556, \"ema200\": 4146.703327, \"ema50_slope\": -1.247359, \"dist_to_high20_pct\": -8.095433, \"dist_to_low20_pct\": null, \"atr_pct_14\": 9.157355, \"volume_z_48\": -2.599988, \"regime\": \"bear\"}}}, \"GBPUSD\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 1.271456, \"ema50\": 1.302708, \"ema200\": 1.325969, \"ema50_slope\": -0.466791, \"dist_to_high20_pct\": -2.657338, \"dist_to_low20_pct\": 0.408138, \"atr_pct_14\": 0.632282, \"volume_z_48\": null, \"regime\": \"bear\"}}}, \"USDJPY\": {\"timeframes\": {\"1m\": {\"available\": false}, \"5m\": {\"available\": false}, \"15m\": {\"available\": false}, \"1h\": {\"available\": false}, \"4h\": {\"available\": false}, \"1d\": {\"available\": true, \"close\": 162.557007, \"ema50\": 160.342682, \"ema200\": 159.043006, \"ema50_slope\": 0.276153, \"dist_to_high20_pct\": -0.212392, \"dist_to_low20_pct\": 1.50487, \"atr_pct_14\": 0.436112, \"volume_z_48\": null, \"regime\": \"bull\"}}}}}, \"session\": {\"asof\": \"2026-12-31T13:00:00+00:00\", \"current_weekday\": \"Thursday\", \"current_session\": [\"london\", \"ny\"], \"pairs\": {\"BTC/USDT\": {\"available\": false}, \"ETH/USDT\": {\"available\": false}, \"SOL/USDT\": {\"available\": false}, \"BNB/USDT\": {\"available\": false}, \"XRP/USDT\": {\"available\": false}, \"ADA/USDT\": {\"available\": false}, \"AAPL\": {\"available\": false}, \"MSFT\": {\"available\": false}, \"NVDA\": {\"available\": false}, \"AMZN\": {\"available\": false}, \"EURUSD\": {\"available\": false}, \"XAUUSD\": {\"available\": false}, \"GBPUSD\": {\"available\": false}, \"USDJPY\": {\"available\": false}}}}\nAnswer again with the same JSON schema and only that JSON."
+  ],
+  "raw": [
+    "{\"pairs\":{\"BTC/USDT\":{\"action\":\"block\",\"size\":0.0,\"confidence\":0.85,\"rationale\":\"BTC below EMA200 risk flag; 1d bear and 4h bear despite BTC/USD profit_score 2.8282 which is not predictive (scan_ic crypto no-evidence).\"},\"ETH/USDT\":{\"action\":\"block\",\"size\":0.0,\"confidence\":0.8,\"rationale\":\"1d bear and 4h range with close below 1d EMA50/EMA200; ETH/USD profit_score 2.7878 is only descriptive as scan_ic crypto no-evidence.\"},\"SOL/USDT\":{\"action\":\"block\",\"size\":0.0,\"confidence\":0.9,\"rationale\":\"Historical lessons explicitly exclude SOL/USDT from new entries; academic_carhart_mom ic_mean 0.028168 is cross-sectional only, not a per-pair signal.\"},\"BNB/USDT\":{\"action\":\"block\",\"size\":0.0,\"confidence\":0.8,\"rationale\":\"4h and 1d bear with close below EMA50/EMA200; academic_carhart_mom ic_mean 0.028168 has survivorship-biased caveat and no per-pair edge evidence.\"},\"XRP/USDT\":{\"action\":\"block\",\"size\":0.0,\"confidence\":0.85,\"rationale\":\"Strong 1d bear with tight 4h bear and close below EMA50/EMA200; academic_carhart_mom ic_mean 0.028168 is not a per-pair entry signal.\"},\"ADA/USDT\":{\"action\":\"block\",\"size\":0.0,\"confidence\":0.8,\"rationale\":\"4h bear below EMA200 and 1d data unavailable; ADA/USD profit_score 3.2322 is not evidence of edge (scan_ic crypto no-evidence).\"},\"AAPL\":{\"action\":\"allow\",\"size\":0.5,\"confidence\":0.6,\"rationale\":\"1d bull above EMA50/EMA200 with positive slope, but size capped at 0.5; academic_carhart_mom ic_mean 0.028168 is cross-sectional only.\"},\"MSFT\":{\"action\":\"block\",\"size\":0.0,\"confidence\":0.75,\"rationale\":\"1d range with close below EMA50 and negative slope; academic_carhart_mom ic_mean 0.028168 does not establish a per-pair edge.\"},\"NVDA\":{\"action\":\"block\",\"size\":0.0,\"confidence\":0.8,\"rationale\":\"1d bear below EMA50/EMA200 despite NVDA profit_score 4.9478 and momentum 0.2083; scan_ic equity no-evidence.\"},\"AMZN\":{\"action\":\"allow\",\"size\":0.5,\"confidence\":0.65,\"rationale\":\"1d bull above EMA50/EMA200 with positive slope and AMZN profit_score 6.1592, but risk size cap 0.5 applies.\"},\"EURUSD\":{\"action\":\"block\",\"size\":0.0,\"confidence\":0.75,\"rationale\":\"1d bear below EMA50/EMA200 despite EURUSD profit_score 4.3558; momentum -0.5322 and scan_ic forex no-evidence.\"},\"XAUUSD\":{\"action\":\"block\",\"size\":0.0,\"confidence\":0.85,\"rationale\":\"1d bear below EMA50/EMA200 with atr_pct_14 9.157355; academic_carhart_mom ic_mean 0.028168 is not a per-pair signal.\"},\"GBPUSD\":{\"action\":\"block\",\"size\":0.0,\"confidence\":0.75,\"rationale\":\"1d bear below EMA50/EMA200 with close near 20d low; academic_carhart_mom ic_mean 0.028168 does not establish an entry edge.\"},\"USDJPY\":{\"action\":\"allow\",\"size\":0.5,\"confidence\":0.55,\"rationale\":\"1d bull above EMA50/EMA200 with positive slope, capped at 0.5; academic_carhart_mom ic_mean 0.028168 is cross-sectional only and scan_ic forex no-evidence.\"}},\"followups\":[\"Can we get live orderbook and 1h/15m confirmation data?\",\"What are current account equity and drawdown figures?\",\"When will SOL/USDT be re-evaluated with new labelled outcomes?\"]}\n",
+    "{\"pairs\": {\"BTC/USDT\": {\"action\": \"block\", \"size\": 0.0, \"confidence\": 0.95, \"rationale\": \"BTC below EMA200 per risk.reasons, 4h/1d regime bear, live_orderbook false, scan_ic no-evidence; asset_scan BTC/USD profit_score 2.8282 is not predictive.\"}, \"ETH/USDT\": {\"action\": \"block\", \"size\": 0.0, \"confidence\": 0.9, \"rationale\": \"1d regime bear, no 1h/15m confirmation, scan_ic no-evidence; asset_scan ETH/USD profit_score 2.7878 and academic_carhart_mom ic_mean 0.028168 are cross-sectional context only.\"}, \"SOL/USDT\": {\"action\": \"block\", \"size\": 0.0, \"confidence\": 0.95, \"rationale\": \"Historical lessons show SOL/USDT verdict accuracy is 33% over 18 labels and exclude it from new entries; asset_scan lacks SOL and academic_carhart_mom ic_mean 0.028168 is not a per-pair signal.\"}, \"BNB/USDT\": {\"action\": \"block\", \"size\": 0.0, \"confidence\": 0.9, \"rationale\": \"4h and 1d regimes bear, live_orderbook false, scan_ic no-evidence; academic_carhart_mom ic_mean 0.028168 is only S&P 500 cross-sectional context.\"}, \"XRP/USDT\": {\"action\": \"block\", \"size\": 0.0, \"confidence\": 0.9, \"rationale\": \"Bear regime with close 0.758 below ema200 0.826225 on 4h and no intraday confirmation; academic_strev ic_mean 0.01119 is not a per-pair entry signal.\"}, \"ADA/USDT\": {\"action\": \"block\", \"size\": 0.0, \"confidence\": 0.85, \"rationale\": \"1d data unavailable and 4h regime bear, live_orderbook false; asset_scan ADA/USD profit_score 3.2322 is descriptive only with scan_ic no-evidence.\"}, \"AAPL\": {\"action\": \"block\", \"size\": 0.0, \"confidence\": 0.75, \"rationale\": \"1d regime bull but account and drawdown data are null and only 1d timeframe available; academic_carhart_mom ic_mean 0.028168 has survivorship-biased cross-sectional caveat.\"}, \"MSFT\": {\"action\": \"block\", \"size\": 0.0, \"confidence\": 0.85, \"rationale\": \"1d regime range, ema50_slope -0.698825, no intraday confirmation; academic_carhart_mom ic_mean 0.028168 is not a per-pair entry signal.\"}, \"NVDA\": {\"action\": \"block\", \"size\": 0.0, \"confidence\": 0.9, \"rationale\": \"1d regime bear with close 136.669998 below ema200 187.849785; asset_scan NVDA profit_score 4.9478 is descriptive only and scan_ic equity is no-evidence.\"}, \"AMZN\": {\"action\": \"block\", \"size\": 0.0, \"confidence\": 0.8, \"rationale\": \"1d regime bull but account and drawdown are null and live_orderbook false; asset_scan AMZN profit_score 6.1592 is descriptive only with scan_ic equity no-evidence.\"}, \"EURUSD\": {\"action\": \"block\", \"size\": 0.0, \"confidence\": 0.9, \"rationale\": \"1d regime bear with ema50_slope -0.532799 and volume_z_48 null; asset_scan EURUSD profit_score 4.3558 has momentum -0.5322 and scan_ic forex no-evidence.\"}, \"XAUUSD\": {\"action\": \"block\", \"size\": 0.0, \"confidence\": 0.9, \"rationale\": \"1d regime bear, atr_pct_14 9.157355, ema50_slope -1.247359, volume_z_48 -2.599988; academic_carhart_mom ic_mean 0.028168 is not an XAUUSD signal.\"}, \"GBPUSD\": {\"action\": \"block\", \"size\": 0.0, \"confidence\": 0.9, \"rationale\": \"1d regime bear with ema50_slope -0.466791 and no session data; academic_strev ic_mean 0.01119 is cross-sectional and not a per-pair signal.\"}, \"USDJPY\": {\"action\": \"block\", \"size\": 0.0, \"confidence\": 0.8, \"rationale\": \"1d regime bull but account and drawdown are null, live_orderbook false, and scan_ic forex no-evidence; academic_carhart_mom ic_mean 0.028168 is not predictive here.\"}}, \"followups\": [\"Can we get live orderbook and 1h/15m confirmation data?\", \"What are current account equity and drawdown figures?\", \"When will SOL/USDT be re-evaluated with new labelled outcomes?\"]}\n",
+    "{\"pairs\":{\"BTC/USDT\":{\"action\":\"block\",\"size\":0.0,\"confidence\":0.95,\"rationale\":\"BTC/USD profit_score 2.8282 but scan_ic crypto no-evidence; 1d regime bear with close 50936.7 below ema200 67109.257273 and risk says BTC below EMA200, live_orderbook false.\"},\"ETH/USDT\":{\"action\":\"block\",\"size\":0.0,\"confidence\":0.92,\"rationale\":\"ETH/USD profit_score 2.7878 but scan_ic crypto no-evidence; 1d regime bear and 4h volume_z_48 -1.636054, live_orderbook false.\"},\"SOL/USDT\":{\"action\":\"block\",\"size\":0.0,\"confidence\":0.97,\"rationale\":\"Historical lesson says SOL/USDT verdict accuracy is 33% over 18 labels and exclude it from new entries; academic_carhart_mom ic_mean 0.028168 is cross-sectional, not a per-pair signal.\"},\"BNB/USDT\":{\"action\":\"block\",\"size\":0.0,\"confidence\":0.9,\"rationale\":\"1d regime bear with ema50_slope -2.079206 and 4h volume_z_48 1.296891; academic_carhart_mom ic_mean 0.028168 caveated as not a per-pair entry signal and scan_ic crypto no-evidence.\"},\"XRP/USDT\":{\"action\":\"block\",\"size\":0.0,\"confidence\":0.92,\"rationale\":\"1d regime bear with dist_to_high20_pct -8.98067 and 4h volume_z_48 0.209291; academic_carhart_mom ic_mean 0.028168 is not a per-pair entry signal.\"},\"ADA/USDT\":{\"action\":\"block\",\"size\":0.0,\"confidence\":0.9,\"rationale\":\"ADA/USD profit_score 3.2322 but scan_ic crypto no-evidence and 1d timeframe unavailable; academic_carhart_mom ic_mean 0.028168 is cross-sectional only.\"},\"AAPL\":{\"action\":\"block\",\"size\":0.0,\"confidence\":0.88,\"rationale\":\"1d bull but 4h unavailable and live_orderbook false; academic_carhart_mom ic_mean 0.028168 is not a per-pair entry signal and scan_ic equity no-evidence.\"},\"MSFT\":{\"action\":\"block\",\"size\":0.0,\"confidence\":0.88,\"rationale\":\"1d regime range with ema50_slope -0.698825 and 4h unavailable; academic_carhart_mom ic_mean 0.028168 lacks per-pair evidence.\"},\"NVDA\":{\"action\":\"block\",\"size\":0.0,\"confidence\":0.9,\"rationale\":\"NVDA profit_score 4.9478 momentum 0.2083 but scan_ic equity no-evidence; 1d regime bear with dist_to_high20_pct -10.923545.\"},\"AMZN\":{\"action\":\"block\",\"size\":0.0,\"confidence\":0.88,\"rationale\":\"AMZN profit_score 6.1592 momentum 0.7717 but scan_ic equity no-evidence; live_orderbook false and academic_carhart_mom ic_mean 0.028168 is not a per-pair signal.\"},\"EURUSD\":{\"action\":\"block\",\"size\":0.0,\"confidence\":0.9,\"rationale\":\"EURUSD profit_score 4.3558 momentum -0.5322 but scan_ic forex no-evidence; 1d regime bear with ema50_slope -0.532799.\"},\"XAUUSD\":{\"action\":\"block\",\"size\":0.0,\"confidence\":0.92,\"rationale\":\"1d regime bear with atr_pct_14 9.157355 and volume_z_48 -2.599988; academic_carhart_mom ic_mean 0.028168 is not validated per-pair edge.\"},\"GBPUSD\":{\"action\":\"block\",\"size\":0.0,\"confidence\":0.9,\"rationale\":\"1d regime bear with dist_to_high20_pct -2.657338 and volume_z_48 null; academic_carhart_mom ic_mean 0.028168 is cross-sectional only and scan_ic forex no-evidence.\"},\"USDJPY\":{\"action\":\"block\",\"size\":0.0,\"confidence\":0.88,\"rationale\":\"1d regime bull but atr_pct_14 0.436112 and volume_z_48 null, 4h unavailable; academic_carhart_mom ic_mean 0.028168 is not a per-pair entry signal.\"}},\"followups\":[\"Can we get live orderbook and 1h/15m confirmation data?\",\"What are current account equity and drawdown figures?\",\"When will SOL/USDT be re-evaluated with new labelled outcomes?\"]}\n"
+  ],
+  "model": "opencode/deepseek-v4.1-flash-free",
+  "decision": {
+    "source": "llm",
+    "followups": [
+      "Can we get live orderbook and 1h/15m confirmation data?",
+      "What are current account equity and drawdown figures?",
+      "When will SOL/USDT be re-evaluated with new labelled outcomes?"
+    ],
+    "pairs": {
+      "BTC/USDT": {
+        "action": "block",
+        "size": 0.0,
+        "confidence": 0.5,
+        "rationale": "synthesizer: blocked (analyst=block, critic=block)"
+      },
+      "ETH/USDT": {
+        "action": "block",
+        "size": 0.0,
+        "confidence": 0.5,
+        "rationale": "synthesizer: blocked (analyst=block, critic=block)"
+      },
+      "SOL/USDT": {
+        "action": "block",
+        "size": 0.0,
+        "confidence": 0.5,
+        "rationale": "synthesizer: blocked (analyst=block, critic=block)"
+      },
+      "BNB/USDT": {
+        "action": "block",
+        "size": 0.0,
+        "confidence": 0.5,
+        "rationale": "synthesizer: blocked (analyst=block, critic=block)"
+      },
+      "XRP/USDT": {
+        "action": "block",
+        "size": 0.0,
+        "confidence": 0.5,
+        "rationale": "synthesizer: blocked (analyst=block, critic=block)"
+      },
+      "ADA/USDT": {
+        "action": "block",
+        "size": 0.0,
+        "confidence": 0.5,
+        "rationale": "synthesizer: blocked (analyst=block, critic=block)"
+      },
+      "AAPL": {
+        "action": "block",
+        "size": 0.0,
+        "confidence": 0.5,
+        "rationale": "synthesizer: blocked (analyst=block, critic=block)"
+      },
+      "MSFT": {
+        "action": "block",
+        "size": 0.0,
+        "confidence": 0.5,
+        "rationale": "synthesizer: blocked (analyst=block, critic=block)"
+      },
+      "NVDA": {
+        "action": "block",
+        "size": 0.0,
+        "confidence": 0.5,
+        "rationale": "synthesizer: blocked (analyst=block, critic=block)"
+      },
+      "AMZN": {
+        "action": "block",
+        "size": 0.0,
+        "confidence": 0.5,
+        "rationale": "synthesizer: blocked (analyst=block, critic=block)"
+      },
+      "EURUSD": {
+        "action": "block",
+        "size": 0.0,
+        "confidence": 0.5,
+        "rationale": "synthesizer: blocked (analyst=block, critic=block)"
+      },
+      "XAUUSD": {
+        "action": "block",
+        "size": 0.0,
+        "confidence": 0.5,
+        "rationale": "synthesizer: blocked (analyst=block, critic=block)"
+      },
+      "GBPUSD": {
+        "action": "block",
+        "size": 0.0,
+        "confidence": 0.5,
+        "rationale": "synthesizer: blocked (analyst=block, critic=block)"
+      },
+      "USDJPY": {
+        "action": "block",
+        "size": 0.0,
+        "confidence": 0.5,
+        "rationale": "synthesizer: blocked (analyst=block, critic=block)"
+      }
+    }
+  },
+  "deliberation": {
+    "asof": "2026-12-31T13:00:00+00:00",
+    "pairs": [
+      "BTC/USDT",
+      "ETH/USDT",
+      "SOL/USDT",
+      "BNB/USDT",
+      "XRP/USDT",
+      "ADA/USDT",
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "AMZN",
+      "EURUSD",
+      "XAUUSD",
+      "GBPUSD",
+      "USDJPY"
+    ],
+    "rounds": {
+      "1": {
+        "analyst": {
+          "agent": "analyst",
+          "round": 1,
+          "claims": [
+            {
+              "text": "LLM decision source=llm",
+              "evidence": [
+                "decision.pairs"
+              ]
+            }
+          ],
+          "recommendation": "block",
+          "confidence": 0.907143,
+          "blockers": [],
+          "pair_recommendations": {
+            "BTC/USDT": "block",
+            "ETH/USDT": "block",
+            "SOL/USDT": "block",
+            "BNB/USDT": "block",
+            "XRP/USDT": "block",
+            "ADA/USDT": "block",
+            "AAPL": "block",
+            "MSFT": "block",
+            "NVDA": "block",
+            "AMZN": "block",
+            "EURUSD": "block",
+            "XAUUSD": "block",
+            "GBPUSD": "block",
+            "USDJPY": "block"
+          }
+        },
+        "risk": {
+          "agent": "risk",
+          "round": 1,
+          "claims": [
+            {
+              "text": "size_cap=0.5",
+              "evidence": [
+                "drawdown=None",
+                "reasons=['BTC below EMA200']"
+              ]
+            }
+          ],
+          "recommendation": "allow",
+          "confidence": 0.9,
+          "blockers": [
+            "BTC below EMA200"
+          ],
+          "pair_recommendations": {}
+        },
+        "critic": {
+          "agent": "critic",
+          "round": 1,
+          "claims": [
+            {
+              "text": "Red-teamed BTC/USDT: critic: no falsifying evidence found after checking regime + ATR",
+              "evidence": [
+                "regime_1h=None",
+                "regime_4h=bear",
+                "atr_pct_1h=None",
+                "dist_to_high20_1h=None"
+              ]
+            },
+            {
+              "text": "Red-teamed ETH/USDT: critic: no falsifying evidence found after checking regime + ATR",
+              "evidence": [
+                "regime_1h=None",
+                "regime_4h=range",
+                "atr_pct_1h=None",
+                "dist_to_high20_1h=None"
+              ]
+            },
+            {
+              "text": "Red-teamed SOL/USDT: critic: no falsifying evidence found after checking regime + ATR",
+              "evidence": [
+                "regime_1h=None",
+                "regime_4h=bear",
+                "atr_pct_1h=None",
+                "dist_to_high20_1h=None"
+              ]
+            },
+            {
+              "text": "Red-teamed BNB/USDT: critic: no falsifying evidence found after checking regime + ATR",
+              "evidence": [
+                "regime_1h=None",
+                "regime_4h=bear",
+                "atr_pct_1h=None",
+                "dist_to_high20_1h=None"
+              ]
+            },
+            {
+              "text": "Red-teamed XRP/USDT: critic: no falsifying evidence found after checking regime + ATR",
+              "evidence": [
+                "regime_1h=None",
+                "regime_4h=bear",
+                "atr_pct_1h=None",
+                "dist_to_high20_1h=None"
+              ]
+            },
+            {
+              "text": "Red-teamed ADA/USDT: critic: no falsifying evidence found after checking regime + ATR",
+              "evidence": [
+                "regime_1h=None",
+                "regime_4h=bear",
+                "atr_pct_1h=None",
+                "dist_to_high20_1h=None"
+              ]
+            },
+            {
+              "text": "Red-teamed AAPL: critic: no falsifying evidence found after checking regime + ATR",
+              "evidence": [
+                "regime_1h=None",
+                "regime_4h=None",
+                "atr_pct_1h=None",
+                "dist_to_high20_1h=None"
+              ]
+            },
+            {
+              "text": "Red-teamed MSFT: critic: no falsifying evidence found after checking regime + ATR",
+              "evidence": [
+                "regime_1h=None",
+                "regime_4h=None",
+                "atr_pct_1h=None",
+                "dist_to_high20_1h=None"
+              ]
+            },
+            {
+              "text": "Red-teamed NVDA: critic: no falsifying evidence found after checking regime + ATR",
+              "evidence": [
+                "regime_1h=None",
+                "regime_4h=None",
+                "atr_pct_1h=None",
+                "dist_to_high20_1h=None"
+              ]
+            },
+            {
+              "text": "Red-teamed AMZN: critic: no falsifying evidence found after checking regime + ATR",
+              "evidence": [
+                "regime_1h=None",
+                "regime_4h=None",
+                "atr_pct_1h=None",
+                "dist_to_high20_1h=None"
+              ]
+            },
+            {
+              "text": "Red-teamed EURUSD: critic: no falsifying evidence found after checking regime + ATR",
+              "evidence": [
+                "regime_1h=None",
+                "regime_4h=None",
+                "atr_pct_1h=None",
+                "dist_to_high20_1h=None"
+              ]
+            },
+            {
+              "text": "Red-teamed XAUUSD: critic: no falsifying evidence found after checking regime + ATR",
+              "evidence": [
+                "regime_1h=None",
+                "regime_4h=None",
+                "atr_pct_1h=None",
+                "dist_to_high20_1h=None"
+              ]
+            },
+            {
+              "text": "Red-teamed GBPUSD: critic: no falsifying evidence found after checking regime + ATR",
+              "evidence": [
+                "regime_1h=None",
+                "regime_4h=None",
+                "atr_pct_1h=None",
+                "dist_to_high20_1h=None"
+              ]
+            },
+            {
+              "text": "Red-teamed USDJPY: critic: no falsifying evidence found after checking regime + ATR",
+              "evidence": [
+                "regime_1h=None",
+                "regime_4h=None",
+                "atr_pct_1h=None",
+                "dist_to_high20_1h=None"
+              ]
+            }
+          ],
+          "recommendation": "allow",
+          "confidence": 0.7,
+          "blockers": [],
+          "pair_recommendations": {
+            "BTC/USDT": "block",
+            "ETH/USDT": "block",
+            "SOL/USDT": "block",
+            "BNB/USDT": "block",
+            "XRP/USDT": "block",
+            "ADA/USDT": "block",
+            "AAPL": "block",
+            "MSFT": "block",
+            "NVDA": "block",
+            "AMZN": "block",
+            "EURUSD": "block",
+            "XAUUSD": "block",
+            "GBPUSD": "block",
+            "USDJPY": "block"
+          }
+        },
+        "vibe-factors": {
+          "agent": "vibe-factors",
+          "round": 1,
+          "claims": [
+            {
+              "text": "Vibe-Trading alpha bench academic / sp500 2024-2025: best factor academic_carhart_mom IR=0.1212 IC_mean=0.028168 N=249; next: academic_strev (IR 0.0586), academic_cma (IR 0.0251), academic_high52w (IR -0.0008)",
+              "evidence": [
+                "artifact=/home/runner/work/trading-bot-alpha/trading-bot-alpha/research/reports/vibe/2026-12-17_0155_academic_sp500.txt",
+                "n_alphas_tested=12",
+                "best_alpha=academic_carhart_mom ir=0.1212 ic_mean=0.028168",
+                "caveat=cross-sectional IC across the universe, not a per-pair entry signal"
+              ]
+            }
+          ],
+          "recommendation": "abstain",
+          "confidence": 0.5,
+          "blockers": [],
+          "pair_recommendations": {}
+        },
+        "lessons": {
+          "agent": "lessons",
+          "round": 1,
+          "claims": [
+            {
+              "text": "SOL/USDT verdict accuracy is 33% over 18 labels - exclude it from new entries until accuracy recovers.",
+              "evidence": [
+                "lesson=pair-unreliable-sol-usdt",
+                "SOL/USDT: 6/18 correct"
+              ]
+            }
+          ],
+          "recommendation": "abstain",
+          "confidence": 0.5,
+          "blockers": [],
+          "pair_recommendations": {}
+        }
+      },
+      "2": {
+        "synthesizer": {
+          "agent": "synthesizer",
+          "round": 2,
+          "claims": [
+            {
+              "text": "BTC/USDT: block size=0.0",
+              "evidence": [
+                "analyst_action=block",
+                "critic_action=block",
+                "size_cap=0.5"
+              ]
+            },
+            {
+              "text": "ETH/USDT: block size=0.0",
+              "evidence": [
+                "analyst_action=block",
+                "critic_action=block",
+                "size_cap=0.5"
+              ]
+            },
+            {
+              "text": "SOL/USDT: block size=0.0",
+              "evidence": [
+                "analyst_action=block",
+                "critic_action=block",
+                "size_cap=0.5"
+              ]
+            },
+            {
+              "text": "BNB/USDT: block size=0.0",
+              "evidence": [
+                "analyst_action=block",
+                "critic_action=block",
+                "size_cap=0.5"
+              ]
+            },
+            {
+              "text": "XRP/USDT: block size=0.0",
+              "evidence": [
+                "analyst_action=block",
+                "critic_action=block",
+                "size_cap=0.5"
+              ]
+            },
+            {
+              "text": "ADA/USDT: block size=0.0",
+              "evidence": [
+                "analyst_action=block",
+                "critic_action=block",
+                "size_cap=0.5"
+              ]
+            },
+            {
+              "text": "AAPL: block size=0.0",
+              "evidence": [
+                "analyst_action=block",
+                "critic_action=block",
+                "size_cap=0.5"
+              ]
+            },
+            {
+              "text": "MSFT: block size=0.0",
+              "evidence": [
+                "analyst_action=block",
+                "critic_action=block",
+                "size_cap=0.5"
+              ]
+            },
+            {
+              "text": "NVDA: block size=0.0",
+              "evidence": [
+                "analyst_action=block",
+                "critic_action=block",
+                "size_cap=0.5"
+              ]
+            },
+            {
+              "text": "AMZN: block size=0.0",
+              "evidence": [
+                "analyst_action=block",
+                "critic_action=block",
+                "size_cap=0.5"
+              ]
+            },
+            {
+              "text": "EURUSD: block size=0.0",
+              "evidence": [
+                "analyst_action=block",
+                "critic_action=block",
+                "size_cap=0.5"
+              ]
+            },
+            {
+              "text": "XAUUSD: block size=0.0",
+              "evidence": [
+                "analyst_action=block",
+                "critic_action=block",
+                "size_cap=0.5"
+              ]
+            },
+            {
+              "text": "GBPUSD: block size=0.0",
+              "evidence": [
+                "analyst_action=block",
+                "critic_action=block",
+                "size_cap=0.5"
+              ]
+            },
+            {
+              "text": "USDJPY: block size=0.0",
+              "evidence": [
+                "analyst_action=block",
+                "critic_action=block",
+                "size_cap=0.5"
+              ]
+            }
+          ],
+          "recommendation": "block",
+          "confidence": 0.5,
+          "blockers": [
+            "BTC/USDT: synthesizer: blocked (analyst=block, critic=block)",
+            "ETH/USDT: synthesizer: blocked (analyst=block, critic=block)",
+            "SOL/USDT: synthesizer: blocked (analyst=block, critic=block)",
+            "BNB/USDT: synthesizer: blocked (analyst=block, critic=block)",
+            "XRP/USDT: synthesizer: blocked (analyst=block, critic=block)",
+            "ADA/USDT: synthesizer: blocked (analyst=block, critic=block)",
+            "AAPL: synthesizer: blocked (analyst=block, critic=block)",
+            "MSFT: synthesizer: blocked (analyst=block, critic=block)",
+            "NVDA: synthesizer: blocked (analyst=block, critic=block)",
+            "AMZN: synthesizer: blocked (analyst=block, critic=block)",
+            "EURUSD: synthesizer: blocked (analyst=block, critic=block)",
+            "XAUUSD: synthesizer: blocked (analyst=block, critic=block)",
+            "GBPUSD: synthesizer: blocked (analyst=block, critic=block)",
+            "USDJPY: synthesizer: blocked (analyst=block, critic=block)"
+          ],
+          "pair_recommendations": {
+            "BTC/USDT": "block",
+            "ETH/USDT": "block",
+            "SOL/USDT": "block",
+            "BNB/USDT": "block",
+            "XRP/USDT": "block",
+            "ADA/USDT": "block",
+            "AAPL": "block",
+            "MSFT": "block",
+            "NVDA": "block",
+            "AMZN": "block",
+            "EURUSD": "block",
+            "XAUUSD": "block",
+            "GBPUSD": "block",
+            "USDJPY": "block"
+          }
+        },
+        "auditor": {
+          "agent": "auditor",
+          "round": 2,
+          "claims": [
+            {
+              "text": "verified analyst claim: LLM decision source=llm",
+              "evidence": [
+                "decision.pairs"
+              ]
+            },
+            {
+              "text": "verified risk claim: size_cap=0.5",
+              "evidence": [
+                "drawdown=None",
+                "reasons=['BTC below EMA200']"
+              ]
+            },
+            {
+              "text": "verified critic claim: Red-teamed BTC/USDT: critic: no falsifying evidence found after checking regime + ATR",
+              "evidence": [
+                "regime_1h=None",
+                "regime_4h=bear",
+                "atr_pct_1h=None",
+                "dist_to_high20_1h=None"
+              ]
+            },
+            {
+              "text": "verified critic claim: Red-teamed ETH/USDT: critic: no falsifying evidence found after checking regime + ATR",
+              "evidence": [
+                "regime_1h=None",
+                "regime_4h=range",
+                "atr_pct_1h=None",
+                "dist_to_high20_1h=None"
+              ]
+            },
+            {
+              "text": "verified critic claim: Red-teamed SOL/USDT: critic: no falsifying evidence found after checking regime + ATR",
+              "evidence": [
+                "regime_1h=None",
+                "regime_4h=bear",
+                "atr_pct_1h=None",
+                "dist_to_high20_1h=None"
+              ]
+            },
+            {
+              "text": "verified critic claim: Red-teamed BNB/USDT: critic: no falsifying evidence found after checking regime + ATR",
+              "evidence": [
+                "regime_1h=None",
+                "regime_4h=bear",
+                "atr_pct_1h=None",
+                "dist_to_high20_1h=None"
+              ]
+            },
+            {
+              "text": "verified critic claim: Red-teamed XRP/USDT: critic: no falsifying evidence found after checking regime + ATR",
+              "evidence": [
+                "regime_1h=None",
+                "regime_4h=bear",
+                "atr_pct_1h=None",
+                "dist_to_high20_1h=None"
+              ]
+            },
+            {
+              "text": "verified critic claim: Red-teamed ADA/USDT: critic: no falsifying evidence found after checking regime + ATR",
+              "evidence": [
+                "regime_1h=None",
+                "regime_4h=bear",
+                "atr_pct_1h=None",
+                "dist_to_high20_1h=None"
+              ]
+            },
+            {
+              "text": "verified critic claim: Red-teamed AAPL: critic: no falsifying evidence found after checking regime + ATR",
+              "evidence": [
+                "regime_1h=None",
+                "regime_4h=None",
+                "atr_pct_1h=None",
+                "dist_to_high20_1h=None"
+              ]
+            },
+            {
+              "text": "verified critic claim: Red-teamed MSFT: critic: no falsifying evidence found after checking regime + ATR",
+              "evidence": [
+                "regime_1h=None",
+                "regime_4h=None",
+                "atr_pct_1h=None",
+                "dist_to_high20_1h=None"
+              ]
+            },
+            {
+              "text": "verified critic claim: Red-teamed NVDA: critic: no falsifying evidence found after checking regime + ATR",
+              "evidence": [
+                "regime_1h=None",
+                "regime_4h=None",
+                "atr_pct_1h=None",
+                "dist_to_high20_1h=None"
+              ]
+            },
+            {
+              "text": "verified critic claim: Red-teamed AMZN: critic: no falsifying evidence found after checking regime + ATR",
+              "evidence": [
+                "regime_1h=None",
+                "regime_4h=None",
+                "atr_pct_1h=None",
+                "dist_to_high20_1h=None"
+              ]
+            },
+            {
+              "text": "verified critic claim: Red-teamed EURUSD: critic: no falsifying evidence found after checking regime + ATR",
+              "evidence": [
+                "regime_1h=None",
+                "regime_4h=None",
+                "atr_pct_1h=None",
+                "dist_to_high20_1h=None"
+              ]
+            },
+            {
+              "text": "verified critic claim: Red-teamed XAUUSD: critic: no falsifying evidence found after checking regime + ATR",
+              "evidence": [
+                "regime_1h=None",
+                "regime_4h=None",
+                "atr_pct_1h=None",
+                "dist_to_high20_1h=None"
+              ]
+            },
+            {
+              "text": "verified critic claim: Red-teamed GBPUSD: critic: no falsifying evidence found after checking regime + ATR",
+              "evidence": [
+                "regime_1h=None",
+                "regime_4h=None",
+                "atr_pct_1h=None",
+                "dist_to_high20_1h=None"
+              ]
+            },
+            {
+              "text": "verified critic claim: Red-teamed USDJPY: critic: no falsifying evidence found after checking regime + ATR",
+              "evidence": [
+                "regime_1h=None",
+                "regime_4h=None",
+                "atr_pct_1h=None",
+                "dist_to_high20_1h=None"
+              ]
+            },
+            {
+              "text": "verified vibe-factors claim: Vibe-Trading alpha bench academic / sp500 2024-2025: best factor academic_carhart_mom IR=0.1212 IC_mean=0.028168 N=249; next: academic_strev (IR 0.0586), academic_cma (IR 0.0251), academic_high52w (IR -0.0008)",
+              "evidence": [
+                "artifact=/home/runner/work/trading-bot-alpha/trading-bot-alpha/research/reports/vibe/2026-12-17_0155_academic_sp500.txt",
+                "n_alphas_tested=12",
+                "best_alpha=academic_carhart_mom ir=0.1212 ic_mean=0.028168",
+                "caveat=cross-sectional IC across the universe, not a per-pair entry signal"
+              ]
+            },
+            {
+              "text": "verified lessons claim: SOL/USDT verdict accuracy is 33% over 18 labels - exclude it from new entries until accuracy recovers.",
+              "evidence": [
+                "lesson=pair-unreliable-sol-usdt",
+                "SOL/USDT: 6/18 correct"
+              ]
+            }
+          ],
+          "recommendation": "allow",
+          "confidence": 0.9,
+          "blockers": [],
+          "pair_recommendations": {}
+        }
+      }
+    },
+    "convergence": true
+  },
+  "vibe_factors": {
+    "source": "vibe-trading alpha_bench",
+    "artifact": "/home/runner/work/trading-bot-alpha/trading-bot-alpha/research/reports/vibe/2026-12-17_0155_academic_sp500.txt",
+    "age_hours": 0.08,
+    "generated_at": "2026-12-31T12:58:54.335773+00:00",
+    "asof": "2026-12-17",
+    "zoo": "academic",
+    "universe": "sp500",
+    "period": "2024-2025",
+    "n_alphas_tested": 12,
+    "n_skipped": 0,
+    "top": [
+      {
+        "alpha": "academic_carhart_mom",
+        "theme": "momentum",
+        "ic_mean": 0.028168,
+        "ir": 0.1212,
+        "ic_positive_ratio": 0.5863,
+        "ic_count": 249
+      },
+      {
+        "alpha": "academic_strev",
+        "theme": "reversal",
+        "ic_mean": 0.01119,
+        "ir": 0.0586,
+        "ic_positive_ratio": 0.5083,
+        "ic_count": 480
+      },
+      {
+        "alpha": "academic_cma",
+        "theme": "quality",
+        "ic_mean": 0.002082,
+        "ir": 0.0251,
+        "ic_positive_ratio": 0.5366,
+        "ic_count": 382
+      },
+      {
+        "alpha": "academic_high52w",
+        "theme": "momentum",
+        "ic_mean": -0.000174,
+        "ir": -0.0008,
+        "ic_positive_ratio": 0.544,
+        "ic_count": 250
+      },
+      {
+        "alpha": "academic_corr_rewire",
+        "theme": "volatility",
+        "ic_mean": -0.000819,
+        "ir": -0.0059,
+        "ic_positive_ratio": 0.5028,
+        "ic_count": 362
+      }
+    ],
+    "caveats": [
+      "cross-sectional IC across the universe, not a per-pair entry signal",
+      "constituents are the current list (survivorship-biased) -> IC quoted above is biased upward"
+    ]
+  },
+  "lessons": {
+    "generated_at": "2026-12-31T13:03:32.618925+00:00",
+    "overall": {
+      "n": 55,
+      "hits": 24,
+      "misses": 31,
+      "accuracy": 0.436
+    },
+    "by_verdict": {
+      "GO": {
+        "n": 12,
+        "hits": 5,
+        "misses": 7,
+        "accuracy": 0.417
+      },
+      "NO-GO": {
+        "n": 43,
+        "hits": 19,
+        "misses": 24,
+        "accuracy": 0.442
+      }
+    },
+    "by_pair": {
+      "AAPL": {
+        "n": 1,
+        "hits": 1,
+        "misses": 0,
+        "accuracy": 1.0
+      },
+      "BTC/USDT": {
+        "n": 18,
+        "hits": 9,
+        "misses": 9,
+        "accuracy": 0.5
+      },
+      "ETH/USDT": {
+        "n": 18,
+        "hits": 8,
+        "misses": 10,
+        "accuracy": 0.444
+      },
+      "SOL/USDT": {
+        "n": 18,
+        "hits": 6,
+        "misses": 12,
+        "accuracy": 0.333
+      }
+    },
+    "by_score_bucket": {
+      "<-5": {
+        "n": 4,
+        "hits": 1,
+        "misses": 3,
+        "accuracy": 0.25
+      },
+      "-5..-2": {
+        "n": 35,
+        "hits": 16,
+        "misses": 19,
+        "accuracy": 0.457
+      },
+      "-2..0": {
+        "n": 1,
+        "hits": 0,
+        "misses": 1,
+        "accuracy": 0.0
+      },
+      "0..2": {
+        "n": 9,
+        "hits": 4,
+        "misses": 5,
+        "accuracy": 0.444
+      },
+      "2..5": {
+        "n": 6,
+        "hits": 3,
+        "misses": 3,
+        "accuracy": 0.5
+      }
+    },
+    "trend_7d": {
+      "recent": {
+        "n": 0,
+        "hits": 0,
+        "misses": 0,
+        "accuracy": null
+      },
+      "previous": {
+        "n": 0,
+        "hits": 0,
+        "misses": 0,
+        "accuracy": null
+      },
+      "delta": null
+    },
+    "sample_ok": true,
+    "lessons": [
+      {
+        "id": "pair-unreliable-sol-usdt",
+        "text": "SOL/USDT verdict accuracy is 33% over 18 labels - exclude it from new entries until accuracy recovers.",
+        "evidence": "SOL/USDT: 6/18 correct"
+      }
+    ]
+  }
+}
