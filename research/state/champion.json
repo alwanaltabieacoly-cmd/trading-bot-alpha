@@ -5,15 +5,15 @@
       "period": 200
     },
     "train_cagr": 12.214,
-    "holdout_cagr": 21.14,
+    "holdout_cagr": 18.697,
     "train_dd": -52.175,
-    "holdout_dd": -17.704,
+    "holdout_dd": -17.841,
     "dsr": 0.1799,
     "assets_positive": 9,
     "promoted_at": "2026-10-19T23:46:19+00:00",
     "status": "initial_backtest_only",
     "note": "Chosen as the starting champion from the first run. Must confirm itself in live paper trading.",
-    "last_evaluated": "2027-01-01T02:53:45+00:00"
+    "last_evaluated": "2027-01-01T11:26:51+00:00"
   },
   "challenger": null,
   "history": [
@@ -2386,10 +2386,20 @@
       "challenger_proposed": false,
       "train_end": "2026-07-04",
       "holdout_start": "2026-07-05"
+    },
+    {
+      "at": "2027-01-01T11:26:51+00:00",
+      "n_candidates": 142,
+      "n_survivors": 0,
+      "best_id": "sma_trend_vol_filter_period200_vol_lookback30_vol_max_pct3.0",
+      "best_holdout_cagr": 25.222,
+      "challenger_proposed": false,
+      "train_end": "2026-07-04",
+      "holdout_start": "2026-07-05"
     }
   ],
   "created": "2026-10-19T23:46:19+00:00",
-  "cumulative_candidates_tested": 33174,
-  "last_run": "2027-01-01T02:53:45+00:00",
-  "last_run_report": "2027-01-01_0253.json"
+  "cumulative_candidates_tested": 33316,
+  "last_run": "2027-01-01T11:26:51+00:00",
+  "last_run_report": "2027-01-01_1126.json"
 }
